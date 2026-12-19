@@ -705,6 +705,10 @@ html.tsl-expanded {
 .tsl-s-settings .tsl-s-menu__search {
 	display: block;
 }
+/* The results open right under the field, over the first steps and what follows */
+.tsl-s-settings > .tsl-s-found {
+	top: calc(12px + 40px + 2px);
+}
 /* First steps: under the search, until the gallery is in a page */
 .tsl-s-steps {
 	margin-top: 10px;

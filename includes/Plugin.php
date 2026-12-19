@@ -79,7 +79,7 @@ final class Plugin extends Framework\Plugin {
 				array( 'key' => 'layout', 'type' => 'select', 'label' => __( 'On a computer', 'taselo-soon' ), 'panel' => $layout, 'choices' => $layouts, 'default' => 'poster' ),
 				array( 'key' => 'layout_tablet', 'type' => 'select', 'label' => __( 'On a tablet', 'taselo-soon' ), 'panel' => $layout, 'choices' => $layouts, 'default' => 'poster' ),
 				array( 'key' => 'layout_phone', 'type' => 'select', 'label' => __( 'On a phone', 'taselo-soon' ), 'panel' => $layout, 'choices' => $layouts, 'default' => 'poster' ),
-				array( 'key' => 'side', 'type' => 'segmented', 'label' => __( 'Picture', 'taselo-soon' ), 'panel' => $layout, 'choices' => array( 'start' => __( 'Left', 'taselo-soon' ), 'end' => __( 'Right', 'taselo-soon' ) ), 'default' => 'start', 'show_if' => $with( 'split' ) ),
+				array( 'key' => 'side', 'type' => 'segmented', 'label' => __( 'Picture side', 'taselo-soon' ), 'panel' => $layout, 'choices' => array( 'start' => __( 'Left', 'taselo-soon' ), 'end' => __( 'Right', 'taselo-soon' ) ), 'default' => 'start', 'show_if' => $with( 'split' ) ),
 
 				array( 'key' => 'bg', 'type' => 'color', 'label' => __( 'Background', 'taselo-soon' ), 'panel' => $scene, 'default' => '#14170f' ),
 				array( 'key' => 'ink', 'type' => 'color', 'label' => __( 'Text', 'taselo-soon' ), 'panel' => $scene, 'default' => '', 'help' => __( 'Automatic: white or black, whichever reads better on the background.', 'taselo-soon' ) ),

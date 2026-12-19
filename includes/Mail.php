@@ -52,7 +52,7 @@ final class Mail {
 			foreach ( (array) ( $hooks[ self::HOOK ] ?? array() ) as $event ) {
 				$page = (string) ( $event['args'][0] ?? '' );
 				if ( '' !== $page ) {
-					return array( 'page' => $page, 'at' => (int) $at, 'people' => self::waiting( $page ) );
+					return array( 'page' => $page, 'at' => (int) $at, 'when' => (string) wp_date( (string) get_option( 'time_format' ), (int) $at ), 'people' => self::waiting( $page ) ); // the site's time, as the sign-ups list
 				}
 			}
 		}
@@ -87,13 +87,15 @@ final class Mail {
 		$subject = '' !== (string) $data['open_subject'] ? (string) $data['open_subject'] : __( 'We are open!', 'taselo-soon' );
 		$words   = '' !== (string) $data['open_text'] ? (string) $data['open_text'] : __( 'Thank you for waiting: the doors are open. Come and see us.', 'taselo-soon' );
 		$people  = People::to_tell( $page, self::EACH );
+		$shop    = '' !== Settings::tell() ? Settings::tell() : (string) get_option( 'admin_email' );
+		$reply   = is_email( $shop ) ? array( 'Reply-To: "' . str_replace( array( '"', '<', '>', "\r", "\n" ), '', $site ) . '" <' . $shop . '>' ) : array(); // "write back" reaches the shop, not the site's no-reply address
 		foreach ( $people as $p ) {
 			/* translators: %s: the name of the person, as they gave it. */
 			$hello = '' !== $p['name'] ? sprintf( __( 'Hello %s,', 'taselo-soon' ), $p['name'] ) : __( 'Hello,', 'taselo-soon' );
 			$body  = $hello . "\n\n" . $words . "\n\n" . home_url( '/' ) . "\n\n— " . $site . "\n\n"
 				/* translators: %s: the name of the site. */
 				. sprintf( __( 'You get this email once, because you asked %s to tell you when it opens. Write back if you want your address deleted.', 'taselo-soon' ), $site );
-			wp_mail( $p['email'], $subject, $body );
+			wp_mail( $p['email'], $subject, $body, $reply );
 			People::told( $p['id'] ); // once only, even if the mail server said no
 		}
 		if ( count( $people ) === self::EACH ) {

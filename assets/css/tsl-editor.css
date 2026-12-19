@@ -245,6 +245,8 @@
 .tsl-n-roles { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px; margin: 8px 0 18px; }
 .tsl-n-h { margin: 6px 0 2px; color: var(--tsl-ink); font-size: 14px; }
 .tsl-n-make { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+.tsl-n-field { display: grid; gap: 4px; color: var(--tsl-muted); font-size: 13px; }
+.tsl-n-make > .tsl-s-btn { align-self: end; }
 .tsl-n-links li { flex-wrap: nowrap; }
 .tsl-n-pics { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 10px; padding: 0; list-style: none; }
 .tsl-n-pics li { position: relative; margin: 0; }

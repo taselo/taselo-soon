@@ -402,7 +402,7 @@
 		const isShown = ( g ) => !! ( state.shown && state.shown.id === g.id );
 		async function showIt( g ) {
 			if ( await window.TaseloAsk( { title: t( 'Show %s to visitors?', g.name ), text: t( 'Visitors will see it instead of your site. You, and the roles you chose, keep seeing the real site.' ), yes: t( 'Show it now' ), no: t( 'Cancel' ) } ) && await sendState( { on: true, page: g.id } ) ) {
-				toast( t( 'On: visitors see %s.', g.name ) );
+				toast( t( 'On: visitors see “%s”.', g.name ) );
 			}
 		}
 		async function toTrash( g ) {
@@ -420,9 +420,9 @@
 			if ( ! m || ! m.people ) {
 				return null;
 			}
-			const at = new Date( m.at * 1000 ).toLocaleTimeString( undefined, { hour: '2-digit', minute: '2-digit' } );
+			const at = m.when || new Date( m.at * 1000 ).toLocaleTimeString( undefined, { hour: '2-digit', minute: '2-digit' } );
 			return h( 'p', { class: 'tsl-n-mail' },
-				h( 'span', { text: m.people === 1 ? t( 'At %1$s Soon emails 1 person that %2$s is open.', at, nameOf( m.page ) ) : t( 'At %1$s Soon emails %2$d people that %3$s is open.', at, m.people, nameOf( m.page ) ) } ),
+				h( 'span', { text: m.people === 1 ? t( 'At %1$s Soon emails 1 person that “%2$s” is open.', at, nameOf( m.page ) ) : t( 'At %1$s Soon emails %2$d people that “%3$s” is open.', at, m.people, nameOf( m.page ) ) } ),
 				D.admin ? btn( t( 'Do not send' ), { class: 'tsl-s-btn tsl-s-btn--quiet', onclick: async () => {
 					if ( await sendState( { mail_stop: true } ) ) {
 						toast( t( 'Not sent: they are told the next time the page goes.' ) );
@@ -439,7 +439,7 @@
 			const sw = h( 'input', { type: 'checkbox', role: 'switch', class: 'tsl-switch tsl-n-switch', 'aria-label': t( 'Show a waiting page to visitors' ), checked: state.on, disabled: ! ready.length && ! state.on, onchange: async ( e ) => {
 				const on = e.target.checked;
 				e.target.checked = ! on; // until it is done
-				if ( on && ! await window.TaseloAsk( { title: t( 'Show the waiting page to visitors?' ), text: t( 'Visitors will see %s instead of your site. You, and the roles you chose, keep seeing the real site.', chosen ? chosen.name : '' ), yes: t( 'Turn it on' ), no: t( 'Cancel' ) } ) ) {
+				if ( on && ! await window.TaseloAsk( { title: t( 'Show the waiting page to visitors?' ), text: t( 'Visitors will see “%s” instead of your site. You, and the roles you chose, keep seeing the real site.', chosen ? chosen.name : '' ), yes: t( 'Turn it on' ), no: t( 'Cancel' ) } ) ) {
 					return;
 				}
 				if ( await sendState( { on } ) ) {
@@ -450,9 +450,9 @@
 			const say = ! ready.length
 				? t( 'Publish a waiting page first: until then visitors keep seeing your site.' )
 				: shown && shown.closure !== null
-					? t( 'Closed today (%1$s): visitors see %2$s until midnight. You keep seeing the real site.', shown.closure || t( 'a closure planned' ), nameOf( shown.id ) )
+					? t( 'Closed today (%1$s): visitors see “%2$s” until midnight. You keep seeing the real site.', shown.closure || t( 'a closure planned' ), nameOf( shown.id ) )
 					: shown
-						? t( 'Visitors see %s instead of your site. You keep seeing the real site.', nameOf( shown.id ) )
+						? t( 'Visitors see “%s” instead of your site. You keep seeing the real site.', nameOf( shown.id ) )
 						: t( 'Visitors see your site. Turn it on, and they see a waiting page instead.' );
 			const mode = shown && ( pages.find( ( g ) => g.id === shown.id ) || {} ).mode;
 			const google = mode === 'closed' ? t( 'Google is told the site is closed for now and to come back later: it keeps its place.' ) : mode ? t( 'Google is told not to list the waiting page.' ) : '';
@@ -517,7 +517,7 @@
 					h( 'label', { class: 'tsl-n-check' }, h( 'input', { type: 'checkbox', checked: !! c.yearly, onchange: ( e ) => ( c.yearly = e.target.checked ) } ), h( 'span', { text: t( 'Every year, on the same days' ) } ) ),
 				] : [ weekBox( c.week, ( v ) => ( c.week = v ), t( 'Days of the week' ) ) ];
 				const pick = h( 'select', { class: 'tsl-s-input', onchange: ( e ) => ( c.page = e.target.value ) },
-					h( 'option', { value: '', text: nameOf( state.page ) ? t( 'The same as the switch: %s', nameOf( state.page ) ) : t( 'The same as the switch' ) } ),
+					h( 'option', { value: '', text: nameOf( state.page ) ? t( 'The same as the switch: “%s”', nameOf( state.page ) ) : t( 'The same as the switch' ) } ),
 					pages.filter( ( g ) => g.live ).map( ( g ) => h( 'option', { value: g.id, text: g.name } ) ) );
 				pick.value = c.page || '';
 				return h( 'li', { class: 'tsl-n-closure' },
@@ -554,9 +554,9 @@
 		/** Preview links: the real site for who has one, without logging in. */
 		function askLinks() {
 			const list = h( 'ul', { class: 'tsl-t-list tsl-n-links' } );
-			const name = h( 'input', { type: 'text', class: 'tsl-s-input', maxlength: 60, placeholder: t( 'Who it is for' ), 'aria-label': t( 'Who it is for' ) } );
-			const word = h( 'input', { type: 'text', class: 'tsl-s-input', maxlength: 40, autocomplete: 'off', spellcheck: 'false', placeholder: t( 'Password (if you want one)' ), 'aria-label': t( 'Password (if you want one)' ) } );
-			const until = h( 'input', { type: 'date', class: 'tsl-s-input', min: D.today, 'aria-label': t( 'Last day it works (you can leave it empty)' ), title: t( 'Last day it works (you can leave it empty)' ) } );
+			const name = h( 'input', { type: 'text', class: 'tsl-s-input', maxlength: 60, placeholder: t( 'Marco, a client' ) } );
+			const word = h( 'input', { type: 'text', class: 'tsl-s-input', maxlength: 40, autocomplete: 'off', spellcheck: 'false', placeholder: t( 'Eight letters or numbers' ) } );
+			const until = h( 'input', { type: 'date', class: 'tsl-s-input', min: D.today } );
 			const kept = () => state.links.map( ( l ) => ( { key: l.key, name: l.name, until: l.until } ) );
 			const fill = () => list.replaceChildren( ...( state.links.length ? state.links.map( ( l, i ) => h( 'li', {},
 				h( 'span', { class: 'tsl-p-person' }, h( 'b', { text: l.name } ), h( 'small', { text: ( l.word ? t( 'Password: %s', l.key ) + ' · ' : '' ) + ( ! l.until ? t( 'Works until you delete it' ) : l.until < D.today ? t( 'Ended on %s', dayOf( l.until ) ) : t( 'Works until %s', dayOf( l.until ) ) ) } ) ),
@@ -591,7 +591,11 @@
 				h( 'p', { class: 'tsl-s-help', text: t( 'Whoever opens a preview link sees the real site without logging in, until you delete the link.' ) } ),
 				list,
 				h( 'p', { class: 'tsl-s-help', text: t( 'With a password, visitors can also come in from the Keyhole layout.' ) } ),
-				h( 'div', { class: 'tsl-n-make' }, name, word, until, makeBtn ),
+				h( 'div', { class: 'tsl-n-make' },
+					h( 'label', { class: 'tsl-n-field' }, h( 'span', { text: t( 'Who it is for' ) } ), name ),
+					h( 'label', { class: 'tsl-n-field' }, h( 'span', { text: t( 'Password (if you want one)' ) } ), word ),
+					h( 'label', { class: 'tsl-n-field' }, h( 'span', { text: t( 'Last day (if you want one)' ) } ), until ),
+					makeBtn ),
 			] );
 			name.focus();
 		}
@@ -1094,22 +1098,25 @@
 		let fix = null;
 		if ( ! String( S.data.title || '' ).trim() && ! String( S.data.text || '' ).trim() ) {
 			say = t( 'The page has no words yet: write them in Words.' );
-			fix = [ t( 'Go to Words' ), () => go( 'words' ) ];
+			fix = [ t( 'Write the heading' ), () => reach( 'words', 'title' ) ];
 		} else if ( PHOTO.includes( l ) && ! picturesCount() ) {
 			say = t( '%s is made for a picture: choose one under Photos. Until then it shows a soft colour.', layoutName( l ) );
+			fix = [ t( 'Choose a picture' ), () => reach( 'style', 'picture' ) ];
 		} else if ( l === 'slideshow' && picturesCount() < 2 ) {
 			say = t( 'Slideshow needs two pictures or more: add them under Photos.' );
+			fix = [ t( 'Add pictures' ), () => reach( 'style', 'pictures' ) ];
 		} else if ( l === 'mosaic' && picturesCount() < 4 ) {
 			say = t( 'Photo mosaic looks best with four pictures or more: add them under Photos.' );
+			fix = [ t( 'Add pictures' ), () => reach( 'style', 'pictures' ) ];
 		} else if ( l === 'keyhole' && ! ( D.state?.links || [] ).some( ( k ) => k.word ) ) {
 			say = t( 'Keyhole lets in who has a password: make one in Preview links, on the first page of Soon.' );
 			fix = [ t( 'Go there' ), () => ( window.location.href = addressOf( '' ) ) ];
 		} else if ( l === 'countdown' && ! S.data.until ) {
 			say = t( 'Countdown counts the days to the opening: choose the day in Words.' );
-			fix = [ t( 'Go to Words' ), () => go( 'words' ) ];
+			fix = [ t( 'Choose the day' ), () => reach( 'words', 'until' ) ];
 		} else if ( S.data.until && S.data.until < D.today ) {
 			say = t( 'The opening day has passed: the countdown stays at zero. Change the day in Words.' );
-			fix = [ t( 'Go to Words' ), () => go( 'words' ) ];
+			fix = [ t( 'Choose the day' ), () => reach( 'words', 'until' ) ];
 		}
 		check.hidden = ! say;
 		if ( check.dataset.say !== say ) {
@@ -1654,7 +1661,7 @@
 	function drawFound( text ) {
 		const words = plain( text ).split( /\s+/ ).filter( Boolean );
 		results = places.filter( ( p ) => words.every( ( w ) => p.words.includes( w ) ) ).slice( 0, 12 );
-		foundList.replaceChildren( ...results.map( ( p, i ) => h( 'li', { role: 'option', id: 'tsl-s-found-' + i, 'aria-selected': 'false', onclick: () => take( i ), onpointermove: () => chosen !== i && point( i ) }, h( 'b', { text: p.label } ), h( 'small', { text: TABS.find( ( x ) => x[ 0 ] === p.tab )[ 1 ] + ' · ' + p.panel } ) ) ) );
+		foundList.replaceChildren( ...results.map( ( p, i ) => h( 'li', { role: 'option', id: 'tsl-s-found-' + i, 'aria-selected': 'false', onclick: () => take( i ), onpointermove: () => chosen !== i && point( i ) }, h( 'b', { text: p.label } ), h( 'small', { text: [ ...new Set( [ TABS.find( ( x ) => x[ 0 ] === p.tab )[ 1 ], p.panel ] ) ].join( ' · ' ) } ) ) ) );
 		foundList.hidden = ! results.length;
 		foundNone.hidden = !! results.length;
 		showFound( words.length > 0 );
@@ -1667,12 +1674,16 @@
 		}
 		settingInput.value = '';
 		showFound( false );
-		S.tab = p.tab;
 		if ( p.device ) {
 			device( p.device );
 		}
+		reach( p.tab, p.key );
+	}
+	/** A setting opened, shown and given the focus. */
+	function reach( tab, key ) {
+		S.tab = tab;
 		refresh( true );
-		const node = panel.querySelector( '[data-control="' + p.key + '"]' );
+		const node = panel.querySelector( '[data-control="' + key + '"]' );
 		if ( ! node || node.hidden ) {
 			toast( t( 'This setting needs another one first: another layout, a picture, or another choice.' ) );
 			return;
@@ -1730,7 +1741,7 @@
 		{ key: 'write', label: 'Write the words', help: 'A heading and a few lines: what is coming, and when.', done: written, go: () => ( S.tab = 'words' ) },
 		{ key: 'design', label: 'Choose how it looks', help: 'In Design, a layout for each screen, a picture and the colours.', done: () => !! ( stepsHere.design || stepsHere.published || ( D.state && D.state.shown && D.state.shown.id === D.collection ) ), go: () => ( S.tab = 'style' ) },
 		{ key: 'published', label: 'Publish', help: 'The page is ready when you choose Publish; visitors do not see it yet.', done: () => !! stepsHere.published, go: () => ( publishBtn.disabled ? null : publishBtn.click() ) },
-		{ key: 'shown', label: 'Show it to visitors', help: 'In Use it: the page goes in front of your site. You keep seeing the real one.', done: () => !! ( D.state && D.state.shown && D.state.shown.id === D.collection ), go: () => ( S.tab = 'use' ) },
+		{ key: 'shown', label: 'Show it to visitors', help: 'In Use it: the page goes in front of your site. You keep seeing the real one.', done: () => !! ( stepsHere.shown || ( D.state && D.state.shown && D.state.shown.id === D.collection ) ), go: () => ( S.tab = 'use' ) }, // once shown it stays done: turning Soon off later is not a step undone
 	];
 	const stepsList = h( 'ol', { class: 'tsl-s-steps__list' } );
 	const stepsCount = h( 'span', { class: 'tsl-s-steps__count' } );
@@ -1773,6 +1784,10 @@
 			stepsHere.published = 1;
 			keepSteps();
 		}
+		if ( D.state && D.state.shown && D.state.shown.id === D.collection && ! stepsHere.shown ) {
+			stepsHere.shown = 1;
+			keepSteps();
+		}
 		const done = STEPS.map( ( x ) => x.done() );
 		const count = done.filter( Boolean ).length;
 		const next = STEPS[ done.indexOf( false ) ];
@@ -1807,7 +1822,7 @@
 			h( 'p', { text: t( 'Four steps, and visitors see your waiting page:' ) } ),
 			h( 'ol', { class: 'tsl-s-welcome' }, STEPS.map( ( x ) => h( 'li', {}, h( 'strong', { text: t( x.label ) } ), h( 'span', { class: 'tsl-s-help', text: t( x.help ) } ) ) ) ),
 			h( 'p', { class: 'tsl-s-help' }, t( 'The first steps stay at the top of the options, and tick themselves as you go.' ) + ' ', h( 'a', { href: 'https://taselo.com/docs/soon', target: '_blank', rel: 'noopener', text: t( 'Read the guide' ) } ) ),
-		], null, t( 'Start: write the words' ) );
+		], null, written() ? t( 'Start: make the words yours' ) : t( 'Start: write the words' ) ); // an example already has words
 		box.classList.add( 'tsl-s-ask--welcome' );
 		box.addEventListener( 'close', () => focusFirst() );
 	}

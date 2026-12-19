@@ -122,7 +122,7 @@ final class Visitors {
 		$subject = sprintf( __( 'A new sign-up on %s', 'taselo-soon' ), $site );
 		/* translators: 1: an email address, 2: the address of the Sign-ups list in WordPress. */
 		$body = sprintf( __( "%1\$s asked to be told when the site opens.\n\nAll the sign-ups: %2\$s", 'taselo-soon' ), $email, admin_url( 'admin.php?page=taselo-soon' ) );
-		wp_mail( Settings::tell(), $subject, $body );
+		wp_mail( Settings::tell(), $subject, $body, array( 'Reply-To: ' . $email ) ); // a reply goes to the person who signed up
 	}
 
 	/**

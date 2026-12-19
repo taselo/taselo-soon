@@ -49,6 +49,46 @@ final class Cover {
 		return htmlspecialchars( $text, ENT_XML1 | ENT_QUOTES, 'UTF-8' );
 	}
 
+	/** The page's picture, small and inside the SVG (an SVG shown as an image cannot load other files). Empty if none. */
+	private static function photo( string $url ): string {
+		$id = '' !== $url ? attachment_url_to_postid( $url ) : 0;
+		if ( ! $id ) {
+			return '';
+		}
+		$size = image_get_intermediate_size( $id, 'medium' );
+		$size = $size ? $size : image_get_intermediate_size( $id, 'thumbnail' );
+		$file = $size ? path_join( dirname( (string) get_attached_file( $id ) ), (string) $size['file'] ) : (string) get_attached_file( $id );
+		$type = wp_check_filetype( $file )['type'];
+		if ( ! $type || ! str_starts_with( (string) $type, 'image/' ) || ! is_readable( $file ) || filesize( $file ) > 150 * KB_IN_BYTES ) {
+			return '';
+		}
+		global $wp_filesystem;
+		if ( ! $wp_filesystem ) {
+			require_once ABSPATH . 'wp-admin/includes/file.php';
+			WP_Filesystem();
+		}
+		$bytes = $wp_filesystem ? (string) $wp_filesystem->get_contents( $file ) : '';
+		return '' !== $bytes ? 'data:' . $type . ';base64,' . base64_encode( $bytes ) : ''; // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.obfuscation_base64_encode -- a picture of the site, put inside the SVG.
+	}
+
+	/** A heading cut into two lines at most, at the spaces. @return string[] */
+	private static function lines( string $words, int $most ): array {
+		$lines = array( '' );
+		foreach ( preg_split( '/\s+/u', $words ) as $word ) {
+			$last = count( $lines ) - 1;
+			if ( '' !== $lines[ $last ] && mb_strlen( $lines[ $last ] . ' ' . $word ) > $most ) {
+				if ( 2 === count( $lines ) ) {
+					$lines[1] = rtrim( mb_substr( $lines[1] . ' ' . $word, 0, $most - 1 ) ) . '…';
+					break;
+				}
+				$lines[] = $word;
+			} else {
+				$lines[ $last ] = ltrim( $lines[ $last ] . ' ' . $word );
+			}
+		}
+		return array_map( static fn( string $l ): string => mb_strlen( $l ) > $most ? mb_substr( $l, 0, $most - 1 ) . '…' : $l, $lines );
+	}
+
 	private static function colour( $value, string $usual ): string {
 		$value = is_string( $value ) ? sanitize_hex_color( $value ) : '';
 		return $value ? $value : $usual;
@@ -66,11 +106,17 @@ final class Cover {
 		$short  = mb_strlen( $words ) > 20 ? rtrim( mb_substr( $words, 0, 19 ) ) . '…' : $words;
 		$serif  = in_array( $look['font'] ?? '', array( 'classic', 'type' ), true ) ? 'Georgia,serif' : 'system-ui,-apple-system,Segoe UI,Roboto,sans-serif';
 		$text   = static fn( float $x, float $y, int $size, string $line, string $fill, string $anchor = 'middle' ): string => '<text x="' . $x . '" y="' . $y . '" font-family="' . $serif . '" font-size="' . $size . '" font-weight="700" fill="' . $fill . '" text-anchor="' . $anchor . '">' . self::x( $line ) . '</text>';
-		$pill   = '<rect x="88" y="120" width="64" height="12" rx="6" fill="' . $accent . '"/>';
+		$pill   = '<rect x="88" y="128" width="64" height="12" rx="6" fill="' . $accent . '"/>';
 		$out    = '<rect width="240" height="180" fill="' . $bg . '"/>';
+		$photo  = in_array( $layout, array( 'poster', 'slideshow', 'magazine', 'split' ), true ) ? self::photo( (string) ( $info['picture'] ?? '' ) ) : '';
+		if ( '' !== $photo && 'split' !== $layout ) { // the picture the page shows, under its words, as on the page
+			$out .= '<image href="' . self::x( $photo ) . '" width="240" height="180" preserveAspectRatio="xMidYMid slice"/><rect width="240" height="180" fill="#000" opacity=".4"/>';
+			$ink  = '#ffffff';
+		}
 		switch ( $layout ) {
 			case 'split':
-				$out .= '<rect width="110" height="180" fill="' . $accent . '" opacity=".35"/>' . $text( 175, 84, 14, mb_substr( $short, 0, 12 ), $ink ) . '<rect x="143" y="104" width="64" height="11" rx="5.5" fill="' . $accent . '"/>';
+				$out .= '' !== $photo ? '<image href="' . self::x( $photo ) . '" width="110" height="180" preserveAspectRatio="xMidYMid slice"/>' : '<rect width="110" height="180" fill="' . $accent . '" opacity=".35"/>';
+				$out .= '' . $text( 175, 84, 14, mb_substr( $short, 0, 12 ), $ink ) . '<rect x="143" y="104" width="64" height="11" rx="5.5" fill="' . $accent . '"/>';
 				break;
 			case 'countdown':
 				$out .= $text( 120, 60, 13, $short, $ink );
@@ -266,7 +312,12 @@ final class Cover {
 					. '<g transform="rotate(6 178 40)"><rect x="150" y="28" width="58" height="22" rx="4" fill="' . $accent . '"/></g>';
 				break;
 			default: // poster, slideshow, magazine, minimal and the layouts of other plugins
-				$out .= ( 'minimal' === $layout ? '' : '<rect width="240" height="180" fill="' . $ink . '" opacity=".06"/>' ) . $text( 120, 96, 17, $short, $ink ) . $pill;
+				$lines = self::lines( $words, 18 ); // the whole heading, on two lines at most
+				$out  .= ( 'minimal' === $layout || '' !== $photo ? '' : '<rect width="240" height="180" fill="' . $ink . '" opacity=".06"/>' );
+				foreach ( $lines as $n => $line ) {
+					$out .= $text( 120, ( 1 === count( $lines ) ? 96 : 84 ) + $n * 22, 17, $line, $ink );
+				}
+				$out .= $pill;
 		}
 		return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' . self::W . ' ' . self::H . '" width="' . self::W . '" height="' . self::H . '">' . $out . '</svg>';
 	}

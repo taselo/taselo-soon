@@ -481,7 +481,7 @@ final class Texts {
 			'Show it now' => __( 'Show it now', 'taselo-soon' ),
 			'Cancel' => __( 'Cancel', 'taselo-soon' ),
 			/* translators: %s: a name or words. */
-			'On: visitors see %s.' => __( 'On: visitors see %s.', 'taselo-soon' ),
+			'On: visitors see “%s”.' => __( 'On: visitors see “%s”.', 'taselo-soon' ),
 			/* translators: %s: a name or words. */
 			'Move %s to the trash?' => __( 'Move %s to the trash?', 'taselo-soon' ),
 			'Visitors see it now: they will see another waiting page, or your site if there is none.' => __( 'Visitors see it now: they will see another waiting page, or your site if there is none.', 'taselo-soon' ),
@@ -489,24 +489,24 @@ final class Texts {
 			/* translators: %s: a name or words. */
 			'%s is in the trash.' => __( '%s is in the trash.', 'taselo-soon' ),
 			/* translators: %1$s: a name or words, %2$s: a name or words. */
-			'At %1$s Soon emails 1 person that %2$s is open.' => __( 'At %1$s Soon emails 1 person that %2$s is open.', 'taselo-soon' ),
+			'At %1$s Soon emails 1 person that “%2$s” is open.' => __( 'At %1$s Soon emails 1 person that “%2$s” is open.', 'taselo-soon' ),
 			/* translators: %1$s: a name or words, %2$d: a number, %3$s: a name or words. */
-			'At %1$s Soon emails %2$d people that %3$s is open.' => __( 'At %1$s Soon emails %2$d people that %3$s is open.', 'taselo-soon' ),
+			'At %1$s Soon emails %2$d people that “%3$s” is open.' => __( 'At %1$s Soon emails %2$d people that “%3$s” is open.', 'taselo-soon' ),
 			'Do not send' => __( 'Do not send', 'taselo-soon' ),
 			'Not sent: they are told the next time the page goes.' => __( 'Not sent: they are told the next time the page goes.', 'taselo-soon' ),
 			'Show a waiting page to visitors' => __( 'Show a waiting page to visitors', 'taselo-soon' ),
 			'Show the waiting page to visitors?' => __( 'Show the waiting page to visitors?', 'taselo-soon' ),
 			/* translators: %s: a name or words. */
-			'Visitors will see %s instead of your site. You, and the roles you chose, keep seeing the real site.' => __( 'Visitors will see %s instead of your site. You, and the roles you chose, keep seeing the real site.', 'taselo-soon' ),
+			'Visitors will see “%s” instead of your site. You, and the roles you chose, keep seeing the real site.' => __( 'Visitors will see “%s” instead of your site. You, and the roles you chose, keep seeing the real site.', 'taselo-soon' ),
 			'Turn it on' => __( 'Turn it on', 'taselo-soon' ),
 			'On: visitors see the waiting page.' => __( 'On: visitors see the waiting page.', 'taselo-soon' ),
 			'Off: visitors see your site.' => __( 'Off: visitors see your site.', 'taselo-soon' ),
 			'Publish a waiting page first: until then visitors keep seeing your site.' => __( 'Publish a waiting page first: until then visitors keep seeing your site.', 'taselo-soon' ),
 			/* translators: %1$s: a name or words, %2$s: a name or words. */
-			'Closed today (%1$s): visitors see %2$s until midnight. You keep seeing the real site.' => __( 'Closed today (%1$s): visitors see %2$s until midnight. You keep seeing the real site.', 'taselo-soon' ),
+			'Closed today (%1$s): visitors see “%2$s” until midnight. You keep seeing the real site.' => __( 'Closed today (%1$s): visitors see “%2$s” until midnight. You keep seeing the real site.', 'taselo-soon' ),
 			'a closure planned' => __( 'a closure planned', 'taselo-soon' ),
 			/* translators: %s: a name or words. */
-			'Visitors see %s instead of your site. You keep seeing the real site.' => __( 'Visitors see %s instead of your site. You keep seeing the real site.', 'taselo-soon' ),
+			'Visitors see “%s” instead of your site. You keep seeing the real site.' => __( 'Visitors see “%s” instead of your site. You keep seeing the real site.', 'taselo-soon' ),
 			'Visitors see your site. Turn it on, and they see a waiting page instead.' => __( 'Visitors see your site. Turn it on, and they see a waiting page instead.', 'taselo-soon' ),
 			'Google is told the site is closed for now and to come back later: it keeps its place.' => __( 'Google is told the site is closed for now and to come back later: it keeps its place.', 'taselo-soon' ),
 			'Google is told not to list the waiting page.' => __( 'Google is told not to list the waiting page.', 'taselo-soon' ),
@@ -531,7 +531,7 @@ final class Texts {
 			'Every year, on the same days' => __( 'Every year, on the same days', 'taselo-soon' ),
 			'Days of the week' => __( 'Days of the week', 'taselo-soon' ),
 			/* translators: %s: a name or words. */
-			'The same as the switch: %s' => __( 'The same as the switch: %s', 'taselo-soon' ),
+			'The same as the switch: “%s”' => __( 'The same as the switch: “%s”', 'taselo-soon' ),
 			'The same as the switch' => __( 'The same as the switch', 'taselo-soon' ),
 			'Name, for you: Christmas, Sundays' => __( 'Name, for you: Christmas, Sundays', 'taselo-soon' ),
 			'Name of the closure' => __( 'Name of the closure', 'taselo-soon' ),
@@ -542,8 +542,10 @@ final class Texts {
 			'Add a closure' => __( 'Add a closure', 'taselo-soon' ),
 			'Holidays, Sundays, a stocktaking day: on these days the waiting page shows by itself, even with Soon off.' => __( 'Holidays, Sundays, a stocktaking day: on these days the waiting page shows by itself, even with Soon off.', 'taselo-soon' ),
 			'Who it is for' => __( 'Who it is for', 'taselo-soon' ),
+			'Marco, a client' => __( 'Marco, a client', 'taselo-soon' ),
+			'Eight letters or numbers' => __( 'Eight letters or numbers', 'taselo-soon' ),
+			'Last day (if you want one)' => __( 'Last day (if you want one)', 'taselo-soon' ),
 			'Password (if you want one)' => __( 'Password (if you want one)', 'taselo-soon' ),
-			'Last day it works (you can leave it empty)' => __( 'Last day it works (you can leave it empty)', 'taselo-soon' ),
 			/* translators: %s: a name or words. */
 			'Password: %s' => __( 'Password: %s', 'taselo-soon' ),
 			'Works until you delete it' => __( 'Works until you delete it', 'taselo-soon' ),
@@ -647,7 +649,9 @@ final class Texts {
 			'Show it arriving again' => __( 'Show it arriving again', 'taselo-soon' ),
 			'The preview could not be loaded.' => __( 'The preview could not be loaded.', 'taselo-soon' ),
 			'The page has no words yet: write them in Words.' => __( 'The page has no words yet: write them in Words.', 'taselo-soon' ),
-			'Go to Words' => __( 'Go to Words', 'taselo-soon' ),
+			'Choose a picture' => __( 'Choose a picture', 'taselo-soon' ),
+			'Choose the day' => __( 'Choose the day', 'taselo-soon' ),
+			'Write the heading' => __( 'Write the heading', 'taselo-soon' ),
 			/* translators: %s: a name or words. */
 			'%s is made for a picture: choose one under Photos. Until then it shows a soft colour.' => __( '%s is made for a picture: choose one under Photos. Until then it shows a soft colour.', 'taselo-soon' ),
 			'Slideshow needs two pictures or more: add them under Photos.' => __( 'Slideshow needs two pictures or more: add them under Photos.', 'taselo-soon' ),
@@ -751,6 +755,7 @@ final class Texts {
 			'The first steps stay at the top of the options, and tick themselves as you go.' => __( 'The first steps stay at the top of the options, and tick themselves as you go.', 'taselo-soon' ),
 			'Read the guide' => __( 'Read the guide', 'taselo-soon' ),
 			'Start: write the words' => __( 'Start: write the words', 'taselo-soon' ),
+			'Start: make the words yours' => __( 'Start: make the words yours', 'taselo-soon' ),
 			'Help' => __( 'Help', 'taselo-soon' ),
 			'Show the first steps' => __( 'Show the first steps', 'taselo-soon' ),
 			'Save' => __( 'Save', 'taselo-soon' ),

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: taselo-soon 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/taselo-soon\n"
-"POT-Creation-Date: 2026-12-19 04:12+0100\n"
+"POT-Creation-Date: 2026-12-19 04:48+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
 #: framework/Admin_Page.php:68 framework/Hub.php:270 framework/Options.php:51
-#: includes/Texts.php:594
+#: includes/Texts.php:596
 msgid "Settings"
 msgstr ""
 
@@ -91,7 +91,7 @@ msgstr ""
 msgid "Your Taselo plugins"
 msgstr ""
 
-#: framework/Hub.php:181 includes/Texts.php:628
+#: framework/Hub.php:181 includes/Texts.php:630
 msgid "Open"
 msgstr ""
 
@@ -145,7 +145,7 @@ msgstr ""
 msgid "On WordPress.org"
 msgstr ""
 
-#: framework/Hub.php:368 includes/Texts.php:674
+#: framework/Hub.php:368 includes/Texts.php:678
 msgid "Close"
 msgstr ""
 
@@ -186,11 +186,11 @@ msgstr ""
 msgid "Visitors see the waiting page. You see the real site."
 msgstr ""
 
-#: includes/Editor.php:124 includes/Texts.php:642
+#: includes/Editor.php:124 includes/Texts.php:644
 msgid "This waiting page has been deleted."
 msgstr ""
 
-#: includes/Editor.php:140 includes/Texts.php:643
+#: includes/Editor.php:140 includes/Texts.php:645
 msgid "Someone else has changed this waiting page."
 msgstr ""
 
@@ -301,17 +301,17 @@ msgid "Thank you for waiting: the doors are open. Come and see us."
 msgstr ""
 
 #. translators: %s: the name of the person, as they gave it.
-#: includes/Mail.php:92
+#: includes/Mail.php:94
 #, php-format
 msgid "Hello %s,"
 msgstr ""
 
-#: includes/Mail.php:92
+#: includes/Mail.php:94
 msgid "Hello,"
 msgstr ""
 
 #. translators: %s: the name of the site.
-#: includes/Mail.php:95
+#: includes/Mail.php:97
 #, php-format
 msgid "You get this email once, because you asked %s to tell you when it opens. Write back if you want your address deleted."
 msgstr ""
@@ -324,7 +324,7 @@ msgstr ""
 msgid "Taselo Soon sign-ups"
 msgstr ""
 
-#: includes/People.php:203 includes/Texts.php:587
+#: includes/People.php:203 includes/Texts.php:589
 msgid "Sign-ups"
 msgstr ""
 
@@ -332,7 +332,7 @@ msgstr ""
 msgid "Email address"
 msgstr ""
 
-#: includes/People.php:207 includes/Texts.php:771
+#: includes/People.php:207 includes/Texts.php:776
 msgid "Name"
 msgstr ""
 
@@ -364,11 +364,11 @@ msgstr ""
 msgid "Waiting pages"
 msgstr ""
 
-#: includes/Plugin.php:45 includes/Texts.php:659
+#: includes/Plugin.php:45 includes/Texts.php:663
 msgid "Name of this waiting page"
 msgstr ""
 
-#: includes/Plugin.php:67 includes/Texts.php:672
+#: includes/Plugin.php:67 includes/Texts.php:676
 msgid "Layout"
 msgstr ""
 
@@ -392,11 +392,11 @@ msgstr ""
 msgid "On the page"
 msgstr ""
 
-#: includes/Plugin.php:73 includes/Plugin.php:99 includes/Texts.php:696
+#: includes/Plugin.php:73 includes/Plugin.php:99 includes/Texts.php:700
 msgid "Words"
 msgstr ""
 
-#: includes/Plugin.php:74 includes/Texts.php:736
+#: includes/Plugin.php:74 includes/Texts.php:740
 msgid "Use it"
 msgstr ""
 
@@ -416,15 +416,15 @@ msgstr ""
 msgid "Left"
 msgstr ""
 
-#: includes/Plugin.php:82 includes/Plugin.php:89
-msgid "Picture"
+#: includes/Plugin.php:82
+msgid "Picture side"
 msgstr ""
 
 #: includes/Plugin.php:82
 msgid "Right"
 msgstr ""
 
-#: includes/Plugin.php:84 includes/Texts.php:768
+#: includes/Plugin.php:84 includes/Texts.php:773
 msgid "Background"
 msgstr ""
 
@@ -432,7 +432,7 @@ msgstr ""
 msgid "Automatic: white or black, whichever reads better on the background."
 msgstr ""
 
-#: includes/Plugin.php:85 includes/Texts.php:767
+#: includes/Plugin.php:85 includes/Texts.php:772
 msgid "Text"
 msgstr ""
 
@@ -463,6 +463,10 @@ msgstr ""
 #: includes/Plugin.php:87 includes/Texts.php:317
 #: layouts/typewriter/layout.php:7
 msgid "Typewriter"
+msgstr ""
+
+#: includes/Plugin.php:89
+msgid "Picture"
 msgstr ""
 
 #: includes/Plugin.php:89
@@ -541,7 +545,7 @@ msgstr ""
 msgid "Round corners"
 msgstr ""
 
-#: includes/Plugin.php:101 includes/Plugin.php:103 includes/Texts.php:667
+#: includes/Plugin.php:101 includes/Plugin.php:103 includes/Texts.php:671
 msgid "Automatic"
 msgstr ""
 
@@ -601,7 +605,7 @@ msgstr ""
 msgid "A few lines"
 msgstr ""
 
-#: includes/Plugin.php:110 includes/Texts.php:698
+#: includes/Plugin.php:110 includes/Texts.php:702
 msgid "Button"
 msgstr ""
 
@@ -641,7 +645,7 @@ msgstr ""
 msgid "How far the work is"
 msgstr ""
 
-#: includes/Plugin.php:116 includes/Texts.php:697
+#: includes/Plugin.php:116 includes/Texts.php:701
 msgid "Tell me when you open"
 msgstr ""
 
@@ -689,7 +693,7 @@ msgstr ""
 msgid "Thank you: we will write when we open."
 msgstr ""
 
-#: includes/Plugin.php:122 includes/Texts.php:665
+#: includes/Plugin.php:122 includes/Texts.php:669
 msgid "Phone"
 msgstr ""
 
@@ -717,7 +721,7 @@ msgstr ""
 msgid "The number: a tap opens a chat with you."
 msgstr ""
 
-#: includes/Plugin.php:132 includes/Texts.php:625
+#: includes/Plugin.php:132 includes/Texts.php:627
 msgid "Closed for now"
 msgstr ""
 
@@ -925,7 +929,7 @@ msgstr ""
 msgid "Tick the box to agree first."
 msgstr ""
 
-#: includes/Site.php:161 includes/Texts.php:596
+#: includes/Site.php:161 includes/Texts.php:598
 msgid "It did not work. Try again."
 msgstr ""
 
@@ -2793,7 +2797,7 @@ msgstr ""
 #. translators: %s: a name or words.
 #: includes/Texts.php:484
 #, php-format
-msgid "On: visitors see %s."
+msgid "On: visitors see “%s”."
 msgstr ""
 
 #. translators: %s: a name or words.
@@ -2819,13 +2823,13 @@ msgstr ""
 #. translators: %1$s: a name or words, %2$s: a name or words.
 #: includes/Texts.php:492
 #, php-format
-msgid "At %1$s Soon emails 1 person that %2$s is open."
+msgid "At %1$s Soon emails 1 person that “%2$s” is open."
 msgstr ""
 
 #. translators: %1$s: a name or words, %2$d: a number, %3$s: a name or words.
 #: includes/Texts.php:494
 #, php-format
-msgid "At %1$s Soon emails %2$d people that %3$s is open."
+msgid "At %1$s Soon emails %2$d people that “%3$s” is open."
 msgstr ""
 
 #: includes/Texts.php:495
@@ -2847,7 +2851,7 @@ msgstr ""
 #. translators: %s: a name or words.
 #: includes/Texts.php:500
 #, php-format
-msgid "Visitors will see %s instead of your site. You, and the roles you chose, keep seeing the real site."
+msgid "Visitors will see “%s” instead of your site. You, and the roles you chose, keep seeing the real site."
 msgstr ""
 
 #: includes/Texts.php:501
@@ -2869,7 +2873,7 @@ msgstr ""
 #. translators: %1$s: a name or words, %2$s: a name or words.
 #: includes/Texts.php:506
 #, php-format
-msgid "Closed today (%1$s): visitors see %2$s until midnight. You keep seeing the real site."
+msgid "Closed today (%1$s): visitors see “%2$s” until midnight. You keep seeing the real site."
 msgstr ""
 
 #: includes/Texts.php:507
@@ -2879,7 +2883,7 @@ msgstr ""
 #. translators: %s: a name or words.
 #: includes/Texts.php:509
 #, php-format
-msgid "Visitors see %s instead of your site. You keep seeing the real site."
+msgid "Visitors see “%s” instead of your site. You keep seeing the real site."
 msgstr ""
 
 #: includes/Texts.php:510
@@ -2967,7 +2971,7 @@ msgstr ""
 #. translators: %s: a name or words.
 #: includes/Texts.php:534
 #, php-format
-msgid "The same as the switch: %s"
+msgid "The same as the switch: “%s”"
 msgstr ""
 
 #: includes/Texts.php:535
@@ -3009,838 +3013,858 @@ msgid "Who it is for"
 msgstr ""
 
 #: includes/Texts.php:545
-msgid "Password (if you want one)"
+msgid "Marco, a client"
 msgstr ""
 
 #: includes/Texts.php:546
-msgid "Last day it works (you can leave it empty)"
+msgid "Eight letters or numbers"
+msgstr ""
+
+#: includes/Texts.php:547
+msgid "Last day (if you want one)"
+msgstr ""
+
+#: includes/Texts.php:548
+msgid "Password (if you want one)"
 msgstr ""
 
 #. translators: %s: a name or words.
-#: includes/Texts.php:548
+#: includes/Texts.php:550
 #, php-format
 msgid "Password: %s"
 msgstr ""
 
-#: includes/Texts.php:549
-msgid "Works until you delete it"
-msgstr ""
-
-#. translators: %s: a name or words.
 #: includes/Texts.php:551
-#, php-format
-msgid "Ended on %s"
+msgid "Works until you delete it"
 msgstr ""
 
 #. translators: %s: a name or words.
 #: includes/Texts.php:553
 #, php-format
+msgid "Ended on %s"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:555
+#, php-format
 msgid "Works until %s"
 msgstr ""
 
-#: includes/Texts.php:554
+#: includes/Texts.php:556
 msgid "Copy the link"
 msgstr ""
 
-#: includes/Texts.php:555
+#: includes/Texts.php:557
 msgid "Deleted: the link does not work any more."
 msgstr ""
 
-#: includes/Texts.php:556
+#: includes/Texts.php:558
 msgid "No links yet."
 msgstr ""
 
-#: includes/Texts.php:557
+#: includes/Texts.php:559
 msgid "Make a link"
 msgstr ""
 
-#: includes/Texts.php:558
+#: includes/Texts.php:560
 msgid "A password needs eight letters or numbers at least."
 msgstr ""
 
-#: includes/Texts.php:559
+#: includes/Texts.php:561
 msgid "That password is taken: the link has a secret key instead."
 msgstr ""
 
-#: includes/Texts.php:560
+#: includes/Texts.php:562
 msgid "Link made: copy it and send it."
 msgstr ""
 
-#: includes/Texts.php:561
+#: includes/Texts.php:563
 msgid "Whoever opens a preview link sees the real site without logging in, until you delete the link."
 msgstr ""
 
-#: includes/Texts.php:562
+#: includes/Texts.php:564
 msgid "With a password, visitors can also come in from the Keyhole layout."
 msgstr ""
 
-#: includes/Texts.php:563
+#: includes/Texts.php:565
 msgid "Pages left open"
 msgstr ""
 
 #. translators: %s: a name or words.
-#: includes/Texts.php:565
+#: includes/Texts.php:567
 #, php-format
 msgid "Take away %s"
 msgstr ""
 
-#: includes/Texts.php:566
+#: includes/Texts.php:568
 msgid "Search pages and posts"
 msgstr ""
 
-#: includes/Texts.php:567
+#: includes/Texts.php:569
 msgid "Nothing found."
 msgstr ""
 
-#: includes/Texts.php:568
+#: includes/Texts.php:570
 msgid "They keep seeing the real site"
 msgstr ""
 
-#: includes/Texts.php:569
+#: includes/Texts.php:571
 msgid "When they are logged in. Administrators always do."
 msgstr ""
 
-#: includes/Texts.php:570
+#: includes/Texts.php:572
 msgid "When they are logged in. Administrators choose who."
 msgstr ""
 
-#: includes/Texts.php:571
+#: includes/Texts.php:573
 msgid "Everyone sees these as usual: your terms, a page you share. The privacy policy is always open."
 msgstr ""
 
-#: includes/Texts.php:572
+#: includes/Texts.php:574
 msgid "Who can make waiting pages"
 msgstr ""
 
-#: includes/Texts.php:573
+#: includes/Texts.php:575
 msgid "Administrators"
 msgstr ""
 
-#: includes/Texts.php:574
+#: includes/Texts.php:576
 msgid "Only who looks after the site."
 msgstr ""
 
-#: includes/Texts.php:575
+#: includes/Texts.php:577
 msgid "Editors and administrators"
 msgstr ""
 
-#: includes/Texts.php:576
+#: includes/Texts.php:578
 msgid "Who can change every page of the site."
 msgstr ""
 
-#: includes/Texts.php:577
+#: includes/Texts.php:579
 msgid "Authors too"
 msgstr ""
 
-#: includes/Texts.php:578
+#: includes/Texts.php:580
 msgid "Who writes and publishes posts. They see and change every waiting page, and turn Soon on and off."
 msgstr ""
 
 #. translators: %d: a number.
-#: includes/Texts.php:580
+#: includes/Texts.php:582
 #, php-format
 msgid "Deleting the plugin will also delete all the waiting pages (now %d), with their drafts, styles and trash, the closures, the preview links and the email addresses of Sign-ups, for good. The pictures of your media library stay."
 msgstr ""
 
-#: includes/Texts.php:581
+#: includes/Texts.php:583
 msgid "If Taselo Soon is deleted"
 msgstr ""
 
-#: includes/Texts.php:582
+#: includes/Texts.php:584
 msgid "Keep the waiting pages"
 msgstr ""
 
-#: includes/Texts.php:583
+#: includes/Texts.php:585
 msgid "They come back if you install it again."
 msgstr ""
 
-#: includes/Texts.php:584
+#: includes/Texts.php:586
 msgid "Delete them too"
 msgstr ""
 
-#: includes/Texts.php:585
+#: includes/Texts.php:587
 msgid "For good, with their drafts, styles, trash, closures and sign-ups."
 msgstr ""
 
-#: includes/Texts.php:586
+#: includes/Texts.php:588
 msgid "Send it to"
 msgstr ""
 
-#: includes/Texts.php:588
+#: includes/Texts.php:590
 msgid "Email me at each new sign-up"
 msgstr ""
 
-#: includes/Texts.php:589
+#: includes/Texts.php:591
 msgid "On the waiting page"
 msgstr ""
 
-#: includes/Texts.php:590
+#: includes/Texts.php:592
 msgid "Show a small Log in button"
 msgstr ""
 
-#: includes/Texts.php:591
+#: includes/Texts.php:593
 msgid "For you, when you open the site from your phone."
 msgstr ""
 
-#: includes/Texts.php:592
+#: includes/Texts.php:594
 msgid "Statistics code"
 msgstr ""
 
-#: includes/Texts.php:593
+#: includes/Texts.php:595
 msgid "Paste the code from Google Analytics or another service. It goes on the waiting page only."
 msgstr ""
 
-#: includes/Texts.php:595
+#: includes/Texts.php:597
 msgid "Saved"
 msgstr ""
 
-#: includes/Texts.php:597
+#: includes/Texts.php:599
 msgid "Restore"
 msgstr ""
 
-#: includes/Texts.php:598
+#: includes/Texts.php:600
 msgid "Delete for good"
 msgstr ""
 
 #. translators: %s: a name or words.
-#: includes/Texts.php:600
+#: includes/Texts.php:602
 #, php-format
 msgid "Delete %s for good?"
 msgstr ""
 
-#: includes/Texts.php:601
+#: includes/Texts.php:603
 msgid "It cannot be brought back."
 msgstr ""
 
-#: includes/Texts.php:602
+#: includes/Texts.php:604
 msgid "The trash is empty."
 msgstr ""
 
-#: includes/Texts.php:603
+#: includes/Texts.php:605
 msgid "Trash"
 msgstr ""
 
-#: includes/Texts.php:604
+#: includes/Texts.php:606
 msgid "Download as CSV"
 msgstr ""
 
-#: includes/Texts.php:605
+#: includes/Texts.php:607
 msgid "Search addresses and names"
 msgstr ""
 
-#: includes/Texts.php:606
+#: includes/Texts.php:608
 msgid "One address."
 msgstr ""
 
 #. translators: %d: a number.
-#: includes/Texts.php:608
+#: includes/Texts.php:610
 #, php-format
 msgid "%d addresses."
 msgstr ""
 
-#: includes/Texts.php:609
+#: includes/Texts.php:611
 msgid "told we opened"
 msgstr ""
 
 #. translators: %s: a name or words.
-#: includes/Texts.php:611
+#: includes/Texts.php:613
 #, php-format
 msgid "Delete %s?"
 msgstr ""
 
-#: includes/Texts.php:612
+#: includes/Texts.php:614
 msgid "Delete"
 msgstr ""
 
-#: includes/Texts.php:613
+#: includes/Texts.php:615
 msgid "No address has these words."
 msgstr ""
 
-#: includes/Texts.php:614
+#: includes/Texts.php:616
 msgid "No sign-ups yet. They come from \"Tell me when you open\", in the Words of a waiting page."
 msgstr ""
 
-#: includes/Texts.php:615
+#: includes/Texts.php:617
 msgid "Deleted"
 msgstr ""
 
-#: includes/Texts.php:616
-msgid "Addresses left with the box ticked: they stay on your site, and Soon writes to them once when you open."
-msgstr ""
-
-#. translators: %d: a number.
 #: includes/Texts.php:618
-#, php-format
-msgid "%d seen"
+msgid "Addresses left with the box ticked: they stay on your site, and Soon writes to them once when you open."
 msgstr ""
 
 #. translators: %d: a number.
 #: includes/Texts.php:620
 #, php-format
+msgid "%d seen"
+msgstr ""
+
+#. translators: %d: a number.
+#: includes/Texts.php:622
+#, php-format
 msgid "%d signed up"
 msgstr ""
 
-#: includes/Texts.php:621
+#: includes/Texts.php:623
 msgid "Not published yet"
 msgstr ""
 
-#: includes/Texts.php:622
+#: includes/Texts.php:624
 msgid "Visitors see it now"
 msgstr ""
 
-#: includes/Texts.php:623
+#: includes/Texts.php:625
 msgid "Changes not published"
 msgstr ""
 
-#: includes/Texts.php:624
+#: includes/Texts.php:626
 msgid "Ready"
 msgstr ""
 
 #. translators: %s: a name or words.
-#: includes/Texts.php:627
+#: includes/Texts.php:629
 #, php-format
 msgid "Actions for %s"
 msgstr ""
 
-#: includes/Texts.php:629
+#: includes/Texts.php:631
 msgid "Show it to visitors"
 msgstr ""
 
-#: includes/Texts.php:630
+#: includes/Texts.php:632
 msgid "Rename"
 msgstr ""
 
-#: includes/Texts.php:631
+#: includes/Texts.php:633
 msgid "Duplicate"
 msgstr ""
 
-#: includes/Texts.php:632
+#: includes/Texts.php:634
 msgid "Live"
 msgstr ""
 
-#: includes/Texts.php:633
+#: includes/Texts.php:635
 msgid "No waiting page has these words."
 msgstr ""
 
-#: includes/Texts.php:634
+#: includes/Texts.php:636
 msgid "No waiting pages yet"
 msgstr ""
 
-#: includes/Texts.php:635
+#: includes/Texts.php:637
 msgid "A new site on the way, works, holidays, a day of stocktaking: a page that tells visitors what is happening, and when you are back."
 msgstr ""
 
-#: includes/Texts.php:636
+#: includes/Texts.php:638
 msgid "Publish"
 msgstr ""
 
-#: includes/Texts.php:637
+#: includes/Texts.php:639
 msgid "Published"
 msgstr ""
 
-#: includes/Texts.php:638
+#: includes/Texts.php:640
 msgid "Saving…"
 msgstr ""
 
-#: includes/Texts.php:639
+#: includes/Texts.php:641
 msgid "Draft saved"
 msgstr ""
 
-#: includes/Texts.php:640
+#: includes/Texts.php:642
 msgid "Not saved"
 msgstr ""
 
-#: includes/Texts.php:641
+#: includes/Texts.php:643
 msgid "Try again"
 msgstr ""
 
-#: includes/Texts.php:644
+#: includes/Texts.php:646
 msgid "Load their version"
 msgstr ""
 
-#: includes/Texts.php:645
+#: includes/Texts.php:647
 msgid "Keep mine"
 msgstr ""
 
-#: includes/Texts.php:646
+#: includes/Texts.php:648
 msgid "Preview"
 msgstr ""
 
-#: includes/Texts.php:647
+#: includes/Texts.php:649
 msgid "Show it arriving again"
 msgstr ""
 
-#: includes/Texts.php:648
+#: includes/Texts.php:650
 msgid "The preview could not be loaded."
 msgstr ""
 
-#: includes/Texts.php:649
+#: includes/Texts.php:651
 msgid "The page has no words yet: write them in Words."
 msgstr ""
 
-#: includes/Texts.php:650
-msgid "Go to Words"
+#: includes/Texts.php:652
+msgid "Choose a picture"
+msgstr ""
+
+#: includes/Texts.php:653
+msgid "Choose the day"
+msgstr ""
+
+#: includes/Texts.php:654
+msgid "Write the heading"
 msgstr ""
 
 #. translators: %s: a name or words.
-#: includes/Texts.php:652
+#: includes/Texts.php:656
 #, php-format
 msgid "%s is made for a picture: choose one under Photos. Until then it shows a soft colour."
 msgstr ""
 
-#: includes/Texts.php:653
+#: includes/Texts.php:657
 msgid "Slideshow needs two pictures or more: add them under Photos."
 msgstr ""
 
-#: includes/Texts.php:654
+#: includes/Texts.php:658
 msgid "Photo mosaic looks best with four pictures or more: add them under Photos."
 msgstr ""
 
-#: includes/Texts.php:655
+#: includes/Texts.php:659
 msgid "Keyhole lets in who has a password: make one in Preview links, on the first page of Soon."
 msgstr ""
 
-#: includes/Texts.php:656
+#: includes/Texts.php:660
 msgid "Go there"
 msgstr ""
 
-#: includes/Texts.php:657
+#: includes/Texts.php:661
 msgid "Countdown counts the days to the opening: choose the day in Words."
 msgstr ""
 
-#: includes/Texts.php:658
+#: includes/Texts.php:662
 msgid "The opening day has passed: the countdown stays at zero. Change the day in Words."
 msgstr ""
 
-#: includes/Texts.php:660
+#: includes/Texts.php:664
 msgid "Undo"
 msgstr ""
 
-#: includes/Texts.php:661
+#: includes/Texts.php:665
 msgid "Redo"
 msgstr ""
 
-#: includes/Texts.php:662
+#: includes/Texts.php:666
 msgid "Preview size"
 msgstr ""
 
-#: includes/Texts.php:663
+#: includes/Texts.php:667
 msgid "Computer"
 msgstr ""
 
-#: includes/Texts.php:664
+#: includes/Texts.php:668
 msgid "Tablet"
 msgstr ""
 
-#: includes/Texts.php:666
+#: includes/Texts.php:670
 msgid "Not saved yet. Check the connection and try again."
 msgstr ""
 
-#: includes/Texts.php:668
+#: includes/Texts.php:672
 msgid "This text may be hard to read on this background."
 msgstr ""
 
-#: includes/Texts.php:669
+#: includes/Texts.php:673
 msgid "Choose"
 msgstr ""
 
-#: includes/Texts.php:670
+#: includes/Texts.php:674
 msgid "Remove"
 msgstr ""
 
-#: includes/Texts.php:671
+#: includes/Texts.php:675
 msgid "Change"
 msgstr ""
 
-#: includes/Texts.php:673
+#: includes/Texts.php:677
 msgid "Change layout"
 msgstr ""
 
-#: includes/Texts.php:675
+#: includes/Texts.php:679
 msgid "Each screen has its own: choose the screen at the top."
 msgstr ""
 
-#: includes/Texts.php:676
+#: includes/Texts.php:680
 msgid "Name of the style"
 msgstr ""
 
-#: includes/Texts.php:677
+#: includes/Texts.php:681
 msgid "Update with this design"
 msgstr ""
 
-#: includes/Texts.php:678
+#: includes/Texts.php:682
 msgid "Your waiting pages do not change."
 msgstr ""
 
-#: includes/Texts.php:679
+#: includes/Texts.php:683
 msgid "Save the design of this page as a style, to use it in others."
 msgstr ""
 
-#: includes/Texts.php:680
+#: includes/Texts.php:684
 msgid "Save as a style"
 msgstr ""
 
-#: includes/Texts.php:681
+#: includes/Texts.php:685
 msgid "My style"
 msgstr ""
 
-#: includes/Texts.php:682
+#: includes/Texts.php:686
 msgid "Simple"
 msgstr ""
 
 #. translators: %s: a name or words.
-#: includes/Texts.php:684
+#: includes/Texts.php:688
 #, php-format
 msgid "%s · changed"
 msgstr ""
 
-#: includes/Texts.php:685
+#: includes/Texts.php:689
 msgid "Quick styles"
 msgstr ""
 
-#: includes/Texts.php:686
+#: includes/Texts.php:690
 msgid "One click sets the whole look, on every screen; change anything after."
 msgstr ""
 
-#: includes/Texts.php:687
+#: includes/Texts.php:691
 msgid "Styles"
 msgstr ""
 
-#: includes/Texts.php:688
+#: includes/Texts.php:692
 msgid "My styles"
 msgstr ""
 
-#: includes/Texts.php:689
+#: includes/Texts.php:693
 msgid "Add pictures"
 msgstr ""
 
-#: includes/Texts.php:690
+#: includes/Texts.php:694
 msgid "More pictures"
 msgstr ""
 
-#: includes/Texts.php:691
+#: includes/Texts.php:695
 msgid "Add"
 msgstr ""
 
-#: includes/Texts.php:692
+#: includes/Texts.php:696
 msgid "More pictures, for Slideshow"
 msgstr ""
 
-#: includes/Texts.php:693
+#: includes/Texts.php:697
 msgid "They take turns after the first picture, up to twelve in all. Their descriptions come from the media library."
 msgstr ""
 
 #. translators: %d: a number.
-#: includes/Texts.php:695
+#: includes/Texts.php:699
 #, php-format
 msgid "Take away picture %d"
 msgstr ""
 
-#: includes/Texts.php:699
+#: includes/Texts.php:703
 msgid "How to reach you"
 msgstr ""
 
-#: includes/Texts.php:700
+#: includes/Texts.php:704
 msgid "Social pages"
 msgstr ""
 
-#: includes/Texts.php:701
+#: includes/Texts.php:705
 msgid "Seen"
 msgstr ""
 
-#: includes/Texts.php:702
+#: includes/Texts.php:706
 msgid "Signed up"
 msgstr ""
 
-#: includes/Texts.php:703
+#: includes/Texts.php:707
 msgid "Start again from zero"
 msgstr ""
 
-#: includes/Texts.php:704
+#: includes/Texts.php:708
 msgid "Start again from zero?"
 msgstr ""
 
-#: includes/Texts.php:705
+#: includes/Texts.php:709
 msgid "The numbers of this page go back to zero. The sign-ups stay."
 msgstr ""
 
-#: includes/Texts.php:706
+#: includes/Texts.php:710
 msgid "Numbers"
 msgstr ""
 
 #. translators: %s: a name or words.
-#: includes/Texts.php:708
+#: includes/Texts.php:712
 #, php-format
 msgid "Since %s, on this site only. Visits by people who are logged in do not count."
 msgstr ""
 
-#: includes/Texts.php:709
+#: includes/Texts.php:713
 msgid "They start when visitors see the page. Visits by people who are logged in do not count."
 msgstr ""
 
-#: includes/Texts.php:710
+#: includes/Texts.php:714
 msgid "Back to the published version"
 msgstr ""
 
-#: includes/Texts.php:711
+#: includes/Texts.php:715
 msgid "Back to the published version?"
 msgstr ""
 
-#: includes/Texts.php:712
+#: includes/Texts.php:716
 msgid "The changes since the last Publish will be lost."
 msgstr ""
 
-#: includes/Texts.php:713
+#: includes/Texts.php:717
 msgid "Show it to visitors now"
 msgstr ""
 
-#: includes/Texts.php:714
+#: includes/Texts.php:718
 msgid "Show this page to visitors now?"
 msgstr ""
 
-#: includes/Texts.php:715
+#: includes/Texts.php:719
 msgid "On: visitors see this page."
 msgstr ""
 
-#: includes/Texts.php:716
+#: includes/Texts.php:720
 msgid "Turn Soon off"
 msgstr ""
 
-#: includes/Texts.php:717
+#: includes/Texts.php:721
 msgid "Publish it first: then it can be shown to visitors."
 msgstr ""
 
-#: includes/Texts.php:718
+#: includes/Texts.php:722
 msgid "Visitors see this page now, instead of your site."
 msgstr ""
 
-#: includes/Texts.php:719
+#: includes/Texts.php:723
 msgid "Your latest changes go there when you choose Publish."
 msgstr ""
 
-#: includes/Texts.php:720
+#: includes/Texts.php:724
 msgid "Published, and ready to show."
 msgstr ""
 
-#: includes/Texts.php:721
+#: includes/Texts.php:725
 msgid "One person is waiting to be told."
 msgstr ""
 
 #. translators: %d: a number.
-#: includes/Texts.php:723
+#: includes/Texts.php:727
 #, php-format
 msgid "%d people are waiting to be told."
 msgstr ""
 
-#: includes/Texts.php:724
+#: includes/Texts.php:728
 msgid "The picture has no description, for who cannot see it."
 msgstr ""
 
-#: includes/Texts.php:725
+#: includes/Texts.php:729
 msgid "The button has no link yet: write where it goes, in Words."
 msgstr ""
 
-#: includes/Texts.php:726
+#: includes/Texts.php:730
 msgid "The opening day has passed."
 msgstr ""
 
-#: includes/Texts.php:727
+#: includes/Texts.php:731
 msgid "Nobody can sign up on this page: turn on \"Tell me when you open\" in Words, or the opening email has nobody to go to."
 msgstr ""
 
-#: includes/Texts.php:728
+#: includes/Texts.php:732
 msgid "Visitors"
 msgstr ""
 
-#: includes/Texts.php:729
+#: includes/Texts.php:733
 msgid "Closures planned, preview links and who sees the site are on the first page of Soon."
 msgstr ""
 
-#: includes/Texts.php:730
+#: includes/Texts.php:734
 msgid "What Google is told"
 msgstr ""
 
-#: includes/Texts.php:731
+#: includes/Texts.php:735
 msgid "When you open"
 msgstr ""
 
-#: includes/Texts.php:732
+#: includes/Texts.php:736
 msgid "To look at"
 msgstr ""
 
-#: includes/Texts.php:733
+#: includes/Texts.php:737
 msgid "Publishing"
 msgstr ""
 
-#: includes/Texts.php:734
+#: includes/Texts.php:738
 msgid "Visitors see the changes only when you choose Publish."
 msgstr ""
 
-#: includes/Texts.php:735
+#: includes/Texts.php:739
 msgid "Design"
 msgstr ""
 
-#: includes/Texts.php:737
+#: includes/Texts.php:741
 msgid "Settings found"
 msgstr ""
 
-#: includes/Texts.php:738
+#: includes/Texts.php:742
 msgid "No setting found."
 msgstr ""
 
-#: includes/Texts.php:739
+#: includes/Texts.php:743
 msgid "This setting needs another one first: another layout, a picture, or another choice."
 msgstr ""
 
-#: includes/Texts.php:740
+#: includes/Texts.php:744
 msgid "Find a setting"
 msgstr ""
 
-#: includes/Texts.php:741
+#: includes/Texts.php:745
 msgid "All the steps"
 msgstr ""
 
-#: includes/Texts.php:742
+#: includes/Texts.php:746
 msgid "First steps"
 msgstr ""
 
-#: includes/Texts.php:743
+#: includes/Texts.php:747
 msgid "Hide the first steps"
 msgstr ""
 
-#: includes/Texts.php:744
+#: includes/Texts.php:748
 msgid "The first steps are hidden. Use it shows them again."
 msgstr ""
 
 #. translators: %1$d: a number, %2$d: a number.
-#: includes/Texts.php:746
+#: includes/Texts.php:750
 #, php-format
 msgid "%1$d of %2$d"
 msgstr ""
 
-#: includes/Texts.php:747
+#: includes/Texts.php:751
 msgid "Done"
 msgstr ""
 
-#: includes/Texts.php:748
+#: includes/Texts.php:752
 msgid "Done: visitors see this page."
 msgstr ""
 
-#: includes/Texts.php:749
+#: includes/Texts.php:753
 msgid "Welcome to Taselo Soon"
 msgstr ""
 
-#: includes/Texts.php:750
+#: includes/Texts.php:754
 msgid "Four steps, and visitors see your waiting page:"
 msgstr ""
 
-#: includes/Texts.php:751
+#: includes/Texts.php:755
 msgid "The first steps stay at the top of the options, and tick themselves as you go."
 msgstr ""
 
-#: includes/Texts.php:752
+#: includes/Texts.php:756
 msgid "Read the guide"
 msgstr ""
 
-#: includes/Texts.php:753
+#: includes/Texts.php:757
 msgid "Start: write the words"
 msgstr ""
 
-#: includes/Texts.php:754
+#: includes/Texts.php:758
+msgid "Start: make the words yours"
+msgstr ""
+
+#: includes/Texts.php:759
 msgid "Help"
 msgstr ""
 
-#: includes/Texts.php:755
+#: includes/Texts.php:760
 msgid "Show the first steps"
 msgstr ""
 
-#: includes/Texts.php:756
+#: includes/Texts.php:761
 msgid "Save"
 msgstr ""
 
 #. translators: %d: a number.
-#: includes/Texts.php:758
+#: includes/Texts.php:763
 #, php-format
 msgid "%d found"
 msgstr ""
 
-#: includes/Texts.php:759
+#: includes/Texts.php:764
 msgid "Clear the search"
 msgstr ""
 
-#: includes/Texts.php:760
+#: includes/Texts.php:765
 msgid "Search"
 msgstr ""
 
-#: includes/Texts.php:761
+#: includes/Texts.php:766
 msgid "Expand the panel"
 msgstr ""
 
-#: includes/Texts.php:762
+#: includes/Texts.php:767
 msgid "Back to WordPress"
 msgstr ""
 
-#: includes/Texts.php:763
+#: includes/Texts.php:768
 msgid "Reduce the panel"
 msgstr ""
 
-#: includes/Texts.php:764
+#: includes/Texts.php:769
 msgid "Hide the options"
 msgstr ""
 
-#: includes/Texts.php:765
+#: includes/Texts.php:770
 msgid "Show the options"
 msgstr ""
 
-#: includes/Texts.php:766
+#: includes/Texts.php:771
 msgid "Main colour"
 msgstr ""
 
-#: includes/Texts.php:769
+#: includes/Texts.php:774
 msgid "A background of their own"
 msgstr ""
 
-#: includes/Texts.php:770
+#: includes/Texts.php:775
 msgid "Use those of the theme"
 msgstr ""
 
-#: includes/Texts.php:772
+#: includes/Texts.php:777
 msgid "Price"
 msgstr ""
 
-#: includes/Texts.php:773
+#: includes/Texts.php:778
 msgid "Now they are those of your theme."
 msgstr ""
 
-#: includes/Texts.php:774
+#: includes/Texts.php:779
 msgid "Colours of your site"
 msgstr ""
 
-#: includes/Texts.php:775
+#: includes/Texts.php:780
 msgid "For every Taselo plugin: galleries and tables offer them as a quick style, Your colours."
 msgstr ""
 
-#: includes/Texts.php:776
+#: includes/Texts.php:781
 msgid "Write the words"
 msgstr ""
 
-#: includes/Texts.php:777
+#: includes/Texts.php:782
 msgid "A heading and a few lines: what is coming, and when."
 msgstr ""
 
-#: includes/Texts.php:778
+#: includes/Texts.php:783
 msgid "Choose how it looks"
 msgstr ""
 
-#: includes/Texts.php:779
+#: includes/Texts.php:784
 msgid "In Design, a layout for each screen, a picture and the colours."
 msgstr ""
 
-#: includes/Texts.php:780
+#: includes/Texts.php:785
 msgid "The page is ready when you choose Publish; visitors do not see it yet."
 msgstr ""
 
-#: includes/Texts.php:781
+#: includes/Texts.php:786
 msgid "In Use it: the page goes in front of your site. You keep seeing the real one."
 msgstr ""
 
