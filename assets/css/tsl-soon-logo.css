@@ -1,15 +1,64 @@
-/* The moving logo of Taselo Soon in Taselo Hub: the sign on its nail swings, less and less, and stops tilted, as its
-   WordPress.org icon (brand/logo-taselo/animated-soon). Once, then it stays still; a click plays it again (tsl-hub.js). */
-.tsl-hub__logo--soon .tsl-sn-sign{transform-box:view-box;transform-origin:77.5px 5.5px}
-@media (prefers-reduced-motion:no-preference){
-	.tsl-hub__logo--soon .tsl-sn-sign{animation:tsl-sn-swing 2.6s cubic-bezier(.36,.07,.19,.97) .3s 1 both}
+/* The moving logo of Taselo Soon in Taselo Hub, as its WordPress.org icon (brand/logo-taselo/animated-soon): the sign on
+   its nail straightens, comes forward and grows over the tiles, swings to rest, turns from Closed (the colour) to Open
+   (white) and back, then goes back to its corner. Once, then it stays still; a click plays it again (tsl-hub.js).
+   Still, and with less motion, it is the mark: the small sign, tilted. Every move is written from the nail (77.5, 5.5). */
+.tsl-hub__logo--soon g {
+	transform-box: view-box;
+	transform-origin: 0 0;
 }
-@keyframes tsl-sn-swing{
-	0%{transform:rotate(0)}
-	18%{transform:rotate(-23deg)}
-	38%{transform:rotate(6deg)}
-	56%{transform:rotate(-10deg)}
-	72%{transform:rotate(-2deg)}
-	86%{transform:rotate(-5.5deg)}
-	100%{transform:rotate(0)}
+.tsl-hub__logo--soon .tsl-sn-tilt { transform: translate(77.5px, 5.5px) rotate(14deg) translate(-77.5px, -5.5px); }
+.tsl-hub__logo--soon .tsl-sn-back { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+	.tsl-hub__logo--soon rect,
+	.tsl-hub__logo--soon g {
+		animation-duration: 9s;
+		animation-timing-function: linear;
+		animation-iteration-count: 1;
+		animation-fill-mode: both;
+	}
+	.tsl-hub__logo--soon .tsl-sn-t { animation-name: tsl-hub-sn-t; }
+	.tsl-hub__logo--soon .tsl-sn-sign { animation-name: tsl-hub-sn-sign; }
+	.tsl-hub__logo--soon .tsl-sn-tilt { animation-name: tsl-hub-sn-tilt; }
+	.tsl-hub__logo--soon .tsl-sn-face { animation-name: tsl-hub-sn-face; }
+	.tsl-hub__logo--soon .tsl-sn-front { animation-name: tsl-hub-sn-front; }
+	.tsl-hub__logo--soon .tsl-sn-back { animation-name: tsl-hub-sn-back; }
+	.tsl-hub__logo--soon .tsl-sn-face rect { animation-name: none; }
+	@keyframes tsl-hub-sn-t {
+		0%, 18% { opacity: 1; animation-timing-function: cubic-bezier(.65,0,.35,1); }
+		27%, 80% { opacity: 0.15; animation-timing-function: cubic-bezier(.65,0,.35,1); }
+		88%, 100% { opacity: 1; }
+	}
+	@keyframes tsl-hub-sn-sign {
+		0%, 18% { transform: translate(77.5px, 5.5px) scale(1) translate(-77.5px, -5.5px); animation-timing-function: cubic-bezier(.65,0,.35,1); }
+		27%, 80% { transform: translate(48.5px, 10px) scale(2.6) translate(-77.5px, -5.5px); animation-timing-function: cubic-bezier(.65,0,.35,1); }
+		88%, 100% { transform: translate(77.5px, 5.5px) scale(1) translate(-77.5px, -5.5px); }
+	}
+	@keyframes tsl-hub-sn-tilt {
+		0%, 13% { transform: translate(77.5px, 5.5px) rotate(14deg) translate(-77.5px, -5.5px); animation-timing-function: cubic-bezier(.34,1.56,.64,1); }
+		19% { transform: translate(77.5px, 5.5px) rotate(0deg) translate(-77.5px, -5.5px); animation-timing-function: cubic-bezier(.65,0,.35,1); }
+		27% { transform: translate(77.5px, 5.5px) rotate(11deg) translate(-77.5px, -5.5px); animation-timing-function: ease-in-out; }
+		32% { transform: translate(77.5px, 5.5px) rotate(-9deg) translate(-77.5px, -5.5px); animation-timing-function: ease-in-out; }
+		37% { transform: translate(77.5px, 5.5px) rotate(6deg) translate(-77.5px, -5.5px); animation-timing-function: ease-in-out; }
+		41% { transform: translate(77.5px, 5.5px) rotate(-3.5deg) translate(-77.5px, -5.5px); animation-timing-function: ease-in-out; }
+		44.5% { transform: translate(77.5px, 5.5px) rotate(1.5deg) translate(-77.5px, -5.5px); animation-timing-function: ease-in-out; }
+		47%, 88% { transform: translate(77.5px, 5.5px) rotate(0deg) translate(-77.5px, -5.5px); animation-timing-function: cubic-bezier(.34,1.56,.64,1); }
+		95%, 100% { transform: translate(77.5px, 5.5px) rotate(14deg) translate(-77.5px, -5.5px); }
+	}
+	@keyframes tsl-hub-sn-face {
+		0%, 50% { transform: translate(77.5px, 0) scale(1, 1) translate(-77.5px, 0); animation-timing-function: cubic-bezier(.32,0,.67,0); }
+		53% { transform: translate(77.5px, 0) scale(0.03, 1) translate(-77.5px, 0); animation-timing-function: cubic-bezier(.33,1,.68,1); }
+		56%, 72% { transform: translate(77.5px, 0) scale(1, 1) translate(-77.5px, 0); animation-timing-function: cubic-bezier(.32,0,.67,0); }
+		75% { transform: translate(77.5px, 0) scale(0.03, 1) translate(-77.5px, 0); animation-timing-function: cubic-bezier(.33,1,.68,1); }
+		78%, 100% { transform: translate(77.5px, 0) scale(1, 1) translate(-77.5px, 0); }
+	}
+	@keyframes tsl-hub-sn-front {
+		0%, 52.9% { opacity: 1; }
+		53%, 74.9% { opacity: 0; }
+		75%, 100% { opacity: 1; }
+	}
+	@keyframes tsl-hub-sn-back {
+		0%, 52.9% { opacity: 0; }
+		53%, 74.9% { opacity: 1; }
+		75%, 100% { opacity: 0; }
+	}
 }
