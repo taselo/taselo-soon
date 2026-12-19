@@ -1,0 +1,32 @@
+/* Front page: a newspaper. Your name is the masthead between double rules, the heading is the big headline, your
+   picture stands in the first column with a caption rule, and the words run in two columns beside it. */
+.tsl-here { grid-template-columns: minmax(0, .9fr) minmax(0, 1.4fr); grid-template-rows: auto 1fr auto; grid-template-areas: "top top" "pic card" "foot foot"; column-gap: clamp(22px, 3vw, 40px);
+	background: radial-gradient(color-mix(in srgb, var(--s-ink) 6%, transparent) .7px, transparent 1px) 0 0 / 4px 4px, var(--s-bg); font-family: Georgia, "Times New Roman", serif; }
+.tsl-here .tsl-soon__top { justify-content: center; padding: 10px 0 12px; border-top: 4px double var(--s-ink); border-bottom: 4px double var(--s-ink); margin-bottom: clamp(14px, 3vh, 28px); }
+.tsl-here .tsl-soon__top .tsl-soon__name { font-family: Georgia, "Times New Roman", serif; font-size: clamp(32px, 5.4vw, 72px); letter-spacing: -.01em; text-transform: none; font-weight: 900; line-height: 1; }
+.tsl-here .tsl-soon__logo { max-height: 80px; }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__pics { grid-area: pic; position: relative; inset: auto; align-self: start; aspect-ratio: 3 / 4; max-height: 62vh; background: color-mix(in srgb, var(--s-ink) 12%, var(--s-bg)); border-bottom: 1px solid var(--s-ink); }
+.tsl-here .tsl-soon__pic { filter: grayscale(1) contrast(1.12); }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle, rgb(0 0 0 / .18) .8px, transparent 1.2px) 0 0 / 3px 3px; mix-blend-mode: multiply; }
+.tsl-here .tsl-soon__card { align-self: start; justify-self: stretch; width: auto; padding: 0; }
+.tsl-here .tsl-soon__in { display: block; text-align: start; column-count: 2; column-gap: 28px; column-rule: 1px solid var(--s-line); }
+.tsl-here .tsl-soon__in > * { break-inside: avoid; }
+.tsl-here .tsl-soon__kicker, .tsl-here .tsl-soon__title { column-span: all; }
+.tsl-here .tsl-soon__kicker { display: inline-block; padding: 3px 9px; color: var(--s-on); background: var(--s-accent); font-family: var(--s-font); }
+.tsl-here .tsl-soon__title { font-family: Georgia, "Times New Roman", serif; font-weight: 900; letter-spacing: -.02em; line-height: 1; margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid var(--s-ink); }
+.tsl-here .tsl-soon__text { max-width: none; color: var(--s-ink); text-align: justify; hyphens: auto; }
+.tsl-here .tsl-soon__text p:first-child::first-letter { float: left; font-size: 3.4em; line-height: .85; padding: 4px 8px 0 0; font-weight: 900; }
+.tsl-here .tsl-soon__in > * + * { margin-top: 16px; }
+.tsl-here .tsl-soon__join, .tsl-here .tsl-soon__work { width: 100%; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here .tsl-soon__fields, .tsl-here .tsl-soon__btn, .tsl-here .tsl-soon__field input, .tsl-here .tsl-soon__unit, .tsl-here .tsl-soon__when { font-family: var(--s-font); }
+.tsl-here .tsl-soon__unit { min-width: 0; flex: 1; padding: 8px 2px; }
+.tsl-here .tsl-soon__unit b { font-size: 22px; }
+.tsl-here .tsl-soon__unit small { font-size: 9px; letter-spacing: .04em; }
+.tsl-here .tsl-soon__foot { border-top: 1px solid var(--s-ink); margin-top: 20px; font-family: var(--s-font); }
+@media (max-width: 760px) {
+	.tsl-here { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "top" "pic" "card" "foot"; }
+	.tsl-here .tsl-soon__pics { aspect-ratio: 16 / 10; margin-bottom: 18px; }
+	.tsl-here .tsl-soon__in { column-count: 1; }
+}

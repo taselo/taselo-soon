@@ -1,0 +1,27 @@
+/* Papered window: the glass is covered in paper, in the colour of the page, while the shop is made; a spot is wiped
+   clean and the picture of the shop shows through it. The words are written on the paper beside the spot. The spot
+   opens once when the page arrives. Without a picture, the spot shows a warm light. */
+.tsl-here { --p-r: 1; --p-x: 72%; --p-y: 48%; --p-w: 24%; --p-h: 34%; }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here[data-pics="0"] .tsl-soon__scene { background: radial-gradient(30% 40% at calc(var(--p-x) - 4%) calc(var(--p-y) - 6%), #fff6df, #f2c98a 30%, #a8743d 62%, #4a3020 100%); }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: 0; pointer-events: none; }
+.tsl-here .tsl-soon__deco i { position: absolute; inset: 0; display: block; }
+/* The paper, with its fibres and the joins between the sheets, and the wiped spot */
+.tsl-here .tsl-soon__deco i:nth-child(1) { background: linear-gradient(90deg, transparent calc(33.3% - 1px), rgba(0, 0, 0, .12) calc(33.3% - 1px) 33.3%, rgba(255, 255, 255, .12) 33.3% calc(33.3% + 1px), transparent calc(33.3% + 1px)) 0 0 / 100% 100%, repeating-linear-gradient(97deg, rgba(0, 0, 0, .025) 0 2px, transparent 2px 7px), repeating-linear-gradient(4deg, rgba(255, 255, 255, .04) 0 1px, transparent 1px 5px), var(--s-bg);
+	-webkit-mask-image: radial-gradient(calc(var(--p-w) * var(--p-r)) calc(var(--p-h) * var(--p-r)) at var(--p-x) var(--p-y), transparent 82%, #000 100%), radial-gradient(calc(var(--p-w) * var(--p-r) / 1.8) calc(var(--p-h) * var(--p-r) / 2) at calc(var(--p-x) - 13%) calc(var(--p-y) + 14%), transparent 70%, #000 100%), radial-gradient(calc(var(--p-w) * var(--p-r) / 2.3) calc(var(--p-h) * var(--p-r) / 2.2) at calc(var(--p-x) + 9%) calc(var(--p-y) - 16%), transparent 70%, #000 100%); mask-image: radial-gradient(calc(var(--p-w) * var(--p-r)) calc(var(--p-h) * var(--p-r)) at var(--p-x) var(--p-y), transparent 82%, #000 100%), radial-gradient(calc(var(--p-w) * var(--p-r) / 1.8) calc(var(--p-h) * var(--p-r) / 2) at calc(var(--p-x) - 13%) calc(var(--p-y) + 14%), transparent 70%, #000 100%), radial-gradient(calc(var(--p-w) * var(--p-r) / 2.3) calc(var(--p-h) * var(--p-r) / 2.2) at calc(var(--p-x) + 9%) calc(var(--p-y) - 16%), transparent 70%, #000 100%); -webkit-mask-composite: source-in; mask-composite: intersect; }
+/* The marks of the cloth around the spot */
+.tsl-here .tsl-soon__deco i:nth-child(2) { background: radial-gradient(calc(var(--p-w) * 1.08) calc(var(--p-h) * 1.08) at var(--p-x) var(--p-y), transparent 76%, color-mix(in srgb, var(--s-ink) 10%, transparent) 86%, transparent 100%); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco { animation: tsl-soon-wipe 1.6s .3s var(--s-ease) both; }
+@keyframes tsl-soon-wipe { from { --p-r: 0; } }
+/* The words, on the paper, beside the spot */
+.tsl-here .tsl-soon__card { justify-self: start; width: min(var(--s-width, 560px), 50%); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__title { font-size: clamp(36px, 5vw, 66px); font-weight: 800; text-transform: uppercase; letter-spacing: -.01em; line-height: .98; }
+.tsl-here[data-scale="l"] .tsl-soon__title { font-size: clamp(44px, 7vw, 92px); }
+.tsl-here .tsl-soon__when { align-items: flex-start; }
+.tsl-here .tsl-soon__agree { justify-content: flex-start; padding: 0; }
+.tsl-here .tsl-soon__ask { text-align: start; }
+@media (max-width: 760px) {
+	.tsl-here { --p-x: 50%; --p-y: 29%; --p-w: 36%; --p-h: 13%; }
+	.tsl-here .tsl-soon__card { width: 100%; margin-top: 38vh; padding-top: 0; }
+}

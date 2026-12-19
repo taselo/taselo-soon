@@ -1,0 +1,14 @@
+/* Holographic: the heading is printed in foil that turns through shades of your colour as a light passes over it once;
+   the card has a pearly edge of the same foil. The words below stay plain and clear. */
+.tsl-here { --t-foil: linear-gradient(115deg, var(--s-accent) 0%, color-mix(in srgb, var(--s-accent) 45%, #a5f3fc) 18%, color-mix(in srgb, var(--s-accent) 40%, #f5d0fe) 34%, color-mix(in srgb, var(--s-accent) 50%, #fef9c3) 50%, var(--s-accent) 66%, color-mix(in srgb, var(--s-accent) 45%, #a5f3fc) 82%, color-mix(in srgb, var(--s-accent) 40%, #f5d0fe) 100%);
+	background: radial-gradient(90% 70% at 50% 0%, color-mix(in srgb, var(--s-accent) 16%, var(--s-bg)), var(--s-bg) 70%); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { opacity: .3; filter: grayscale(1); }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 640px), 100%); padding: clamp(32px, 5vw, 60px); background: linear-gradient(var(--s-bg), var(--s-bg)) padding-box, var(--t-foil) border-box; background-size: 100% 100%, 300% 300%; border: 2px solid transparent; border-radius: calc(var(--s-radius) * 1.6 + 4px); box-shadow: 0 30px 70px -30px color-mix(in srgb, var(--s-accent) 50%, #000); }
+.tsl-here .tsl-soon__title { background: var(--t-foil); background-size: 300% 100%; background-position: 0 0; -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .08em; font-weight: 800; }
+.tsl-here .tsl-soon__kicker { color: var(--s-ink); opacity: .8; }
+.tsl-here .tsl-soon__btn:not(.is-second) { background: var(--t-foil); background-size: 300% 100%; border-color: transparent; color: color-mix(in srgb, var(--s-on) 100%, #000); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__title, .tsl-here[data-motion]:not([data-still]) .tsl-soon__btn:not(.is-second) { animation: tsl-soon-turn-foil 4s ease-in-out both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-turn-edge 4s ease-in-out both; }
+@keyframes tsl-soon-turn-foil { from { background-position: 100% 0; } }
+@keyframes tsl-soon-turn-edge { from { background-position: 0 0, 100% 100%; } }

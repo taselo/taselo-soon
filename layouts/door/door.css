@@ -1,0 +1,20 @@
+/* Door sign: the words are on a sign that hangs from a nail by a string, as on a shop door, like Door sign of Taselo
+   Popups. It swings when the page opens, less and less, and stops. */
+.tsl-here { background: radial-gradient(90% 70% at 50% 20%, color-mix(in srgb, var(--s-bg) 92%, #fff), color-mix(in srgb, var(--s-bg) 78%, #000)); }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 560px), 100%); margin-top: 84px; padding: clamp(34px, 5vw, 52px) clamp(26px, 4vw, 48px); background: var(--s-bg); border-radius: var(--s-radius); box-shadow: 0 2px 0 color-mix(in srgb, var(--s-ink) 8%, transparent) inset, 0 30px 50px -18px rgba(0, 0, 0, .45), 0 6px 14px rgba(0, 0, 0, .18); outline: 2px solid color-mix(in srgb, currentColor 28%, transparent); outline-offset: -12px; transform-origin: 50% -84px; }
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; left: 50%; top: -84px; width: 160px; margin-left: -80px; height: 84px; pointer-events: none;
+	background: linear-gradient(to top right, transparent calc(50% - 1px), color-mix(in srgb, var(--s-ink) 55%, #6b7280) calc(50% - 1px), color-mix(in srgb, var(--s-ink) 55%, #6b7280) calc(50% + 1px), transparent calc(50% + 1px)) left / 50% 100% no-repeat,
+		linear-gradient(to top left, transparent calc(50% - 1px), color-mix(in srgb, var(--s-ink) 55%, #6b7280) calc(50% - 1px), color-mix(in srgb, var(--s-ink) 55%, #6b7280) calc(50% + 1px), transparent calc(50% + 1px)) right / 50% 100% no-repeat; }
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; left: 50%; top: -92px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #d6d3d1, #57534e 70%); box-shadow: 0 2px 4px rgba(0, 0, 0, .4); }
+.tsl-here .tsl-soon__in { align-items: center; text-align: center; }
+.tsl-here .tsl-soon__title { text-transform: uppercase; letter-spacing: .04em; font-size: clamp(36px, 6vw, 68px); }
+.tsl-here .tsl-soon__kicker { color: var(--s-soft); }
+.tsl-here .tsl-soon__ask { text-align: center; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-swing 2.6s cubic-bezier(.3, .6, .4, 1) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > * { animation: none; }
+@keyframes tsl-soon-swing { 0% { transform: translateY(-40px) rotate(14deg); opacity: 0; } 12% { opacity: 1; } 30% { transform: rotate(-8deg); } 50% { transform: rotate(4.5deg); } 68% { transform: rotate(-2.2deg); } 84% { transform: rotate(.9deg); } 100% { transform: none; } }
+
+/* A sign or a card: the name of the site is on it, not in the bar on top. */
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand + * { margin-top: var(--s-gap); }

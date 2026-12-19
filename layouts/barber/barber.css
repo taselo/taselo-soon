@@ -1,0 +1,24 @@
+.tsl-here { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto 1fr auto; grid-template-areas: "top top" "pic card" "foot foot"; column-gap: clamp(30px, 6vw, 90px); }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__card { justify-self: start; width: min(var(--s-width, 520px), 100%); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+/* Barber pole: the striped pole of a barber's shop, in your colour, the text colour and white, with polished caps; its
+   stripes turn for a few seconds and then stand still. The words beside it. */
+.tsl-here .tsl-soon__pics { display: none; }
+.tsl-here .tsl-soon__deco { grid-area: pic; display: block; position: relative; align-self: center; justify-self: end; width: clamp(70px, 8vw, 110px); height: min(62vh, 500px); margin-right: clamp(20px, 6vw, 100px); border-radius: 40px; overflow: hidden; background: repeating-linear-gradient(-35deg, var(--s-accent) 0 22px, #fff 22px 34px, color-mix(in srgb, var(--s-ink) 80%, var(--s-bg)) 34px 56px, #fff 56px 68px); background-size: 100% 194px; box-shadow: inset 12px 0 18px rgb(255 255 255 / .35), inset -16px 0 20px rgb(0 0 0 / .35), 0 0 0 6px color-mix(in srgb, var(--s-ink) 20%, transparent); }
+.tsl-here .tsl-soon__deco i { display: none; }
+.tsl-here .tsl-soon__scene::before, .tsl-here .tsl-soon__scene::after { content: none; }
+.tsl-here .tsl-soon__pics + .tsl-soon__deco::before { content: ""; }
+.tsl-here .tsl-soon__title { text-transform: uppercase; font-weight: 800; letter-spacing: .01em; }
+.tsl-here .tsl-soon__kicker { color: var(--s-ink); }
+.tsl-here .tsl-soon__kicker::before { content: "\2702  "; color: var(--s-accent); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco { animation: tsl-soon-turn-pole 1.4s linear 3; }
+@keyframes tsl-soon-turn-pole { to { background-position: 0 194px; } }
+@media (max-width: 760px) {
+	.tsl-here { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "top" "pic" "card" "foot"; }
+	.tsl-here .tsl-soon__card { justify-self: center; }
+	.tsl-here .tsl-soon__in { align-items: center; text-align: center; }
+	.tsl-here .tsl-soon__agree { justify-content: center; }
+	.tsl-here .tsl-soon__deco { justify-self: center; height: 20vh; width: 54px; margin: 10px 0 0; }
+}

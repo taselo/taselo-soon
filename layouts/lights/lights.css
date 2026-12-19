@@ -1,0 +1,40 @@
+/* Lights on: the shop is in the dark; five lamps hang from the ceiling and come on one after the other, then the
+   picture is there in full. The words stand on a dark glass, so they read whatever the picture. Without movement, the
+   lamps are on from the start. */
+.tsl-here { --l-warm: color-mix(in srgb, var(--s-accent) 30%, #ffd79a); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 15%), transparent); }
+.tsl-here[data-pics="0"] .tsl-soon__scene { background: radial-gradient(70% 60% at 50% 100%, color-mix(in srgb, var(--s-accent) 18%, var(--s-bg)), var(--s-bg)); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__pics { animation: tsl-soon-dark 4.2s ease-in both; }
+@keyframes tsl-soon-dark { 0% { filter: brightness(.08); } 20% { filter: brightness(.25); } 45% { filter: brightness(.45); } 70% { filter: brightness(.7); } 100% { filter: brightness(1); } }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+/* Each lamp: its cord, its shade, its light */
+.tsl-here .tsl-soon__deco i { position: absolute; top: 0; display: block; width: 2px; height: var(--l-cord, 16vh); margin-left: -1px; background: color-mix(in srgb, var(--s-ink) 35%, #000); }
+.tsl-here .tsl-soon__deco i::before { content: ""; position: absolute; left: 50%; top: 100%; width: 44px; height: 24px; margin-left: -22px; border-radius: 22px 22px 3px 3px; background: linear-gradient(color-mix(in srgb, var(--s-accent) 40%, #333), #111); box-shadow: inset 0 -3px 0 var(--l-warm); }
+.tsl-here .tsl-soon__deco i::after { content: ""; position: absolute; left: 50%; top: calc(100% + 18px); width: 360px; height: 62vh; margin-left: -180px; background: radial-gradient(14% 3% at 50% 0, #fff8e8, transparent), conic-gradient(from 160deg at 50% 0, transparent, color-mix(in srgb, var(--l-warm) 34%, transparent) 14deg 26deg, transparent 40deg); mix-blend-mode: screen; -webkit-mask: linear-gradient(#000, transparent); mask: linear-gradient(#000, transparent); }
+.tsl-here .tsl-soon__deco i:nth-child(1) { left: 10%; --l-cord: 10vh; }
+.tsl-here .tsl-soon__deco i:nth-child(2) { left: 28%; --l-cord: 18vh; }
+.tsl-here .tsl-soon__deco i:nth-child(3) { left: 50%; --l-cord: 1px; }
+.tsl-here .tsl-soon__deco i:nth-child(4) { left: 72%; --l-cord: 18vh; }
+.tsl-here .tsl-soon__deco i:nth-child(5) { left: 90%; --l-cord: 10vh; }
+.tsl-here .tsl-soon__deco i:nth-child(6) { display: none; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i::after { animation: tsl-soon-lamp .5s both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(1)::after { animation-delay: .5s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(5)::after { animation-delay: 1.2s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(2)::after { animation-delay: 1.9s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(4)::after { animation-delay: 2.6s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(3)::after { animation-delay: 3.3s; }
+@keyframes tsl-soon-lamp { 0%, 30% { opacity: 0; } 45% { opacity: .7; } 55% { opacity: .2; } 100% { opacity: 1; } }
+/* The words, on dark glass */
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 600px), 100%); margin-top: 18vh; padding: clamp(28px, 4vw, 46px) clamp(24px, 4vw, 48px); background: color-mix(in srgb, var(--s-bg) 72%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid color-mix(in srgb, var(--l-warm) 22%, transparent); border-radius: var(--s-radius); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-fade 1.2s 2.4s ease both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > * { animation: none; }
+.tsl-here .tsl-soon__title { text-shadow: 0 0 40px color-mix(in srgb, var(--l-warm) 35%, transparent); }
+.tsl-here .tsl-soon__foot > * { text-shadow: 0 1px 3px color-mix(in srgb, var(--s-bg) 90%, transparent); }
+@media (max-width: 600px) {
+	.tsl-here .tsl-soon__deco i:nth-child(1), .tsl-here .tsl-soon__deco i:nth-child(3), .tsl-here .tsl-soon__deco i:nth-child(5) { display: none; }
+	.tsl-here .tsl-soon__deco i:nth-child(2) { left: 18%; }
+	.tsl-here .tsl-soon__deco i:nth-child(4) { left: 82%; }
+	.tsl-here .tsl-soon__deco i::before { width: 34px; height: 19px; margin-left: -17px; }
+	.tsl-here .tsl-soon__card { margin-top: 20vh; }
+}

@@ -1,0 +1,12 @@
+/* Slideshow: the pictures take turns slowly (tsl-soon.js reads --s-cycle), each growing a little while it is shown.
+   The words sit low on the left, over a shade, as in a film's last frame. */
+.tsl-here { --s-cycle: 1; }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 45%), transparent) 0%, color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100%), transparent) 55%, transparent 100%); }
+.tsl-here[data-motion] .tsl-soon__pic { transform: scale(1.06); transition: opacity 1.6s ease, transform calc(var(--s-speed) + 2s) linear; }
+.tsl-here[data-motion] .tsl-soon__pic.is-on { transform: scale(1); }
+.tsl-here .tsl-soon__card { align-self: end; justify-self: start; width: min(var(--s-width, 640px), 100%); padding-bottom: clamp(12px, 3vh, 32px); }
+.tsl-here .tsl-soon__top { justify-content: flex-start; }
+.tsl-here .tsl-soon__agree { justify-content: flex-start; padding: 0; }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here[data-pics="0"] { background: linear-gradient(160deg, color-mix(in srgb, var(--s-accent) 26%, var(--s-bg)), var(--s-bg) 65%); }

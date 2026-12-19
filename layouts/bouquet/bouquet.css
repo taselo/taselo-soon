@@ -1,0 +1,29 @@
+.tsl-here { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto 1fr auto; grid-template-areas: "top top" "pic card" "foot foot"; column-gap: clamp(30px, 6vw, 90px); }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__card { justify-self: start; width: min(var(--s-width, 520px), 100%); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+/* Bouquet: a bunch of round flowers in shades of your colour, with green leaves, wrapped in a cone of paper and tied
+   with a ribbon; it rises into place once. For florists, gift shops, weddings and Mother's Day. */
+.tsl-here { --t-paper: color-mix(in srgb, var(--s-bg) 30%, #e9dcc4); --t-leaf: color-mix(in srgb, var(--s-ink) 20%, #4f7d45); }
+.tsl-here .tsl-soon__pics { display: none; }
+.tsl-here .tsl-soon__deco { grid-area: pic; display: block; position: relative; align-self: center; justify-self: end; width: min(100%, 400px); aspect-ratio: .82; }
+.tsl-here .tsl-soon__deco i { position: absolute; display: block; }
+.tsl-here .tsl-soon__deco i:nth-child(1) { left: 22%; right: 22%; bottom: 0; height: 58%; background: linear-gradient(90deg, rgb(0 0 0 / .14), transparent 40%, rgb(255 255 255 / .2) 60%, rgb(0 0 0 / .1)), var(--t-paper); clip-path: polygon(0 0, 100% 0, 60% 100%, 40% 100%); z-index: 2; }
+.tsl-here .tsl-soon__deco i:nth-child(2) { left: 36%; right: 36%; bottom: 22%; height: 5%; background: var(--s-accent); z-index: 3; border-radius: 3px; box-shadow: -14px 12px 0 -5px var(--s-accent), 14px 12px 0 -5px var(--s-accent); }
+.tsl-here .tsl-soon__deco i:nth-child(3) { left: 4%; right: 4%; top: 0; height: 60%;
+	background: radial-gradient(circle at 50% 30%, color-mix(in srgb, var(--s-accent) 50%, #fff) 0 4%, var(--s-accent) 4.5% 13%, transparent 13.5%), radial-gradient(circle at 28% 42%, #fde68a 0 3%, color-mix(in srgb, var(--s-accent) 55%, #fff) 3.5% 12%, transparent 12.5%), radial-gradient(circle at 72% 40%, #fde68a 0 3%, color-mix(in srgb, var(--s-accent) 70%, var(--s-ink)) 3.5% 12%, transparent 12.5%), radial-gradient(circle at 40% 66%, color-mix(in srgb, var(--s-accent) 70%, var(--s-ink)) 0 11%, transparent 11.5%), radial-gradient(circle at 62% 66%, color-mix(in srgb, var(--s-accent) 40%, #fff) 0 11%, transparent 11.5%), radial-gradient(circle at 16% 68%, var(--s-accent) 0 9%, transparent 9.5%), radial-gradient(circle at 84% 68%, color-mix(in srgb, var(--s-accent) 50%, #fff) 0 9%, transparent 9.5%); }
+.tsl-here .tsl-soon__deco i:nth-child(4), .tsl-here .tsl-soon__deco i:nth-child(5) { top: 40%; width: 30%; height: 13%; border-radius: 0 100% 0 100%; background: var(--t-leaf); z-index: 0; }
+.tsl-here .tsl-soon__deco i:nth-child(4) { left: 10%; transform: rotate(-20deg); }
+.tsl-here .tsl-soon__deco i:nth-child(5) { right: 10%; transform: scaleX(-1) rotate(-20deg); }
+.tsl-here .tsl-soon__deco i:nth-child(6) { display: none; }
+.tsl-here .tsl-soon__title { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(3) { animation: tsl-soon-bloom 1.6s var(--s-ease) both; transform-origin: 50% 100%; }
+@keyframes tsl-soon-bloom { from { transform: scale(.6) translateY(20%); opacity: 0; } }
+@media (max-width: 760px) {
+	.tsl-here { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "top" "pic" "card" "foot"; }
+	.tsl-here .tsl-soon__card { justify-self: center; }
+	.tsl-here .tsl-soon__in { align-items: center; text-align: center; }
+	.tsl-here .tsl-soon__agree { justify-content: center; }
+	.tsl-here .tsl-soon__deco { justify-self: center; width: min(56vw, 26vh); }
+}

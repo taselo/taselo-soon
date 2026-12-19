@@ -1,0 +1,12 @@
+/* Spotlight: the page is dark, and a soft circle of light follows the pointer, showing your picture where it falls.
+   On a phone the light rests on one side. The words always stand on their own dark panel, clear to read. */
+.tsl-here { --s-follow: 1; --mx: .72; --my: .4; background: color-mix(in srgb, var(--s-bg) 70%, #000); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { -webkit-mask: radial-gradient(circle min(34vmax, 420px) at calc(var(--mx) * 100%) calc(var(--my) * 100%), #000 0, rgb(0 0 0 / .55) 45%, rgb(0 0 0 / .06) 100%); mask: radial-gradient(circle min(34vmax, 420px) at calc(var(--mx) * 100%) calc(var(--my) * 100%), #000 0, rgb(0 0 0 / .55) 45%, rgb(0 0 0 / .06) 100%); }
+.tsl-here[data-pics="0"] .tsl-soon__pics { display: block; background: radial-gradient(circle, color-mix(in srgb, var(--s-accent) 50%, transparent) 1.2px, transparent 1.8px) 0 0 / 22px 22px, color-mix(in srgb, var(--s-accent) 22%, var(--s-bg)); }
+.tsl-here .tsl-soon__scene::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle min(30vmax, 360px) at calc(var(--mx) * 100%) calc(var(--my) * 100%), color-mix(in srgb, var(--s-accent) 16%, transparent), transparent 70%); mix-blend-mode: screen; }
+.tsl-here .tsl-soon__card { justify-self: start; width: min(var(--s-width, 560px), 100%); padding: clamp(28px, 4vw, 48px); background: color-mix(in srgb, var(--s-bg) 88%, transparent); border: 1px solid var(--s-line); border-radius: calc(var(--s-radius) * 1.4); box-shadow: 0 30px 70px -20px rgb(0 0 0 / .7); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here .tsl-soon__title { background: radial-gradient(circle 260px at calc(var(--mx) * 160% - 30%) 50%, var(--s-accent), var(--s-ink) 70%); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .06em; }
+@media (max-width: 760px) { .tsl-here { --mx: .5; --my: .2; } .tsl-here .tsl-soon__card { justify-self: center; } }

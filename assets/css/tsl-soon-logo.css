@@ -1,0 +1,15 @@
+/* The moving logo of Taselo Soon in Taselo Hub: the sign on its nail swings, less and less, and stops tilted, as its
+   WordPress.org icon (brand/logo-taselo/animated-soon). Once, then it stays still; a click plays it again (tsl-hub.js). */
+.tsl-hub__logo--soon .tsl-sn-sign{transform-box:view-box;transform-origin:77.5px 5.5px}
+@media (prefers-reduced-motion:no-preference){
+	.tsl-hub__logo--soon .tsl-sn-sign{animation:tsl-sn-swing 2.6s cubic-bezier(.36,.07,.19,.97) .3s 1 both}
+}
+@keyframes tsl-sn-swing{
+	0%{transform:rotate(0)}
+	18%{transform:rotate(-23deg)}
+	38%{transform:rotate(6deg)}
+	56%{transform:rotate(-10deg)}
+	72%{transform:rotate(-2deg)}
+	86%{transform:rotate(-5.5deg)}
+	100%{transform:rotate(0)}
+}

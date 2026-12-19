@@ -1,0 +1,12 @@
+/* Fresh paint: a broad stroke of paint in your colour is rolled across the page once, with uneven edges, and the
+   heading is written on it; the small line is a wet paint sign. For refits, a new look, a quick tidy. */
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 820px), 100%); }
+.tsl-here .tsl-soon__title { position: relative; z-index: 0; color: var(--s-on); padding: .28em .5em .32em; }
+.tsl-here .tsl-soon__title::before { content: ""; position: absolute; z-index: -1; inset: 0 -6vw; background: var(--s-accent); -webkit-mask: radial-gradient(10px 7px at 10px 0, transparent 98%, #000) 0 0 / 22px 51% repeat-x, radial-gradient(9px 6px at 9px 100%, transparent 98%, #000) 4px 100% / 18px 51% repeat-x; mask: radial-gradient(10px 7px at 10px 0, transparent 98%, #000) 0 0 / 22px 51% repeat-x, radial-gradient(9px 6px at 9px 100%, transparent 98%, #000) 4px 100% / 18px 51% repeat-x; box-shadow: none; transform: rotate(-1.5deg); }
+.tsl-here .tsl-soon__title::after { content: ""; position: absolute; z-index: -1; right: -6vw; top: 60%; width: 10px; height: 44px; border-radius: 0 0 6px 6px; background: var(--s-accent); }
+.tsl-here .tsl-soon__kicker { display: inline-block; padding: 8px 16px; color: #111; background: #fde047; border: 4px solid transparent; border-image: repeating-linear-gradient(45deg, #111 0 8px, #fde047 8px 16px) 4; letter-spacing: .2em; }
+.tsl-here .tsl-soon__in > .tsl-soon__kicker + .tsl-soon__title { margin-top: calc(var(--s-gap) * 1.2); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__title::before { animation: tsl-soon-roll-on 1.4s .2s cubic-bezier(.6, 0, .3, 1) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__title::after { animation: tsl-soon-drip 1.6s 1.4s ease-in both; }
+@keyframes tsl-soon-roll-on { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(-10px); } }
+@keyframes tsl-soon-drip { from { height: 0; } }

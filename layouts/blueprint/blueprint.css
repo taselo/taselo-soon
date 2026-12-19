@@ -1,0 +1,18 @@
+/* Blueprint: the page is a technical drawing on squared paper; the card is drawn in thin lines with measure lines and
+   arrows along its sides, and a title block in the corner. For builders, architects, refits and new premises. */
+.tsl-here { --t-line: color-mix(in srgb, var(--s-ink) 22%, transparent); background: linear-gradient(var(--t-line) 1px, transparent 1px) 0 0 / 100% 120px, linear-gradient(90deg, var(--t-line) 1px, transparent 1px) 0 0 / 120px 100%, linear-gradient(color-mix(in srgb, var(--s-ink) 9%, transparent) 1px, transparent 1px) 0 0 / 100% 24px, linear-gradient(90deg, color-mix(in srgb, var(--s-ink) 9%, transparent) 1px, transparent 1px) 0 0 / 24px 100%, var(--s-bg); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 660px), 100%); padding: clamp(30px, 4vw, 52px); border: 2px solid var(--s-ink); background: color-mix(in srgb, var(--s-bg) 92%, transparent); }
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; left: 0; right: 0; top: -26px; height: 12px; border-left: 1px solid var(--s-ink); border-right: 1px solid var(--s-ink); background: linear-gradient(var(--s-ink), var(--s-ink)) 0 50% / 100% 1px no-repeat, conic-gradient(from 60deg at 0 50%, var(--s-ink) 0 60deg, transparent 0) 0 0 / 12px 12px no-repeat, conic-gradient(from 240deg at 100% 50%, var(--s-ink) 0 60deg, transparent 0) 100% 0 / 12px 12px no-repeat; }
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; top: 0; bottom: 0; left: -26px; width: 12px; border-top: 1px solid var(--s-ink); border-bottom: 1px solid var(--s-ink); background: linear-gradient(var(--s-ink), var(--s-ink)) 50% 0 / 1px 100% no-repeat, conic-gradient(from 150deg at 50% 0, var(--s-ink) 0 60deg, transparent 0) 0 0 / 12px 12px no-repeat, conic-gradient(from -30deg at 50% 100%, var(--s-ink) 0 60deg, transparent 0) 0 100% / 12px 12px no-repeat; }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here .tsl-soon__title { font-family: inherit; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; font-size: clamp(26px, 3.8vw, 48px); }
+.tsl-here .tsl-soon__kicker { color: var(--s-accent); letter-spacing: .1em; }
+.tsl-here .tsl-soon__kicker::before { content: "A1 \2014  "; color: var(--s-soft); }
+.tsl-here .tsl-soon__unit, .tsl-here .tsl-soon__fields:not(.is-two), .tsl-here .tsl-soon__btn, .tsl-here .tsl-soon__field input { border-radius: 0; font-family: inherit; }
+.tsl-here .tsl-soon__unit { background: transparent; border-color: var(--t-line); }
+.tsl-here .tsl-soon__bar { border-radius: 0; height: 12px; background: transparent; border: 1px solid var(--s-ink); }
+.tsl-here .tsl-soon__bar span { border-radius: 0; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-draw 1.6s ease both; }
+@keyframes tsl-soon-draw { from { clip-path: inset(0 100% 100% 0); } to { clip-path: inset(-40px); } }
+@media (max-width: 600px) { .tsl-here .tsl-soon__card::after { display: none; } }

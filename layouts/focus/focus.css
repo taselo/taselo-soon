@@ -1,0 +1,21 @@
+/* Into focus: your picture fills the screen, blurred, and comes into focus like a camera lens in a couple of seconds.
+   The corners of the viewfinder frame it. The words sit on a solid panel at the foot, clear from the first moment. */
+.tsl-here { grid-template-rows: auto 1fr auto auto; grid-template-areas: "top" "." "card" "foot"; }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 40%, color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 40%), transparent)); }
+.tsl-here[data-pics="0"] .tsl-soon__pics { display: block; background: radial-gradient(30% 40% at 40% 40%, var(--s-accent), transparent), radial-gradient(30% 30% at 70% 60%, color-mix(in srgb, var(--s-accent) 50%, #fff), transparent), var(--s-bg); filter: blur(30px); }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: clamp(18px, 4vw, 48px); pointer-events: none; --t-c: color-mix(in srgb, #fff 85%, transparent);
+	background: linear-gradient(var(--t-c), var(--t-c)) 0 0 / 34px 2px, linear-gradient(var(--t-c), var(--t-c)) 0 0 / 2px 34px, linear-gradient(var(--t-c), var(--t-c)) 100% 0 / 34px 2px, linear-gradient(var(--t-c), var(--t-c)) 100% 0 / 2px 34px, linear-gradient(var(--t-c), var(--t-c)) 0 100% / 34px 2px, linear-gradient(var(--t-c), var(--t-c)) 0 100% / 2px 34px, linear-gradient(var(--t-c), var(--t-c)) 100% 100% / 34px 2px, linear-gradient(var(--t-c), var(--t-c)) 100% 100% / 2px 34px; background-repeat: no-repeat; }
+.tsl-here .tsl-soon__deco i { display: none; }
+.tsl-here .tsl-soon__deco::after { content: ""; position: absolute; left: 50%; top: 42%; width: 64px; height: 64px; translate: -50% -50%; border: 2px solid var(--t-c); border-radius: 50%; box-shadow: 0 0 0 10px transparent, inset 0 0 0 1px rgb(0 0 0 / .2); }
+.tsl-here .tsl-soon__top { position: relative; padding: 8px 14px; }
+.tsl-here .tsl-soon__card { justify-self: start; width: min(var(--s-width, 720px), 100%); padding: clamp(24px, 3.4vw, 40px); background: var(--s-bg); border-radius: calc(var(--s-radius) * 1.4); box-shadow: 0 20px 50px -20px rgb(0 0 0 / .6); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here .tsl-soon__title { font-size: clamp(32px, 4.4vw, 58px); }
+.tsl-here .tsl-soon__foot > * { text-shadow: 0 1px 3px color-mix(in srgb, var(--s-bg) 80%, transparent); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__pics { animation: tsl-soon-lens 2.6s .2s cubic-bezier(.3, .1, .2, 1) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco::after { animation: tsl-soon-ring 2.6s .2s ease both; }
+@keyframes tsl-soon-lens { 0% { filter: blur(22px); transform: scale(1.12); } 70% { filter: blur(1px); } 100% { filter: none; transform: scale(1); } }
+@keyframes tsl-soon-ring { from { width: 140px; height: 140px; opacity: 0; } 60% { opacity: 1; } }
+@media (max-width: 600px) { .tsl-here .tsl-soon__deco::after { top: 26%; } }

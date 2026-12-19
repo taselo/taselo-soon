@@ -1,0 +1,31 @@
+/* Invitation: a card come out of its envelope. The envelope, in the accent colour, sits behind the lower half of the
+   card, with its diagonal folds showing at the sides; a wax seal closes the top. The words are set like a printed
+   invitation, inside a thin double frame. The sign-up is the answer: "I will be there". */
+.tsl-here .tsl-soon__card { --t-card: color-mix(in srgb, var(--s-bg) 14%, #fffdf7); --s-ink: #2b2620; --s-soft: #5b544b; --s-line: rgba(43, 38, 32, .2); color: #2b2620; width: min(var(--s-width, 560px), calc(100% - 40px)); margin: 40px 0 56px; padding: 0; isolation: isolate; }
+.tsl-here .tsl-soon__in { padding: clamp(40px, 6vw, 64px) clamp(26px, 5vw, 56px) clamp(32px, 5vw, 52px); background: var(--t-card); border-radius: 3px; box-shadow: inset 0 0 0 10px var(--t-card), inset 0 0 0 11px color-mix(in srgb, var(--s-accent) 55%, transparent), inset 0 0 0 14px #fffdf7, inset 0 0 0 15px color-mix(in srgb, var(--s-accent) 30%, transparent), 0 24px 50px -18px rgba(0, 0, 0, .4); }
+/* The envelope, behind */
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: 0; pointer-events: none; }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { filter: blur(3px); }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 20%), transparent); }
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; z-index: -1; left: -26px; right: -26px; top: 42%; bottom: -30px; border-radius: 4px; background: linear-gradient(to top right, transparent calc(50% - 1px), rgba(0, 0, 0, .14) calc(50% - 1px) 50%, transparent 50%) left bottom / 50% 70% no-repeat, linear-gradient(to top left, transparent calc(50% - 1px), rgba(0, 0, 0, .14) calc(50% - 1px) 50%, transparent 50%) right bottom / 50% 70% no-repeat, linear-gradient(color-mix(in srgb, var(--s-accent) 88%, #fff), var(--s-accent)); box-shadow: 0 20px 40px -16px rgba(0, 0, 0, .45); }
+/* The wax seal */
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; left: 50%; top: 0; width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 47% 53% 50% 48% / 52% 46% 54% 48%; background: radial-gradient(circle, transparent 13px, rgba(255, 255, 255, .25) 13px 14.5px, transparent 15px), radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--s-accent) 70%, #fff), var(--s-accent) 55%, color-mix(in srgb, var(--s-accent) 70%, #000)); box-shadow: 0 3px 6px rgba(0, 0, 0, .3); z-index: 1; }
+.tsl-here .tsl-soon__kicker { color: var(--s-accent); font-style: italic; font-weight: 500; letter-spacing: .04em; text-transform: none; font-size: clamp(16px, 1.8vw, 20px); }
+.tsl-here .tsl-soon__title { font-size: clamp(30px, 4.4vw, 50px); font-weight: 500; line-height: 1.08; }
+.tsl-here .tsl-soon__in > .tsl-soon__title::after { content: ""; display: block; width: 64px; height: 1px; margin: calc(var(--s-gap) * .9) auto 0; background: var(--s-accent); }
+.tsl-here .tsl-soon__when .tsl-soon__day { font-size: 18px; font-weight: 600; color: var(--s-ink); letter-spacing: .02em; }
+.tsl-here .tsl-soon__unit { border-color: var(--s-line); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-invite 1.3s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > * { animation: none; }
+@keyframes tsl-soon-invite { from { opacity: 0; transform: translateY(60px) scale(.97); } }
+@media (max-width: 600px) {
+	.tsl-here .tsl-soon__card { width: calc(100% - 28px); }
+	.tsl-here .tsl-soon__card::before { left: -14px; right: -14px; bottom: -22px; }
+	.tsl-here .tsl-soon__fields:not(.is-two) { flex-wrap: wrap; border-radius: 18px; }
+	.tsl-here .tsl-soon__fields:not(.is-two) .tsl-soon__btn { flex: 1 1 100%; }
+}
+/* A card: the name of the site is on it, not in the bar on top. */
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; margin-bottom: calc(var(--s-gap) * .6); }
+.tsl-here .tsl-soon__foot > * { text-shadow: 0 1px 3px color-mix(in srgb, var(--s-bg) 80%, transparent); }

@@ -1,0 +1,25 @@
+/* Snow globe: a glass ball on a base holds your picture; the snow falls once and settles at the bottom. The words
+   stand beside it. Good for winter closings and the holidays. */
+.tsl-here { --t-d: min(38vw, 52vh, 460px); --t-base: color-mix(in srgb, var(--s-accent) 70%, #2a1a0e);
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto 1fr auto; grid-template-areas: "top top" "pic card" "foot foot"; column-gap: clamp(28px, 5vw, 80px);
+	background: radial-gradient(50% 60% at 30% 55%, color-mix(in srgb, var(--s-accent) 16%, var(--s-bg)), var(--s-bg) 75%); }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__pics { grid-area: pic; position: relative; inset: auto; align-self: center; justify-self: end; width: var(--t-d); aspect-ratio: 1; border-radius: 50%; margin-bottom: calc(var(--t-d) * .2); overflow: visible; background: radial-gradient(circle at 50% 70%, color-mix(in srgb, var(--s-accent) 40%, #fff), color-mix(in srgb, var(--s-accent) 50%, var(--s-bg))); box-shadow: inset 0 0 0 2px rgb(255 255 255 / .35), inset -20px -30px 60px rgb(0 0 0 / .25), 0 40px 60px -30px rgb(0 0 0 / .5); }
+.tsl-here .tsl-soon__pic { border-radius: 50%; clip-path: circle(50%); }
+.tsl-here .tsl-soon__deco { display: none; }
+.tsl-here .tsl-soon__pics::before { content: ""; position: absolute; z-index: 2; inset: 0; border-radius: 50%; pointer-events: none;
+	background: radial-gradient(28% 18% at 32% 22%, rgb(255 255 255 / .55), transparent 70%), radial-gradient(circle, #fff 0 2px, transparent 2.6px), radial-gradient(circle, #fff 0 1.4px, transparent 2px), radial-gradient(circle, rgb(255 255 255 / .8) 0 2.6px, transparent 3.2px);
+	background-size: 100% 100%, 46px 52px, 31px 37px, 67px 71px; background-position: 0 0, 0 0, 11px 7px, 23px 19px; background-repeat: no-repeat, repeat, repeat, repeat; }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; z-index: -1; left: 10%; right: 10%; top: 86%; height: 22%; border-radius: 10px 10px 16px 16px; background: linear-gradient(rgb(255 255 255 / .2), transparent 30%, rgb(0 0 0 / .3)), var(--t-base); box-shadow: 0 14px 24px -10px rgb(0 0 0 / .5); }
+.tsl-here .tsl-soon__card { justify-self: start; width: min(var(--s-width, 480px), 100%); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__pics::before { animation: tsl-soon-snow 4.5s cubic-bezier(.3, .2, .4, 1) both; }
+@keyframes tsl-soon-snow { from { background-position: 0 0, 0 -260px, 11px -340px, 23px -200px; } }
+@media (max-width: 760px) {
+	.tsl-here { --t-d: min(64vw, 34vh); grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "top" "pic" "card" "foot"; }
+	.tsl-here .tsl-soon__pics { justify-self: center; margin-top: 10px; }
+	.tsl-here .tsl-soon__card { justify-self: center; }
+	.tsl-here .tsl-soon__in { align-items: center; text-align: center; }
+	.tsl-here .tsl-soon__agree { justify-content: center; }
+}

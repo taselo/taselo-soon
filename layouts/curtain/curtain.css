@@ -1,0 +1,28 @@
+/* Curtain up: velvet curtains in your colour part once, like the start of a show; your picture is the stage behind,
+   and a spotlight falls on the words. Without motion the curtains are already open. */
+.tsl-here { --t-velvet: color-mix(in srgb, var(--s-accent) 78%, #000); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: radial-gradient(42% 52% at 50% 56%, transparent, color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 25%), transparent) 75%), color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 70%), transparent); }
+.tsl-here[data-pics="0"] .tsl-soon__pics { display: block; background: radial-gradient(40% 50% at 50% 58%, color-mix(in srgb, var(--s-accent) 18%, color-mix(in srgb, var(--s-bg) 80%, #fff)), var(--s-bg) 80%); }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: 0; pointer-events: none; }
+.tsl-here .tsl-soon__deco i { display: none; }
+.tsl-here .tsl-soon__deco::before, .tsl-here .tsl-soon__deco::after { content: ""; position: absolute; top: 0; bottom: 0; width: 18%; background: repeating-linear-gradient(90deg, rgb(0 0 0 / .38) 0, rgb(255 255 255 / .1) 22px, rgb(0 0 0 / .38) 44px), linear-gradient(transparent 80%, rgb(0 0 0 / .35)), var(--t-velvet); box-shadow: 0 0 40px rgb(0 0 0 / .6); }
+.tsl-here .tsl-soon__deco::before { left: 0; border-radius: 0 0 60% 0 / 0 0 8% 0; }
+.tsl-here .tsl-soon__deco::after { right: 0; border-radius: 0 0 0 60% / 0 0 0 8%; }
+.tsl-here .tsl-soon__scene::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: clamp(34px, 7vh, 64px); background: radial-gradient(60px 26px at 30px 100%, transparent 98%, var(--t-velvet)) 0 0 / 60px 100%, repeating-linear-gradient(90deg, rgb(0 0 0 / .3) 0, transparent 30px, rgb(0 0 0 / .3) 60px); background-color: transparent; box-shadow: 0 10px 20px rgb(0 0 0 / .4); }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 600px), 64%); padding: clamp(26px, 3.6vw, 44px); background: color-mix(in srgb, var(--s-bg) 94%, transparent); border-radius: calc(var(--s-radius) * 1.2 + 4px); box-shadow: 0 24px 60px -24px rgb(0 0 0 / .6); }
+.tsl-here .tsl-soon__title, .tsl-here .tsl-soon__text, .tsl-here .tsl-soon__kicker { text-shadow: 0 2px 22px color-mix(in srgb, var(--s-bg) 70%, transparent); }
+.tsl-here .tsl-soon__title { font-weight: 700; }
+.tsl-here .tsl-soon__top { position: relative; z-index: 1; padding-top: clamp(30px, 6vh, 56px); justify-content: center; }
+.tsl-here .tsl-soon__foot { position: relative; z-index: 1; justify-content: center; padding-inline: 18%; }
+.tsl-here .tsl-soon__copy { margin: 0; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco::before { animation: tsl-soon-open-l 2.4s .3s cubic-bezier(.7, 0, .2, 1) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco::after { animation: tsl-soon-open-r 2.4s .3s cubic-bezier(.7, 0, .2, 1) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > * { animation-delay: 1.4s; }
+@keyframes tsl-soon-open-l { from { width: 50.5%; } }
+@keyframes tsl-soon-open-r { from { width: 50.5%; } }
+@media (max-width: 700px) {
+	.tsl-here .tsl-soon__deco::before, .tsl-here .tsl-soon__deco::after { width: 7%; }
+	.tsl-here .tsl-soon__card { width: 88%; }
+	.tsl-here .tsl-soon__foot { padding-inline: 6%; }
+}

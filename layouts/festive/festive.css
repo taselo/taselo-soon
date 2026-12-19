@@ -1,0 +1,39 @@
+/* Festive lights: closed for the holidays. A string of lights hangs across the top and the bottom of the page; they
+   twinkle three times and rest, so nothing keeps moving. The words are on a greeting card, with the special hours on it.
+   The picture, if there is one, is the shop behind, darker. */
+.tsl-here { --f-wire: color-mix(in srgb, var(--s-ink) 35%, #1f2a1f); --f-a: var(--s-accent); --f-b: color-mix(in srgb, var(--s-accent) 30%, #fcd34d); --f-c: #fff4d6; }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 30%), transparent); }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: 0; pointer-events: none; }
+.tsl-here .tsl-soon__deco i { position: absolute; left: -60px; right: -60px; display: block; height: 64px; background-repeat: repeat-x; }
+/* The wire, in loops */
+.tsl-here .tsl-soon__deco i:nth-child(1), .tsl-here .tsl-soon__deco i:nth-child(4) { background-image: radial-gradient(ellipse 60px 30px at 50% 0, transparent 28px, var(--f-wire) 28.5px 30.5px, transparent 31px); background-size: 120px 40px; }
+/* The bulbs: one set stays lit, the other twinkles, then rests */
+.tsl-here .tsl-soon__deco i:nth-child(2), .tsl-here .tsl-soon__deco i:nth-child(5) { background-image: radial-gradient(7px 10px at 30px 31px, var(--f-a) 98%, transparent), radial-gradient(7px 10px at 90px 31px, var(--f-c) 98%, transparent); background-size: 120px 64px; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--f-a) 80%, transparent)); }
+.tsl-here .tsl-soon__deco i:nth-child(3), .tsl-here .tsl-soon__deco i:nth-child(6) { background-image: radial-gradient(7px 10px at 60px 39px, var(--f-b) 98%, transparent), radial-gradient(7px 10px at 120px 39px, var(--f-a) 98%, transparent); background-size: 120px 64px; filter: drop-shadow(0 0 7px rgba(252, 211, 77, .8)); }
+.tsl-here .tsl-soon__deco i:nth-child(-n+3) { top: 0; }
+.tsl-here .tsl-soon__deco i:nth-child(n+4) { bottom: 0; transform: scaleY(-1); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(3), .tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(6) { animation: tsl-soon-twinkle 1.4s ease-in-out 3; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(2), .tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(5) { animation: tsl-soon-twinkle 1.4s .7s ease-in-out 3; }
+@keyframes tsl-soon-twinkle { 50% { opacity: .25; } }
+.tsl-here .tsl-soon__top { padding-top: 30px; }
+.tsl-here .tsl-soon__foot { padding-bottom: 34px; }
+/* The greeting card */
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 600px), 100%); padding: clamp(36px, 5vw, 56px) clamp(24px, 4vw, 52px); background: color-mix(in srgb, var(--s-bg) 92%, var(--s-ink)); border-radius: var(--s-radius); box-shadow: 0 30px 60px -24px rgba(0, 0, 0, .5); outline: 1px solid color-mix(in srgb, var(--s-accent) 70%, transparent); outline-offset: -12px; }
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; inset: 16px; border: 1px solid color-mix(in srgb, var(--s-accent) 35%, transparent); border-radius: max(0px, calc(var(--s-radius) - 10px)); pointer-events: none; }
+.tsl-here .tsl-soon__title { font-size: clamp(34px, 5vw, 60px); }
+.tsl-here[data-scale="l"] .tsl-soon__title { font-size: clamp(42px, 7vw, 84px); }
+/* The special hours, on the card; the address stays at the foot */
+.tsl-here .tsl-soon__place { display: flex; }
+.tsl-here .tsl-soon__address, .tsl-here .tsl-soon__route { display: none; }
+.tsl-here .tsl-soon__hours { padding: 10px 18px; border-top: 1px solid var(--s-line); border-bottom: 1px solid var(--s-line); }
+.tsl-here .tsl-soon__foot .is-hours { display: none; }
+.tsl-here .tsl-soon__foot > * { text-shadow: 0 1px 3px color-mix(in srgb, var(--s-bg) 80%, transparent); }
+@media (max-width: 600px) {
+	.tsl-here .tsl-soon__deco i { height: 48px; background-size: 90px 30px; }
+	.tsl-here .tsl-soon__deco i:nth-child(1), .tsl-here .tsl-soon__deco i:nth-child(4) { background-image: radial-gradient(ellipse 45px 22px at 50% 0, transparent 20px, var(--f-wire) 20.5px 22.5px, transparent 23px); background-size: 90px 30px; }
+	.tsl-here .tsl-soon__deco i:nth-child(2), .tsl-here .tsl-soon__deco i:nth-child(5) { background-image: radial-gradient(5px 8px at 22px 23px, var(--f-a) 98%, transparent), radial-gradient(5px 8px at 67px 23px, var(--f-c) 98%, transparent); background-size: 90px 48px; }
+	.tsl-here .tsl-soon__deco i:nth-child(3), .tsl-here .tsl-soon__deco i:nth-child(6) { background-image: radial-gradient(5px 8px at 45px 29px, var(--f-b) 98%, transparent), radial-gradient(5px 8px at 90px 29px, var(--f-a) 98%, transparent); background-size: 90px 48px; }
+	.tsl-here .tsl-soon__top { padding-top: 20px; }
+	.tsl-here .tsl-soon__foot { padding-bottom: 26px; }
+}

@@ -1,0 +1,24 @@
+/* Shutter: the roller shutter of the shop, its slats the colour of the page, with the words painted on it. When the
+   page opens it rises a little, and the shop (the picture, or a warm light) shows underneath. */
+.tsl-here { background: color-mix(in srgb, var(--s-bg) 30%, #1a1410); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, #000 calc(var(--s-dim) * 60%), transparent); }
+.tsl-here[data-pics="0"] .tsl-soon__scene { background: radial-gradient(70% 40% at 50% 100%, color-mix(in srgb, var(--s-accent) 55%, #ffb648), #2a1d12 75%); }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; left: 0; right: 0; top: 0; height: 74%; z-index: 0;
+	background: linear-gradient(to bottom, color-mix(in srgb, var(--s-bg) 92%, #fff) 0 3px, color-mix(in srgb, var(--s-bg) 88%, #000) 3px 9px, var(--s-bg) 9px 22px, color-mix(in srgb, var(--s-bg) 80%, #000) 22px 24px) 0 0 / 100% 24px;
+	box-shadow: 0 16px 30px rgba(0, 0, 0, .5); }
+.tsl-here .tsl-soon__deco::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 18px; background: linear-gradient(color-mix(in srgb, var(--s-bg) 70%, #000), color-mix(in srgb, var(--s-bg) 55%, #000)); }
+.tsl-here .tsl-soon__deco i:nth-child(1) { position: absolute; left: 50%; bottom: 4px; width: 90px; height: 10px; margin-left: -45px; border-radius: 3px; background: color-mix(in srgb, var(--s-bg) 50%, #999); z-index: 1; }
+.tsl-here .tsl-soon__deco i:nth-child(n+2) { display: none; }
+.tsl-here .tsl-soon__card, .tsl-here .tsl-soon__top, .tsl-here .tsl-soon__foot { z-index: 1; }
+.tsl-here .tsl-soon__card { align-self: start; width: min(var(--s-width, 640px), 100%); padding-top: clamp(20px, 6vh, 64px); }
+.tsl-here .tsl-soon__foot { color: rgba(255, 255, 255, .8); text-shadow: 0 1px 3px rgba(0, 0, 0, .6); }
+.tsl-here .tsl-soon__in { align-items: center; text-align: center; }
+.tsl-here .tsl-soon__title { text-transform: uppercase; letter-spacing: .02em; text-shadow: 0 2px 0 color-mix(in srgb, var(--s-bg) 60%, #000); }
+.tsl-here .tsl-soon__ask { text-align: center; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco { animation: tsl-soon-shutter 2.2s .2s cubic-bezier(.5, 0, .2, 1) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-shutter-words 2.2s .2s cubic-bezier(.5, 0, .2, 1) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > * { animation: none; }
+@keyframes tsl-soon-shutter { from { height: 100%; } }
+@keyframes tsl-soon-shutter-words { from { transform: translateY(12vh); } }
+@media (max-width: 600px) { .tsl-here .tsl-soon__deco { height: 82%; } }

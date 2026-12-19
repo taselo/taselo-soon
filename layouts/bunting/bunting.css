@@ -1,0 +1,20 @@
+/* Bunting: two strings of little flags hang across the top of the page in shades of your colour, as at a village
+   fair or a street party, and swing once into place. The words stand below, on the page. */
+.tsl-here { --t-f1: var(--s-accent); --t-f2: color-mix(in srgb, var(--s-accent) 50%, #fff); --t-f3: color-mix(in srgb, var(--s-accent) 60%, var(--s-ink)); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { opacity: .14; }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; left: -2%; right: -2%; top: 0; height: 200px; }
+.tsl-here .tsl-soon__deco i { position: absolute; left: 0; right: 0; height: 64px; background: conic-gradient(from -30deg at 50% 100%, var(--t-f1) 0 60deg, transparent 60deg) 0 0 / 180px 100%, conic-gradient(from -30deg at 50% 100%, var(--t-f2) 0 60deg, transparent 60deg) 60px 0 / 180px 100%, conic-gradient(from -30deg at 50% 100%, var(--t-f3) 0 60deg, transparent 60deg) 120px 0 / 180px 100%; transform: scaleY(-1); }
+.tsl-here .tsl-soon__deco i::before { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: color-mix(in srgb, var(--s-ink) 50%, transparent); }
+.tsl-here .tsl-soon__deco i:nth-child(1) { top: 10px; transform: scaleY(-1) rotate(-1.4deg); }
+.tsl-here .tsl-soon__deco i:nth-child(2) { top: 96px; height: 52px; left: 3%; right: 30%; background-size: 150px 100%; background-position: 20px 0, 70px 0, 120px 0; transform: scaleY(-1) rotate(2deg); opacity: .9; }
+.tsl-here .tsl-soon__deco i:nth-child(n+3) { display: none; }
+.tsl-here .tsl-soon__top { position: relative; z-index: 1; margin-top: 140px; justify-content: center; }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 640px), 100%); padding-top: clamp(16px, 4vh, 40px); }
+.tsl-here .tsl-soon__title { font-weight: 800; }
+.tsl-here .tsl-soon__kicker { display: inline-block; padding: 6px 14px; color: var(--s-on); background: var(--s-accent); border-radius: 999px; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(1) { animation: tsl-soon-swing 1.6s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(2) { animation: tsl-soon-swing2 1.8s .2s var(--s-ease) both; }
+@keyframes tsl-soon-swing { from { transform: scaleY(-1) translateY(80px) rotate(-6deg); opacity: 0; } }
+@keyframes tsl-soon-swing2 { from { transform: scaleY(-1) translateY(80px) rotate(8deg); opacity: 0; } }
+@media (max-width: 600px) { .tsl-here .tsl-soon__deco i:nth-child(2) { right: 0; } .tsl-here .tsl-soon__top { margin-top: 128px; } }

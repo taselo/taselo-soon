@@ -1,0 +1,31 @@
+/* Back at: the sign that hangs behind the glass from a sucker, with a clock whose hands show the time you are back, and
+   that time written out in full, for who cannot read a clock face. No date: the words say it, and the sign shows the
+   brand. The hands turn into place once when the page opens. */
+.tsl-here { background: radial-gradient(80% 70% at 50% 30%, color-mix(in srgb, var(--s-bg) 90%, #fff), color-mix(in srgb, var(--s-bg) 82%, #000)); }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 540px), 100%); margin-top: 40px; padding: clamp(28px, 4vh, 46px) clamp(24px, 4vw, 44px) clamp(30px, 4.4vw, 44px); background: var(--s-bg); border-radius: calc(var(--s-radius) + 6px); border: 3px solid var(--s-accent); box-shadow: 0 30px 50px -20px rgba(0, 0, 0, .45), 0 6px 14px rgba(0, 0, 0, .14); }
+/* The sucker on the glass, and its hook */
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; left: 50%; top: -46px; width: 44px; height: 44px; margin-left: -22px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, rgba(255, 255, 255, .55), rgba(255, 255, 255, .16) 60%, rgba(255, 255, 255, .08)); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .35), 0 2px 6px rgba(0, 0, 0, .18); }
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; left: 50%; top: -12px; width: 3px; height: 16px; margin-left: -1.5px; border-radius: 2px; background: color-mix(in srgb, var(--s-ink) 45%, #9ca3af); }
+.tsl-here .tsl-soon__title { font-size: clamp(32px, 4.6vw, 54px); }
+.tsl-here[data-scale="l"] .tsl-soon__title { font-size: clamp(40px, 6vw, 72px); }
+.tsl-here .tsl-soon__when, .tsl-here .tsl-soon__when.is-quiet { align-items: center; gap: 12px; }
+.tsl-here .tsl-soon__clock { display: none !important; }
+.tsl-here .tsl-soon__dial { order: 0; display: block; position: relative; width: clamp(130px, min(19vw, 22vh), 204px); aspect-ratio: 1; border-radius: 50%;
+	background: radial-gradient(circle, var(--s-ink) 0 6px, transparent 7px), color-mix(in srgb, var(--s-bg) 86%, var(--s-ink));
+	box-shadow: 0 0 0 6px var(--s-accent), 0 0 0 7px color-mix(in srgb, var(--s-ink) 20%, transparent), inset 0 2px 8px rgba(0, 0, 0, .18); }
+/* The marks of the hours */
+.tsl-here .tsl-soon__dial::before { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: repeating-conic-gradient(from -1.5deg, var(--s-ink) 0 3deg, transparent 3deg 30deg); -webkit-mask: radial-gradient(circle, transparent 0 calc(50% - 12px), #000 calc(50% - 11px)); mask: radial-gradient(circle, transparent 0 calc(50% - 12px), #000 calc(50% - 11px)); }
+.tsl-here .tsl-soon__dial i { position: absolute; left: 50%; bottom: 50%; display: block; border-radius: 4px; background: var(--s-ink); transform-origin: 50% 100%; }
+.tsl-here .tsl-soon__dial i:nth-child(1) { width: 7px; height: 26%; margin-left: -3.5px; transform: rotate(var(--h)); }
+.tsl-here .tsl-soon__dial i:nth-child(2) { width: 4px; height: 38%; margin-left: -2px; transform: rotate(var(--m)); background: var(--s-accent); }
+.tsl-here .tsl-soon__at { order: 1; display: block; margin: 6px 0 0; font-size: clamp(26px, 3.4vw, 38px); font-weight: 800; line-height: 1.1; letter-spacing: -.01em; color: var(--s-ink); }
+.tsl-here .tsl-soon__day, .tsl-here .tsl-soon__when.is-quiet .tsl-soon__day { order: 2; font-size: 14px; font-weight: 500; color: var(--s-soft); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__dial i:nth-child(1) { animation: tsl-soon-hour 1.8s .3s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__dial i:nth-child(2) { animation: tsl-soon-minute 1.8s .3s var(--s-ease) both; }
+@keyframes tsl-soon-hour { from { transform: rotate(calc(var(--h) - 90deg)); } }
+@keyframes tsl-soon-minute { from { transform: rotate(calc(var(--m) - 360deg)); } }
+
+/* A sign: the name of the site is on it, not in the bar on top. */
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand + * { margin-top: var(--s-gap); }

@@ -1,0 +1,26 @@
+.tsl-here { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto 1fr auto; grid-template-areas: "top top" "pic card" "foot foot"; column-gap: clamp(30px, 6vw, 90px); }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__card { justify-self: start; width: min(var(--s-width, 520px), 100%); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+/* Mirror lights: the mirror of a dressing room, ringed with round bulbs that light up one after the other; your picture
+   is in the glass. For hairdressers, make-up artists, beauty salons and theatres. */
+.tsl-here { --t-w: min(100%, 44vh, 440px); --t-rim: color-mix(in srgb, var(--s-accent) 30%, var(--s-bg)); }
+.tsl-here .tsl-soon__pics { grid-area: pic; position: relative; inset: auto; align-self: center; justify-self: end; width: var(--t-w); aspect-ratio: .8; border: 34px solid var(--t-rim); border-radius: 18px; background: linear-gradient(135deg, color-mix(in srgb, var(--s-accent) 30%, #fff), color-mix(in srgb, var(--s-accent) 20%, var(--s-bg))); box-shadow: 0 30px 60px -24px rgb(0 0 0 / .55), inset 0 0 0 2px rgb(0 0 0 / .25); overflow: visible; }
+.tsl-here .tsl-soon__pics::before { content: ""; position: absolute; inset: -26px; pointer-events: none;
+	background: radial-gradient(circle, #fffbea 0 6px, color-mix(in srgb, var(--s-accent) 40%, #fde68a) 7px 9px, transparent 10px) 50% 0 / 100% 18px space no-repeat, radial-gradient(circle, #fffbea 0 6px, color-mix(in srgb, var(--s-accent) 40%, #fde68a) 7px 9px, transparent 10px) 50% 100% / 100% 18px space no-repeat;
+	background-size: 46px 18px; background-repeat: space no-repeat; filter: drop-shadow(0 0 6px #fde68a); }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(120deg, rgb(255 255 255 / .28), transparent 30%); }
+.tsl-here .tsl-soon__deco { grid-area: pic; display: block; position: relative; align-self: center; justify-self: end; width: var(--t-w); aspect-ratio: .8; pointer-events: none;
+	background: radial-gradient(circle, #fffbea 0 6px, color-mix(in srgb, var(--s-accent) 40%, #fde68a) 7px 9px, transparent 10px) 0 50% / 34px 50px no-repeat space, radial-gradient(circle, #fffbea 0 6px, color-mix(in srgb, var(--s-accent) 40%, #fde68a) 7px 9px, transparent 10px) 100% 50% / 34px 50px no-repeat space; background-repeat: no-repeat space; filter: drop-shadow(0 0 6px #fde68a); }
+.tsl-here .tsl-soon__deco i { display: none; }
+.tsl-here .tsl-soon__title { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-style: italic; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__pics::before, .tsl-here[data-motion]:not([data-still]) .tsl-soon__deco { animation: tsl-soon-bulbs 1.6s steps(4) both; }
+@keyframes tsl-soon-bulbs { from { opacity: .1; filter: none; } }
+@media (max-width: 760px) {
+	.tsl-here { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "top" "pic" "card" "foot"; }
+	.tsl-here .tsl-soon__card { justify-self: center; }
+	.tsl-here .tsl-soon__in { align-items: center; text-align: center; }
+	.tsl-here .tsl-soon__agree { justify-content: center; }
+	.tsl-here { --t-w: min(62vw, 30vh); } .tsl-here .tsl-soon__pics, .tsl-here .tsl-soon__deco { justify-self: center; border-width: 26px; margin-top: 30px; }
+}

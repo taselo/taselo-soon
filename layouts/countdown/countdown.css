@@ -1,0 +1,23 @@
+/* Countdown: the numbers are the star, large and close together; the heading small above them. */
+.tsl-here { background: radial-gradient(80% 60% at 50% 45%, color-mix(in srgb, var(--s-accent) 16%, var(--s-bg)), var(--s-bg) 75%); }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 900px), 100%); }
+.tsl-here .tsl-soon__in { align-items: center; text-align: center; }
+.tsl-here .tsl-soon__title { font-size: clamp(26px, 3.6vw, 42px); }
+.tsl-here[data-scale="l"] .tsl-soon__title { font-size: clamp(32px, 5vw, 60px); }
+.tsl-here .tsl-soon__when { order: -1; }
+.tsl-here .tsl-soon__when.is-quiet .tsl-soon__clock { display: flex; }
+.tsl-here .tsl-soon__clock { gap: clamp(4px, 1.4vw, 18px); width: auto; max-width: none; }
+.tsl-here .tsl-soon__unit { border: 0; padding: 0; min-width: 0; position: relative; background: none; }
+.tsl-here .tsl-soon__unit + .tsl-soon__unit::before { content: ":"; position: absolute; left: calc(clamp(4px, 1.4vw, 18px) / -2); top: 0; transform: translateX(-50%); font-size: clamp(40px, 9vw, 128px); line-height: 1; font-weight: 300; opacity: .35; }
+.tsl-here .tsl-soon__unit b { font-size: clamp(52px, 11vw, 156px); line-height: 1; font-weight: 700; letter-spacing: -.05em; padding: 0 clamp(4px, 1vw, 14px); }
+.tsl-here .tsl-soon__unit small { margin-top: 8px; }
+.tsl-here .tsl-soon__day { order: 0; color: var(--s-accent); text-transform: uppercase; letter-spacing: .2em; font-size: 13px; font-weight: 650; }
+.tsl-here .tsl-soon__in > .tsl-soon__when { margin-top: 0; margin-bottom: calc(var(--s-gap) * 1.6); }
+.tsl-here .tsl-soon__in > .tsl-soon__when + * { margin-top: 0; }
+.tsl-here[data-motion] .tsl-soon__unit[data-part="s"] b { animation: tsl-soon-tick 1s steps(1) 5; /* five blinks, then still */ }
+@keyframes tsl-soon-tick { 0% { opacity: 1; } 92% { opacity: 1; } 100% { opacity: .55; } }
+@media (max-width: 600px) {
+	.tsl-here .tsl-soon__clock { gap: 14px; }
+	.tsl-here .tsl-soon__unit b { font-size: clamp(34px, 11vw, 56px); padding: 0; }
+	.tsl-here .tsl-soon__unit + .tsl-soon__unit::before { left: -7px; font-size: clamp(28px, 9vw, 46px); }
+}

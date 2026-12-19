@@ -1,0 +1,36 @@
+/* Photo mosaic: all your pictures (up to twelve) as tiles across the page, the first one larger; tiles in the
+   colours of the page fill the gaps. The words sit in a box in the middle, on a solid colour. */
+.tsl-here .tsl-soon__scene { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); grid-auto-rows: 0; grid-auto-flow: row dense; gap: 6px; padding: 6px; overflow: hidden; }
+.tsl-here .tsl-soon__pics, .tsl-here .tsl-soon__deco, .tsl-here[data-pics="0"] .tsl-soon__pics { display: contents; }
+.tsl-here .tsl-soon__pic { position: static; width: 100%; height: 100%; min-height: 0; opacity: 1; border-radius: 4px; }
+.tsl-here .tsl-soon__pic:first-child { grid-column: span 2; grid-row: span 2; }
+.tsl-here .tsl-soon__deco i { display: block; min-height: 0; border-radius: 4px; }
+.tsl-here .tsl-soon__deco i:nth-child(1) { background: var(--s-accent); }
+.tsl-here .tsl-soon__deco i:nth-child(2) { background: color-mix(in srgb, var(--s-accent) 40%, var(--s-bg)); }
+.tsl-here .tsl-soon__deco i:nth-child(3) { background: radial-gradient(color-mix(in srgb, var(--s-accent) 70%, var(--s-bg)) 2px, transparent 2.5px) 0 0 / 14px 14px, color-mix(in srgb, var(--s-accent) 18%, var(--s-bg)); }
+.tsl-here .tsl-soon__deco i:nth-child(4) { background: color-mix(in srgb, var(--s-ink) 14%, var(--s-bg)); }
+.tsl-here .tsl-soon__deco i:nth-child(5) { background: color-mix(in srgb, var(--s-accent) 70%, var(--s-ink)); }
+.tsl-here .tsl-soon__deco i:nth-child(6) { background: repeating-linear-gradient(-45deg, color-mix(in srgb, var(--s-accent) 30%, var(--s-bg)) 0 8px, color-mix(in srgb, var(--s-accent) 14%, var(--s-bg)) 8px 16px); }
+/* So that twelve cells are always filled, whatever the number of pictures */
+.tsl-here[data-pics="1"] .tsl-soon__deco i:nth-child(1), .tsl-here[data-pics="2"] .tsl-soon__deco i:nth-child(1) { grid-column: span 2; }
+.tsl-here[data-pics="1"] .tsl-soon__deco i:nth-child(2) { grid-row: span 2; }
+.tsl-here[data-pics="0"] .tsl-soon__deco i:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+.tsl-here[data-pics="0"] .tsl-soon__deco i:nth-child(2), .tsl-here[data-pics="0"] .tsl-soon__deco i:nth-child(4) { grid-column: span 2; }
+.tsl-here[data-pics="0"] .tsl-soon__deco i:nth-child(3) { grid-row: span 2; }
+.tsl-here .tsl-soon__band { display: none; }
+/* The box with the words, and a solid ground under the name and the contacts */
+.tsl-here .tsl-soon__title { font-size: clamp(30px, 3.6vw, 48px); }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 560px), 100%); padding: clamp(24px, 3.6vh, 40px) clamp(24px, 3.6vw, 44px); background: var(--s-bg); border-radius: var(--s-radius); box-shadow: 0 30px 70px -20px rgba(0, 0, 0, .55); }
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand + * { margin-top: var(--s-gap); }
+.tsl-here .tsl-soon__foot { justify-self: center; width: fit-content; max-width: 100%; margin-top: 16px; padding: 12px 22px; background: var(--s-bg); border-radius: var(--s-radius); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__pic, .tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i { animation: tsl-soon-tile .8s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__pic:nth-child(even), .tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(odd) { animation-delay: .2s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__pic:nth-child(3n), .tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(3n) { animation-delay: .4s; }
+@keyframes tsl-soon-tile { from { opacity: 0; scale: .9; } }
+@media (max-width: 760px) {
+	.tsl-here .tsl-soon__scene { inset: 0 0 auto; height: 46vh; height: 46svh; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; }
+	.tsl-here .tsl-soon__card { margin-top: 36vh; margin-top: 36svh; }
+	.tsl-here .tsl-soon__foot { margin-top: 0; padding-inline: 0; background: none; }
+}

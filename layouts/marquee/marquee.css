@@ -1,0 +1,26 @@
+/* Moving band: the picture fills the page, darkened, and two bands of the accent cross it, with the small line and
+   the day written again and again. They slide for four seconds and stop (no endless motion). The words sit on a
+   solid card in the bottom corner. Without a picture, a soft gradient. */
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 25%), transparent); }
+.tsl-here[data-pics="0"] .tsl-soon__scene { background: radial-gradient(120% 90% at 20% 10%, color-mix(in srgb, var(--s-accent) 30%, var(--s-bg)), var(--s-bg) 70%); }
+.tsl-here .tsl-soon__band { display: block; position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.tsl-here .tsl-soon__band > span { position: absolute; left: -10%; display: flex; gap: .5em; width: max-content; padding: .22em .4em; color: var(--s-on); background: var(--s-accent); font-size: clamp(28px, 5.4vw, 72px); font-weight: 900; line-height: 1; letter-spacing: -.01em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 18px 40px -20px rgba(0, 0, 0, .6); }
+.tsl-here .tsl-soon__band > span:first-child { top: 26%; transform: rotate(-6deg) translateX(-12%); }
+.tsl-here .tsl-soon__band > span:last-child { top: 44%; color: var(--s-accent); background: var(--s-bg); transform: rotate(4deg) translateX(-30%); }
+.tsl-here .tsl-soon__band b { font-weight: inherit; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__band > span:first-child { animation: tsl-soon-slide-a 4.2s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__band > span:last-child { animation: tsl-soon-slide-b 4.2s var(--s-ease) both; }
+@keyframes tsl-soon-slide-a { from { transform: rotate(-6deg) translateX(-40%); } }
+@keyframes tsl-soon-slide-b { from { transform: rotate(4deg) translateX(-2%); } }
+.tsl-here .tsl-soon__card { align-self: end; justify-self: start; width: min(var(--s-width, 500px), 100%); padding: clamp(22px, 3vw, 34px); background: var(--s-bg); border-radius: calc(var(--s-radius) + 6px); box-shadow: 0 26px 60px -28px rgba(0, 0, 0, .6); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__in > .tsl-soon__kicker { display: none; }
+.tsl-here .tsl-soon__agree { justify-content: flex-start; padding: 0; }
+.tsl-here .tsl-soon__ask { text-align: start; }
+.tsl-here .tsl-soon__title { font-size: clamp(26px, 3vw, 40px); }
+@media (max-width: 760px) {
+	.tsl-here .tsl-soon__band > span:first-child { top: 16%; }
+	.tsl-here .tsl-soon__band > span:last-child { top: 27%; }
+	.tsl-here .tsl-soon__card { margin-top: 42vh; }
+}

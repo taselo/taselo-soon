@@ -1,0 +1,16 @@
+/* Library card: the card of a library book, ruled and printed, in its paper pocket; the day you are back is stamped in
+   your colour, a little crooked, like a rubber stamp. For bookshops, libraries, rentals, any break. */
+.tsl-here { background: repeating-linear-gradient(90deg, rgb(0 0 0 / .04) 0 2px, transparent 2px 9px), var(--s-bg); }
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__card { --t-card: color-mix(in srgb, var(--s-bg) 15%, #fbf6e9); --s-ink: #2a2620; --s-soft: #575046; --s-line: rgb(42 38 32 / .25); color: #2a2620; width: min(var(--s-width, 560px), 100%); padding: clamp(30px, 4vw, 48px); padding-bottom: clamp(70px, 9vh, 100px); background: repeating-linear-gradient(transparent 0 33px, rgb(42 38 32 / .16) 33px 34px) 0 110px / 100% calc(100% - 110px) no-repeat, linear-gradient(90deg, transparent 22%, rgb(180 40 40 / .3) 22% calc(22% + 1px), transparent 0) 0 110px / 100% calc(100% - 110px) no-repeat, var(--t-card); border-radius: 3px; box-shadow: 0 26px 50px -24px rgb(0 0 0 / .45); font-family: "Courier New", Courier, monospace; }
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; left: -2%; right: -2%; bottom: -14px; height: clamp(70px, 10vh, 110px); background: linear-gradient(color-mix(in srgb, var(--s-bg) 30%, #d9c29a), color-mix(in srgb, var(--s-bg) 30%, #c8ad80)); border-radius: 0 0 4px 4px; clip-path: polygon(0 0, 40% 0, 50% 16%, 60% 0, 100% 0, 100% 100%, 0 100%); box-shadow: 0 -2px 0 rgb(0 0 0 / .08); }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; }
+.tsl-here .tsl-soon__name { font-family: inherit; }
+.tsl-here .tsl-soon__kicker { color: #2a2620; font-family: inherit; }
+.tsl-here .tsl-soon__title { font-family: Georgia, "Times New Roman", serif; font-size: clamp(28px, 3.8vw, 46px); }
+.tsl-here .tsl-soon__when { position: relative; z-index: 2; }
+.tsl-here .tsl-soon__when.is-quiet .tsl-soon__day, .tsl-here .tsl-soon__day { display: inline-block; padding: 8px 16px; color: color-mix(in srgb, var(--s-accent) 80%, #2a2620); border: 3px double currentColor; border-radius: 6px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 15px; transform: rotate(-4deg); opacity: .9; mix-blend-mode: multiply; }
+.tsl-here .tsl-soon__unit { background: transparent; border-color: var(--s-line); }
+.tsl-here .tsl-soon__join, .tsl-here .tsl-soon__go { position: relative; z-index: 2; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__day { animation: tsl-soon-stamp .5s 1s cubic-bezier(.3, 1.6, .5, 1) both; }
+@keyframes tsl-soon-stamp { from { transform: rotate(-4deg) scale(1.8); opacity: 0; } }

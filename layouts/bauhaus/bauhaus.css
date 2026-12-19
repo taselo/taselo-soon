@@ -1,0 +1,29 @@
+/* Shapes: a composition of big plain shapes (a circle, a half circle, a square, a triangle and a bar) in your colour,
+   your text colour and a shade between, on one side; bold words on the other. They turn into place once. */
+.tsl-here { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto 1fr auto; grid-template-areas: "top top" "pic card" "foot foot"; column-gap: clamp(24px, 4vw, 64px); }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__pics { display: none; }
+.tsl-here .tsl-soon__deco { grid-area: pic; display: block; position: relative; align-self: center; justify-self: end; width: min(100%, 60vh, 520px); aspect-ratio: 1; }
+.tsl-here .tsl-soon__deco i { position: absolute; display: block; }
+.tsl-here .tsl-soon__deco i:nth-child(1) { left: 0; top: 0; width: 50%; height: 50%; background: var(--s-ink); }
+.tsl-here .tsl-soon__deco i:nth-child(2) { right: 0; top: 0; width: 50%; height: 50%; border-radius: 50%; background: var(--s-accent); }
+.tsl-here .tsl-soon__deco i:nth-child(3) { left: 0; bottom: 0; width: 50%; height: 50%; border-radius: 100% 0 0 0; background: color-mix(in srgb, var(--s-accent) 45%, var(--s-bg)); }
+.tsl-here .tsl-soon__deco i:nth-child(4) { right: 0; bottom: 0; width: 50%; height: 50%; clip-path: polygon(0 100%, 50% 0, 100% 100%); background: var(--s-accent); }
+.tsl-here .tsl-soon__deco i:nth-child(5) { left: 25%; top: 46%; width: 50%; height: 8%; background: var(--s-bg); }
+.tsl-here .tsl-soon__deco i:nth-child(6) { left: 12%; top: 12%; width: 26%; aspect-ratio: 1; border-radius: 50%; background: var(--s-bg); }
+.tsl-here .tsl-soon__card { justify-self: start; width: min(var(--s-width, 520px), 100%); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here .tsl-soon__title { font-weight: 800; text-transform: uppercase; letter-spacing: -.03em; line-height: .92; }
+.tsl-here .tsl-soon__kicker { color: var(--s-ink); }
+.tsl-here .tsl-soon__kicker::before { content: ""; display: inline-block; width: .8em; height: .8em; margin-right: .5em; border-radius: 50%; background: var(--s-accent); vertical-align: -.1em; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i { animation: tsl-soon-shape 1.1s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(2) { animation-delay: .1s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(3) { animation-delay: .2s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(4) { animation-delay: .3s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(n+5) { animation-delay: .45s; }
+@keyframes tsl-soon-shape { from { opacity: 0; transform: rotate(-90deg) scale(.4); } }
+@media (max-width: 760px) {
+	.tsl-here { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "top" "pic" "card" "foot"; }
+	.tsl-here .tsl-soon__deco { justify-self: center; width: min(60vw, 28vh); margin-top: 10px; }
+}

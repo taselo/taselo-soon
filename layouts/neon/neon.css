@@ -1,0 +1,15 @@
+/* Neon: a dark brick wall, and the heading made of neon tubes in the colour of the details: it flickers on when the
+   page opens and then hums softly. A thin neon line frames the words. */
+.tsl-here { background: repeating-linear-gradient(0deg, rgba(255, 255, 255, .025) 0 1px, transparent 1px 34px), repeating-linear-gradient(90deg, rgba(255, 255, 255, .02) 0 1px, transparent 1px 70px), radial-gradient(60% 50% at 50% 45%, color-mix(in srgb, var(--s-accent) 14%, color-mix(in srgb, var(--s-bg) 80%, #000)), color-mix(in srgb, var(--s-bg) 70%, #000) 80%); }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 720px), 100%); padding: clamp(30px, 5vw, 56px); border-radius: calc(var(--s-radius) * 1.6); border: 2px solid color-mix(in srgb, var(--s-accent) 80%, #fff); box-shadow: 0 0 6px color-mix(in srgb, var(--s-accent) 80%, transparent), 0 0 24px color-mix(in srgb, var(--s-accent) 45%, transparent), inset 0 0 18px color-mix(in srgb, var(--s-accent) 25%, transparent); }
+.tsl-here .tsl-soon__in { align-items: center; text-align: center; }
+.tsl-here .tsl-soon__title { color: color-mix(in srgb, var(--s-accent) 35%, #fff); font-weight: 600; letter-spacing: .01em; text-shadow: 0 0 4px color-mix(in srgb, var(--s-accent) 90%, #fff), 0 0 14px var(--s-accent), 0 0 34px var(--s-accent), 0 0 70px color-mix(in srgb, var(--s-accent) 60%, transparent); }
+.tsl-here .tsl-soon__kicker { color: var(--s-ink); text-shadow: 0 0 8px color-mix(in srgb, var(--s-ink) 60%, transparent); }
+.tsl-here .tsl-soon__ask { text-align: center; }
+.tsl-here .tsl-soon__card { padding: clamp(30px, 5vw, 56px); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__title { animation: tsl-soon-neon-on 1.8s .4s linear both, tsl-soon-hum 5s 2.4s ease-in-out; }
+.tsl-here[data-motion][data-still] .tsl-soon__title { animation: tsl-soon-hum 5s ease-in-out; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-neon-frame 1.6s .2s linear both; }
+@keyframes tsl-soon-neon-on { 0%, 9%, 13%, 27%, 31% { opacity: .15; text-shadow: none; } 10%, 12%, 28%, 30%, 45%, 100% { opacity: 1; } }
+@keyframes tsl-soon-hum { 50% { opacity: .9; } }
+@keyframes tsl-soon-neon-frame { 0%, 20%, 24% { border-color: transparent; box-shadow: none; } 22%, 40%, 100% { border-color: color-mix(in srgb, var(--s-accent) 80%, #fff); } }

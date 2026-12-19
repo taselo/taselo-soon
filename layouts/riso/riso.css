@@ -1,0 +1,23 @@
+/* Riso print: the picture turns into a one-ink print in your colour, with a halftone of dots and the paper grain;
+   the heading is printed twice, the second ink slipped a little, as on a real risograph poster. */
+.tsl-here { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); grid-template-rows: auto 1fr auto; grid-template-areas: "top pic" "card pic" "foot pic"; column-gap: clamp(24px, 4vw, 60px); padding-right: 0; padding-block: 0; }
+.tsl-here .tsl-soon__top { padding-top: var(--s-edge); }
+.tsl-here .tsl-soon__foot { padding-bottom: var(--s-edge); }
+.tsl-here::after { content: ""; position: absolute; inset: 0; z-index: 4; pointer-events: none; opacity: .5; mix-blend-mode: multiply; background-image: radial-gradient(color-mix(in srgb, var(--s-ink) 22%, transparent) .6px, transparent 1px), radial-gradient(color-mix(in srgb, var(--s-ink) 14%, transparent) .6px, transparent 1px); background-size: 5px 5px, 7px 7px; background-position: 0 0, 2px 3px; }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__pics { grid-area: pic; position: relative; inset: auto; background: var(--s-accent); isolation: isolate; }
+.tsl-here .tsl-soon__pic { filter: grayscale(1) contrast(1.35) brightness(1.08); mix-blend-mode: multiply; }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle, color-mix(in srgb, var(--s-ink) 70%, var(--s-accent)) 1.1px, transparent 1.6px) 0 0 / 6px 6px; mix-blend-mode: soft-light; opacity: .8; }
+.tsl-here[data-pics="0"] .tsl-soon__pics { background: radial-gradient(circle at 60% 45%, transparent 0 22%, var(--s-accent) 22.5%), radial-gradient(circle, color-mix(in srgb, var(--s-ink) 50%, var(--s-accent)) 1.4px, transparent 1.9px) 0 0 / 8px 8px, var(--s-accent); }
+.tsl-here .tsl-soon__card { justify-self: start; width: min(var(--s-width, 560px), 100%); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here .tsl-soon__title { color: var(--s-ink); text-transform: uppercase; font-weight: 800; letter-spacing: -.02em; line-height: .95; text-shadow: .06em .045em 0 color-mix(in srgb, var(--s-accent) 85%, transparent); }
+.tsl-here .tsl-soon__kicker { display: inline-block; padding: 4px 10px 3px; color: var(--s-on); background: var(--s-accent); transform: rotate(-2deg); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__title { animation: tsl-soon-slip 1.4s var(--s-ease) both; }
+@keyframes tsl-soon-slip { from { text-shadow: .5em .3em 0 transparent; opacity: 0; } 60% { opacity: 1; } }
+@media (max-width: 760px) {
+	.tsl-here { padding: var(--s-edge); padding-top: 0; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "pic" "top" "card" "foot"; }
+	.tsl-here .tsl-soon__pics { height: 38vh; margin: 0 calc(var(--s-edge) * -1); }
+	.tsl-here .tsl-soon__top { padding-top: 18px; }
+}

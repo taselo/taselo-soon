@@ -1,0 +1,26 @@
+/* Wanted poster: an old printed poster nailed to wooden boards, with your picture in a ruled box and the words in big
+   letters below. Fun for bars, barbers and shops with character. The poster is the page colour, the boards darker. */
+.tsl-here { --t-paper: var(--s-bg); --t-wood: color-mix(in srgb, var(--s-bg) 30%, #2a1c10);
+	grid-template-columns: minmax(0, 1fr) min(var(--s-width, 600px), 100%) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr auto; grid-template-areas: "top top top" ". . ." ". pic ." ". card ." "foot foot foot";
+	background: repeating-linear-gradient(90deg, rgb(0 0 0 / .25) 0 2px, transparent 2px 120px), repeating-linear-gradient(90deg, rgb(255 255 255 / .03) 0 7px, transparent 7px 19px), var(--t-wood); }
+.tsl-here::before { content: ""; grid-column: 2; grid-row: 3 / 5; margin: -34px -34px 0; z-index: -1; background: radial-gradient(30% 20% at 80% 85%, rgb(120 80 30 / .18), transparent), radial-gradient(25% 15% at 15% 20%, rgb(120 80 30 / .14), transparent), var(--t-paper); clip-path: polygon(0 1%, 4% 0, 30% 1.2%, 61% 0, 97% .8%, 100% 3%, 99.4% 40%, 100% 97%, 96% 100%, 60% 99%, 25% 100%, 2% 99%, .6% 60%); box-shadow: 0 10px 30px rgb(0 0 0 / .5); }
+.tsl-here .tsl-soon__top { color: color-mix(in srgb, var(--t-paper) 85%, transparent); }
+.tsl-here .tsl-soon__foot { --s-soft: color-mix(in srgb, var(--t-paper) 80%, transparent); --s-ink: var(--t-paper); color: var(--t-paper); }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__pics { grid-area: pic; position: relative; inset: auto; width: 76%; justify-self: center; aspect-ratio: 4 / 3; outline: 3px solid var(--s-ink); outline-offset: 6px; background: color-mix(in srgb, var(--s-ink) 14%, var(--t-paper)); }
+.tsl-here .tsl-soon__pic { filter: sepia(.45) contrast(1.08) saturate(.85); }
+.tsl-here .tsl-soon__pics::before, .tsl-here .tsl-soon__pics::after { content: ""; position: absolute; z-index: 2; top: -58px; width: 12px; height: 12px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #bbb, #444); }
+.tsl-here .tsl-soon__pics::before { left: -50px; }
+.tsl-here .tsl-soon__pics::after { right: -50px; }
+.tsl-here .tsl-soon__card { width: 100%; padding: clamp(18px, 3vh, 30px) 0 clamp(22px, 4vh, 40px); }
+.tsl-here .tsl-soon__kicker { order: -1; font-size: clamp(30px, 4vw, 50px); letter-spacing: .12em; font-weight: 900; color: var(--s-ink); font-family: Georgia, "Times New Roman", serif; }
+.tsl-here .tsl-soon__title { text-transform: uppercase; font-family: Georgia, "Times New Roman", serif; font-weight: 900; font-size: clamp(26px, 3.4vw, 44px); letter-spacing: .02em; }
+.tsl-here .tsl-soon__in > .tsl-soon__kicker + .tsl-soon__title { padding-top: 12px; border-top: 2px solid var(--s-ink); }
+.tsl-here .tsl-soon__text { font-family: Georgia, "Times New Roman", serif; font-style: italic; }
+.tsl-here[data-motion]:not([data-still])::before, .tsl-here[data-motion]:not([data-still]) .tsl-soon__pics { animation: tsl-soon-nail .9s var(--s-ease) both; }
+@keyframes tsl-soon-nail { from { opacity: 0; transform: translateY(-14px) rotate(1.5deg); } }
+@media (max-width: 600px) {
+	.tsl-here::before { margin: -18px -12px 0; }
+	.tsl-here .tsl-soon__pics { width: 82%; }
+	.tsl-here .tsl-soon__pics::before { left: -26px; top: -32px; } .tsl-here .tsl-soon__pics::after { right: -26px; top: -32px; }
+}

@@ -1,0 +1,25 @@
+/* Folk frame: a painted border of little flowers runs round the page, with a rosette in each corner. Your picture
+   stands in an arch on the left, the words on the right. Without a picture the arch is painted too. */
+.tsl-here { --t-band: clamp(20px, 2.4vw, 30px); --t-inset: clamp(10px, 1.4vw, 18px); --t-gold: color-mix(in srgb, var(--s-accent) 35%, #f2b632); --t-leaf: color-mix(in srgb, var(--s-ink) 35%, #4f8a3c); --t-flowers: radial-gradient(circle at 50% 50%, var(--t-gold) 0 2.5px, transparent 3px), radial-gradient(circle at 50% 27%, var(--s-accent) 0 4.5px, transparent 5px), radial-gradient(circle at 50% 73%, var(--s-accent) 0 4.5px, transparent 5px), radial-gradient(circle at 27% 50%, var(--s-accent) 0 4.5px, transparent 5px), radial-gradient(circle at 73% 50%, var(--s-accent) 0 4.5px, transparent 5px), radial-gradient(circle at 0 0, var(--t-leaf) 0 3px, transparent 3.5px), radial-gradient(circle at 100% 100%, var(--t-leaf) 0 3px, transparent 3.5px), radial-gradient(circle at 100% 0, var(--t-leaf) 0 3px, transparent 3.5px), radial-gradient(circle at 0 100%, var(--t-leaf) 0 3px, transparent 3.5px); --t-arch: min(30vw, 46vh, 400px); padding: calc(var(--t-inset) + var(--t-band) + clamp(14px, 2vw, 28px)); grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "top top" "pic card" "foot foot"; column-gap: clamp(24px, 4vw, 64px); }
+.tsl-here .tsl-soon__scene { display: block; }
+/* The painted border and the rosettes */
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: var(--t-inset); padding: var(--t-band); background-color: color-mix(in srgb, var(--s-accent) 12%, var(--s-bg)); background-image: var(--t-flowers); background-size: var(--t-band) var(--t-band); background-position: center; box-shadow: inset 0 0 0 2px var(--s-accent); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
+.tsl-here .tsl-soon__deco::after { content: ""; position: absolute; inset: calc(var(--t-band) - 2px); border: 2px solid var(--s-accent); }
+.tsl-here .tsl-soon__deco i { display: none; }
+.tsl-here .tsl-soon__scene::after { content: ""; position: absolute; inset: calc(var(--t-inset) - 12px); background: radial-gradient(circle, var(--t-gold) 0 5px, var(--s-accent) 5.5px 11px, var(--t-leaf) 11.5px 13px, transparent 13.5px) 0 0 / 50px 50px no-repeat, radial-gradient(circle, var(--t-gold) 0 5px, var(--s-accent) 5.5px 11px, var(--t-leaf) 11.5px 13px, transparent 13.5px) 100% 0 / 50px 50px no-repeat, radial-gradient(circle, var(--t-gold) 0 5px, var(--s-accent) 5.5px 11px, var(--t-leaf) 11.5px 13px, transparent 13.5px) 0 100% / 50px 50px no-repeat, radial-gradient(circle, var(--t-gold) 0 5px, var(--s-accent) 5.5px 11px, var(--t-leaf) 11.5px 13px, transparent 13.5px) 100% 100% / 50px 50px no-repeat; pointer-events: none; }
+/* The arch */
+.tsl-here .tsl-soon__pics { grid-area: pic; position: relative; inset: auto; align-self: center; justify-self: end; width: var(--t-arch); height: calc(var(--t-arch) * 1.32); border-radius: calc(var(--t-arch) / 2) calc(var(--t-arch) / 2) 6px 6px; outline: 3px solid var(--s-accent); outline-offset: 7px; }
+.tsl-here[data-pics="0"] .tsl-soon__pics { display: block; background-color: color-mix(in srgb, var(--s-accent) 22%, var(--s-bg)); background-image: var(--t-flowers); background-size: 44px 44px; }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__card { justify-self: start; width: min(var(--s-width, 500px), 100%); }
+.tsl-here .tsl-soon__kicker { display: flex; align-items: center; gap: 10px; }
+.tsl-here .tsl-soon__kicker::before, .tsl-here .tsl-soon__kicker::after { content: "\273F"; font-size: 1.2em; letter-spacing: 0; color: var(--t-gold); }
+.tsl-here .tsl-soon__title { font-size: clamp(32px, 4vw, 56px); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__pics { animation: tsl-soon-arch 1.1s var(--s-ease) both; }
+@keyframes tsl-soon-arch { from { clip-path: inset(100% 0 0 0 round 0); } to { clip-path: inset(-12px -12px -12px -12px round 0); } }
+@media (max-width: 760px) {
+	.tsl-here { --t-band: 16px; --t-inset: 8px; --t-arch: min(56vw, 34vh); grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "top" "pic" "card" "foot"; }
+	.tsl-here .tsl-soon__pics { justify-self: center; margin-top: 12px; }
+	.tsl-here .tsl-soon__card { justify-self: center; }
+	.tsl-here .tsl-soon__scene::after { background-size: 36px 36px; }
+}

@@ -1,0 +1,27 @@
+/* Sold out: the picture of the product fills the left half, framed in white like a shop card, with a big crooked
+   stamp across it: the small line, in the accent colour, worn like real ink. The words beside it say when it is back,
+   and the sign-up is the "tell me" button. Without a picture, a striped card in the colour of the page. */
+.tsl-here { --t-gap: clamp(32px, 5vw, 72px); }
+.tsl-here .tsl-soon__card { width: 100%; }
+.tsl-here .tsl-soon__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--t-gap); align-items: center; text-align: start; }
+.tsl-here .tsl-soon__in > * { grid-column: 2; max-width: 520px; }
+.tsl-here .tsl-soon__in > .tsl-soon__kicker + .tsl-soon__title { margin-top: 0; }
+/* The product */
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { inset: 13% auto 13% var(--s-edge); width: calc(50% - var(--s-edge) - var(--t-gap) / 2); border: clamp(8px, 1.2vw, 14px) solid #fff; border-radius: var(--s-radius); background: repeating-linear-gradient(45deg, color-mix(in srgb, var(--s-accent) 10%, #fff) 0 14px, #fff 14px 28px); box-shadow: 0 24px 50px -22px rgba(0, 0, 0, .45); }
+/* The stamp: the kicker, over the picture */
+.tsl-here .tsl-soon__in > .tsl-soon__kicker { grid-column: 1; grid-row: 1 / span 12; z-index: 2; align-self: center; justify-self: center; max-width: 80%; padding: .14em .45em; color: var(--s-accent); background: color-mix(in srgb, #fff 55%, transparent); border: 6px solid currentColor; border-radius: 10px; font-size: clamp(30px, 4.4vw, 60px); font-weight: 900; line-height: 1.05; letter-spacing: .04em; text-align: center; transform: rotate(-14deg);
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.7'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.7'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > .tsl-soon__kicker { animation: tsl-soon-stamp .45s .7s cubic-bezier(.5, 0, .75, 0) both; }
+@keyframes tsl-soon-stamp { 0% { opacity: 0; transform: rotate(-14deg) scale(1.8); } 100% { opacity: 1; transform: rotate(-14deg) scale(1); } }
+.tsl-here .tsl-soon__title { font-size: clamp(32px, 4.4vw, 58px); line-height: 1.04; }
+.tsl-here .tsl-soon__when { align-items: flex-start; }
+.tsl-here .tsl-soon__agree { justify-content: flex-start; padding: 0; }
+.tsl-here .tsl-soon__ask { text-align: start; }
+@media (max-width: 760px) {
+	.tsl-here .tsl-soon__pics { inset: 78px var(--s-edge) auto; width: auto; height: 36vh; }
+	.tsl-here .tsl-soon__card { padding-top: calc(36vh + 24px); }
+	.tsl-here .tsl-soon__in { grid-template-columns: 1fr; }
+	.tsl-here .tsl-soon__in > * { grid-column: 1; grid-row: auto; }
+	.tsl-here .tsl-soon__in > .tsl-soon__kicker { grid-row: auto; position: relative; margin: calc(-18vh - 40px) 0 calc(18vh + 10px); font-size: clamp(28px, 9vw, 40px); }
+}

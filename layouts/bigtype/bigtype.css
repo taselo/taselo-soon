@@ -1,0 +1,10 @@
+/* Big word: the small line becomes one huge word as wide as the page (tsl-soon.js sizes it, asked by --s-fit), and
+   the first picture shows through its letters. Under it, the words and the sign-up in one calm row.
+   Without a picture, the letters take a gradient of the accent. */
+.tsl-here { --s-fit: 1; }
+.tsl-here .tsl-soon__card { width: 100%; }
+.tsl-here .tsl-soon__in > .tsl-soon__kicker { align-self: stretch; max-width: none; margin: 0 0 calc(var(--s-gap) * 1.2); color: transparent; background: var(--s-pic, linear-gradient(120deg, var(--s-accent), color-mix(in srgb, var(--s-accent) 45%, var(--s-ink)))) center / cover; -webkit-background-clip: text; background-clip: text; font-size: min(22vw, 44vh); font-weight: 900; line-height: .84; letter-spacing: -.03em; text-transform: uppercase; white-space: nowrap; text-align: center; }
+.tsl-here .tsl-soon__title { font-size: clamp(26px, 3.2vw, 44px); }
+.tsl-here .tsl-soon__in > .tsl-soon__text, .tsl-here .tsl-soon__in > .tsl-soon__title { max-width: 720px; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > .tsl-soon__kicker { animation: tsl-soon-big 1.6s var(--s-ease) both; }
+@keyframes tsl-soon-big { from { opacity: 0; letter-spacing: .08em; background-size: 160% auto; } }

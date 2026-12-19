@@ -1,0 +1,46 @@
+/* Old computer: a window of an old computer installs the new site. The page is the desktop, with three icons; the
+   window is grey and bevelled, its title bar holds the name of the site, the bar fills in chunky blocks. */
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { display: none; }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: 0; }
+.tsl-here .tsl-soon__deco i { position: absolute; left: clamp(20px, 3vw, 40px); width: 46px; height: 38px; border-radius: 2px; box-shadow: 2px 2px 0 rgba(0, 0, 0, .3); }
+.tsl-here .tsl-soon__deco i::after { content: ""; position: absolute; left: -10px; right: -10px; top: calc(100% + 8px); height: 7px; background: color-mix(in srgb, var(--s-ink) 70%, transparent); }
+.tsl-here .tsl-soon__deco i:nth-child(1) { top: 110px; background: linear-gradient(#f6d365, #e9b949) 0 7px / 100% calc(100% - 7px) no-repeat, linear-gradient(#e0a92e, #e0a92e) 0 0 / 46% 9px no-repeat; }
+.tsl-here .tsl-soon__deco i:nth-child(2) { top: 200px; background: linear-gradient(#f6d365, #e9b949) 0 7px / 100% calc(100% - 7px) no-repeat, linear-gradient(#e0a92e, #e0a92e) 0 0 / 46% 9px no-repeat; }
+.tsl-here .tsl-soon__deco i:nth-child(3) { top: 290px; left: calc(clamp(20px, 3vw, 40px) + 7px); width: 32px; height: 40px; background: repeating-linear-gradient(transparent 0 8px, #9ca3af 8px 10px) 6px 6px / 20px 28px no-repeat, #fff; }
+.tsl-here .tsl-soon__deco i:nth-child(n+4) { display: none; }
+/* The window */
+.tsl-here { --t-face: color-mix(in srgb, var(--s-bg) 18%, #d4d0c8); }
+.tsl-here .tsl-soon__card { --t-pad: clamp(18px, 2.6vw, 30px); --s-ink: #16181d; --s-soft: #3d4048; --s-line: rgba(0, 0, 0, .28); width: min(var(--s-width, 560px), 100%); padding: 4px 4px var(--t-pad); color: var(--s-ink); background: var(--t-face); border-radius: 0; box-shadow: inset -2px -2px 0 #404040, inset 2px 2px 0 #fff, inset -4px -4px 0 #808080, inset 4px 4px 0 #ece9e2, 12px 14px 0 rgba(0, 0, 0, .28); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__in > :not(.tsl-soon__brand) { margin-inline: var(--t-pad); max-width: calc(100% - var(--t-pad) * 2); }
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; align-self: stretch; gap: 10px; min-height: 32px; margin-bottom: calc(var(--s-gap) * 1.2); padding: 4px 4px 4px 10px; font-size: 15px; font-weight: 700; color: var(--s-on); background: linear-gradient(90deg, var(--s-accent), color-mix(in srgb, var(--s-accent) 55%, #fff)); }
+.tsl-here .tsl-soon__in > .tsl-soon__brand + * { margin-top: 0; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand * { color: inherit; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand img { max-height: 22px; width: auto; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand::after { content: "\00d7"; display: grid; place-items: center; width: 24px; height: 22px; margin-left: auto; font: 700 17px/1 system-ui, sans-serif; color: #111; background: var(--t-face); box-shadow: inset -1px -1px 0 #404040, inset 1px 1px 0 #fff, inset -2px -2px 0 #808080; }
+.tsl-here .tsl-soon__kicker { color: var(--s-ink); font-family: ui-monospace, "Courier New", monospace; letter-spacing: .06em; }
+.tsl-here .tsl-soon__kicker::before { content: "C:\\> "; color: var(--s-soft); }
+.tsl-here .tsl-soon__title { font-size: clamp(28px, 3.4vw, 44px); }
+.tsl-here .tsl-soon__text { color: var(--s-soft); }
+.tsl-here .tsl-soon__card .tsl-soon__unit, .tsl-here .tsl-soon__card .tsl-soon__field input, .tsl-here .tsl-soon__card .tsl-soon__fields:not(.is-two) { background: #fff; border: 0; border-radius: 0; box-shadow: inset 2px 2px 0 #808080, inset -2px -2px 0 #fff, inset 3px 3px 0 #404040; }
+.tsl-here .tsl-soon__card .tsl-soon__fields:not(.is-two) .tsl-soon__field input { box-shadow: none; }
+.tsl-here .tsl-soon__card .tsl-soon__btn { border-radius: 0; box-shadow: inset -2px -2px 0 rgba(0, 0, 0, .45), inset 2px 2px 0 rgba(255, 255, 255, .55); }
+.tsl-here .tsl-soon__card .tsl-soon__btn.is-second { color: #111; background: var(--t-face); }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+/* The bar fills in blocks; without a number it shows full, like Building. */
+.tsl-here .tsl-soon__work { align-self: stretch; }
+.tsl-here .tsl-soon__work--none { display: flex; }
+.tsl-here .tsl-soon__work--none .tsl-soon__bar span { width: 100% !important; }
+.tsl-here .tsl-soon__bar { height: 26px; padding: 4px; border-radius: 0; background: #fff; box-shadow: inset 2px 2px 0 #808080, inset -2px -2px 0 #fff; }
+.tsl-here .tsl-soon__bar span { border-radius: 0; background: repeating-linear-gradient(90deg, var(--s-accent) 0 13px, transparent 13px 16px); animation: none; }
+.tsl-here .tsl-soon__done { font-family: ui-monospace, "Courier New", monospace; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-window .4s steps(4) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__bar span { animation: tsl-soon-blocks 2.4s .4s steps(12) both; }
+@keyframes tsl-soon-window { from { clip-path: inset(0 100% 100% 0); } to { clip-path: inset(0 -20px -20px 0); } }
+@keyframes tsl-soon-blocks { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@media (max-width: 760px) {
+	.tsl-here .tsl-soon__deco { display: none; }
+	.tsl-here .tsl-soon__card { box-shadow: inset -2px -2px 0 #404040, inset 2px 2px 0 #fff, inset -4px -4px 0 #808080, inset 4px 4px 0 #ece9e2, 6px 8px 0 rgba(0, 0, 0, .28); }
+}

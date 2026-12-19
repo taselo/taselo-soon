@@ -1,0 +1,21 @@
+/* Shopping bag: the words are printed on a paper bag in your colour, with a rope handle, a folded top and the crease
+   down its side. Your picture, softened, is the shop behind it. */
+.tsl-here { --t-bag: var(--s-accent); --t-print: var(--s-on); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { filter: blur(3px) saturate(.9); transform: scale(1.05); }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 10%), transparent); }
+.tsl-here[data-pics="0"] { background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--s-bg) 92%, var(--s-ink)) 0 2px, transparent 2px 46px), var(--s-bg); }
+.tsl-here .tsl-soon__card { --s-ink: var(--t-print); --s-soft: color-mix(in srgb, var(--t-print) 80%, var(--t-bag)); --s-line: color-mix(in srgb, var(--t-print) 30%, transparent); color: var(--t-print); width: min(var(--s-width, 520px), 100%); margin-top: 70px; padding: clamp(46px, 6vh, 64px) clamp(28px, 4vw, 48px) clamp(30px, 4vh, 46px); background: linear-gradient(90deg, rgb(0 0 0 / .1), transparent 7%, transparent 93%, rgb(0 0 0 / .12)), linear-gradient(rgb(0 0 0 / .12), transparent 26px) 0 0 / 100% 100% no-repeat, var(--t-bag); border-radius: 3px 3px 6px 6px; box-shadow: 0 30px 50px -24px rgb(0 0 0 / .55), 0 2px 4px rgb(0 0 0 / .2); }
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; left: 50%; top: -64px; width: 38%; height: 92px; translate: -50% 0; border: 7px solid color-mix(in srgb, var(--t-print) 55%, var(--t-bag)); border-bottom: 0; border-radius: 999px 999px 0 0; }
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; left: 31%; right: 31%; top: 16px; height: 12px; background: radial-gradient(circle, rgb(0 0 0 / .3) 0 4px, transparent 4.5px) 0 0 / 12px 12px no-repeat, radial-gradient(circle, rgb(0 0 0 / .3) 0 4px, transparent 4.5px) 100% 0 / 12px 12px no-repeat; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; justify-content: center; }
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__name { font-size: 20px; letter-spacing: .3em; }
+.tsl-here .tsl-soon__kicker { color: var(--t-print); opacity: .85; }
+.tsl-here .tsl-soon__btn { color: var(--t-bag); background: var(--t-print); border-color: var(--t-print); }
+.tsl-here .tsl-soon__btn.is-second { color: var(--t-print); background: transparent; border-color: var(--s-line); }
+.tsl-here .tsl-soon__fields:not(.is-two), .tsl-here .tsl-soon__unit { background: color-mix(in srgb, var(--t-print) 12%, transparent); }
+.tsl-here .tsl-soon__foot > * { text-shadow: 0 1px 3px color-mix(in srgb, var(--s-bg) 80%, transparent); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-set 1.1s var(--s-ease) both; transform-origin: 50% 100%; }
+@keyframes tsl-soon-set { from { opacity: 0; transform: translateY(-30px) rotate(3deg); } 70% { transform: translateY(2px) rotate(-.4deg); } }
+@media (max-width: 600px) { .tsl-here .tsl-soon__card { margin-top: 58px; } .tsl-here .tsl-soon__card::before { top: -52px; height: 74px; border-width: 6px; } }

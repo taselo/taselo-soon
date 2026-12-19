@@ -1,0 +1,27 @@
+/* A new chapter: an open book lies on the table. The left page holds your picture (or a chapter ornament), the right
+   page the words, starting with a large first letter. The pages are the page colour, the table darker. */
+.tsl-here { --t-paper: color-mix(in srgb, var(--s-bg) 20%, #fbf7ee); --t-w: min(1080px, 100%);
+	grid-template-columns: minmax(0, 1fr) minmax(0, calc(var(--t-w) / 2)) minmax(0, calc(var(--t-w) / 2)) minmax(0, 1fr); grid-template-rows: auto 1fr auto; grid-template-areas: "top top top top" ". pic card ." "foot foot foot foot"; column-gap: 0;
+	background: radial-gradient(80% 70% at 50% 50%, color-mix(in srgb, var(--s-bg) 80%, #000 6%), color-mix(in srgb, var(--s-bg) 70%, #000)); }
+.tsl-here::before { content: ""; grid-column: 2 / 4; grid-row: 2; align-self: center; height: min(100%, 660px); z-index: -1; border-radius: 4px; background: linear-gradient(90deg, transparent 47%, rgb(0 0 0 / .16) 49.6%, rgb(0 0 0 / .3) 50%, rgb(0 0 0 / .16) 50.4%, transparent 53%), linear-gradient(90deg, rgb(0 0 0 / .06), transparent 8%, transparent 92%, rgb(0 0 0 / .06)), var(--t-paper); box-shadow: 0 0 0 5px color-mix(in srgb, var(--t-paper) 80%, #000), 0 30px 60px -20px rgb(0 0 0 / .6); }
+.tsl-here .tsl-soon__top, .tsl-here .tsl-soon__foot { --s-ink: color-mix(in srgb, var(--s-bg) 15%, #fff); color: var(--s-ink); }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__pics { grid-area: pic; position: relative; inset: auto; align-self: center; margin: 0 clamp(26px, 4vw, 56px); aspect-ratio: 4 / 5; max-height: 520px; background: radial-gradient(circle at 50% 50%, transparent 0 22%, color-mix(in srgb, var(--s-accent) 70%, transparent) 22.5% 24%, transparent 24.5%), radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--s-accent) 30%, transparent) 0 4%, transparent 4.5%); border: 1px solid rgb(0 0 0 / .1); }
+.tsl-here .tsl-soon__pic { filter: sepia(.15); }
+.tsl-here .tsl-soon__card { --s-ink: #26221b; --s-soft: #574f43; --s-line: rgb(38 34 27 / .2); color: #26221b; align-self: center; width: auto; padding: clamp(30px, 4vw, 56px); font-family: Georgia, "Times New Roman", serif; }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here .tsl-soon__kicker { color: color-mix(in srgb, var(--s-accent) 60%, #26221b); font-family: var(--s-font); }
+.tsl-here .tsl-soon__title { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-style: italic; font-size: clamp(28px, 3.4vw, 46px); }
+.tsl-here .tsl-soon__text p:first-child::first-letter { float: left; font-size: 3.2em; line-height: .85; padding: 4px 8px 0 0; color: color-mix(in srgb, var(--s-accent) 60%, #26221b); }
+.tsl-here .tsl-soon__unit { min-width: 0; flex: 1; padding: 8px 4px; }
+.tsl-here .tsl-soon__unit b { font-size: clamp(20px, 2.2vw, 28px); }
+.tsl-here .tsl-soon__join, .tsl-here .tsl-soon__when, .tsl-here .tsl-soon__btn, .tsl-here .tsl-soon__field input { font-family: var(--s-font); }
+.tsl-here[data-motion]:not([data-still])::before { animation: tsl-soon-open 1.2s var(--s-ease) both; }
+@keyframes tsl-soon-open { from { opacity: 0; transform: scaleX(.5); } }
+@media (max-width: 760px) {
+	.tsl-here { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "top" "pic" "card" "foot"; }
+	.tsl-here::before { grid-column: 1; grid-row: 2 / 4; height: auto; align-self: stretch; margin: 0 -8px; background: linear-gradient(rgb(0 0 0 / .06), transparent 10%), var(--t-paper); }
+	.tsl-here .tsl-soon__pics { margin: 20px 20px 0; aspect-ratio: 16 / 10; }
+	.tsl-here .tsl-soon__card { padding: 24px 20px; }
+}

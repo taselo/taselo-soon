@@ -1,0 +1,18 @@
+/* The big date: the day you open is the picture, written huge in your colour, with the month and the year stacked
+   beside it like a poster. Without a day the heading takes the room. */
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 980px), 100%); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here .tsl-soon__when { order: -1; display: block; }
+.tsl-here .tsl-soon__in > .tsl-soon__when { margin: 0 0 var(--s-gap); }
+.tsl-here .tsl-soon__big { display: grid; grid-template-columns: auto auto; grid-template-rows: 1fr auto auto; column-gap: clamp(14px, 2vw, 26px); align-items: end; justify-content: start; line-height: .8; }
+.tsl-here .tsl-soon__big b { grid-row: 1 / 4; font-size: clamp(140px, min(26vw, 42vh), 380px); font-weight: 800; letter-spacing: -.06em; color: var(--s-accent); font-variant-numeric: tabular-nums; }
+.tsl-here .tsl-soon__big span { grid-column: 2; font-size: clamp(22px, 3.2vw, 44px); font-weight: 700; text-transform: uppercase; letter-spacing: .02em; line-height: 1.05; }
+.tsl-here .tsl-soon__big span + span { color: var(--s-soft); font-weight: 500; padding-bottom: .5em; }
+.tsl-here .tsl-soon__day, .tsl-here .tsl-soon__clock { display: none; }
+.tsl-here .tsl-soon__when:not(.is-quiet) .tsl-soon__clock { display: flex; margin-top: 18px; }
+.tsl-here .tsl-soon__title { max-width: 16ch; }
+.tsl-here .tsl-soon__in > .tsl-soon__title { padding-top: var(--s-gap); border-top: 3px solid var(--s-ink); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__big b { animation: tsl-soon-big 1.3s var(--s-ease) both; }
+@keyframes tsl-soon-big { from { opacity: 0; transform: translateY(.2em); letter-spacing: .05em; } }
+@media (max-width: 600px) { .tsl-here .tsl-soon__big b { font-size: 44vw; } }

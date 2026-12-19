@@ -1,0 +1,15 @@
+/* Beach: sky, a line of sea and the sand at the foot of the page, and a striped umbrella in your colour stuck in the
+   sand beside the words; it opens once. Closed for the summer, back on the day you choose. */
+.tsl-here { --t-sea: color-mix(in srgb, var(--s-accent) 20%, #3aa0c8); --t-sand: color-mix(in srgb, var(--s-bg) 30%, #ecd9ae); background: linear-gradient(color-mix(in srgb, var(--s-bg) 80%, #bfe6f5), var(--s-bg) 62%, var(--t-sea) 62% 72%, var(--t-sand) 72%); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { opacity: .12; }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; left: 6%; bottom: 22%; width: clamp(140px, 17vw, 230px); aspect-ratio: 1; }
+.tsl-here .tsl-soon__deco i { position: absolute; display: block; }
+.tsl-here .tsl-soon__deco i:nth-child(1) { left: 0; right: 0; top: 0; height: 30%; border-radius: 50% 50% 6% 6% / 100% 100% 12% 12%; background: repeating-conic-gradient(from -90deg at 50% 100%, var(--s-accent) 0 22.5deg, #fff 22.5deg 45deg); filter: drop-shadow(0 6px 6px rgb(0 0 0 / .2)); transform-origin: 50% 100%; }
+.tsl-here .tsl-soon__deco i:nth-child(2) { left: calc(50% - 3px); width: 6px; top: 26%; bottom: 0; background: color-mix(in srgb, var(--s-ink) 60%, #8a6a44); border-radius: 3px; }
+.tsl-here .tsl-soon__deco i:nth-child(n+3) { display: none; }
+.tsl-here .tsl-soon__card { justify-self: end; width: min(var(--s-width, 520px), 100%); padding: clamp(26px, 3.6vw, 44px); background: color-mix(in srgb, var(--s-bg) 94%, transparent); border-radius: calc(var(--s-radius) * 1.4 + 4px); box-shadow: 0 20px 50px -24px rgb(0 0 0 / .35); }
+.tsl-here .tsl-soon__foot { --s-soft: color-mix(in srgb, var(--s-ink) 85%, var(--t-sand)); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(1) { animation: tsl-soon-umbrella 1.4s var(--s-ease) both; }
+@keyframes tsl-soon-umbrella { from { transform: scaleX(.1) scaleY(.6); } }
+@media (max-width: 760px) { .tsl-here .tsl-soon__deco { display: none; } .tsl-here .tsl-soon__card { justify-self: center; } }

@@ -1,0 +1,37 @@
+/* Postcard: on paper, slightly turned, with a stamp and a postmark. The words on the left; the day, the contacts and
+   the social pages on the right. The picture, if there is one, is the table it lies on. */
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { filter: blur(2px) saturate(.9); transform: scale(1.04); }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100%), transparent); }
+.tsl-here .tsl-soon__card { justify-self: center; --s-ink: #2b2620; --s-soft: #5b544b; --s-line: rgba(43, 38, 32, .18); color: #2b2620; width: min(var(--s-width, 860px), 100%); padding: clamp(26px, 4vw, 48px); background: color-mix(in srgb, var(--s-bg) 14%, #fffdf6); background-image: radial-gradient(rgba(120, 100, 70, .07) 1px, transparent 1px); background-size: 7px 7px; border-radius: 6px; transform: rotate(-1.4deg); box-shadow: 0 1px 0 rgba(0, 0, 0, .04), 0 30px 60px -20px rgba(0, 0, 0, .45), 0 8px 16px rgba(0, 0, 0, .12); }
+.tsl-here .tsl-soon__in { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: clamp(24px, 4vw, 52px); row-gap: 16px; align-items: start; text-align: start; background: linear-gradient(rgba(43, 38, 32, .2), rgba(43, 38, 32, .2)) calc(55.5% + 0px) 0 / 1px 100% no-repeat; }
+.tsl-here .tsl-soon__in > * { grid-column: 1; }
+.tsl-here .tsl-soon__when, .tsl-here .tsl-soon__work { grid-column: 2; }
+.tsl-here .tsl-soon__in > .tsl-soon__when { grid-row: 2 / span 3; margin-top: clamp(80px, 10vw, 116px); }
+.tsl-here .tsl-soon__in > * { margin-top: 0; }
+.tsl-here .tsl-soon__in > .tsl-soon__join { margin-top: 10px; }
+.tsl-here .tsl-soon__when.is-quiet .tsl-soon__clock { display: flex; }
+.tsl-here .tsl-soon__unit { min-width: 0; flex: 1; padding: 6px 4px; border-color: var(--s-line); border-radius: 4px; }
+.tsl-here .tsl-soon__unit b { font-size: clamp(20px, 2.4vw, 28px); }
+.tsl-here .tsl-soon__title { font-size: clamp(32px, 4.6vw, 56px); font-style: italic; }
+.tsl-here .tsl-soon__kicker { color: var(--s-accent); }
+.tsl-here .tsl-soon__agree { justify-content: flex-start; padding: 0; }
+.tsl-here .tsl-soon__ask { text-align: start; }
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; top: clamp(24px, 3.4vw, 40px); right: clamp(24px, 3.4vw, 40px); width: clamp(62px, 7vw, 84px); aspect-ratio: 5 / 6; background: var(--s-accent); border: 5px solid #fffdf6; outline: 2px dotted rgba(43, 38, 32, .35); outline-offset: -1px; box-shadow: 0 1px 2px rgba(0, 0, 0, .2); transform: rotate(3deg); }
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; top: clamp(44px, 5vw, 58px); right: clamp(70px, 8.4vw, 112px); width: clamp(70px, 8vw, 92px); aspect-ratio: 1; border-radius: 50%; border: 2px solid rgba(43, 38, 32, .32); background: repeating-linear-gradient(0deg, transparent 0 9px, rgba(43, 38, 32, .25) 9px 11px) center / 160% 46% no-repeat; transform: rotate(-12deg); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-card 1.2s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > * { animation: none; }
+@keyframes tsl-soon-card { from { opacity: 0; transform: translateY(40px) rotate(4deg) scale(.96); } }
+@media (max-width: 700px) {
+	.tsl-here .tsl-soon__in { grid-template-columns: 1fr; background: none; }
+	.tsl-here .tsl-soon__in > * { grid-column: 1 !important; grid-row: auto !important; }
+	.tsl-here .tsl-soon__in > .tsl-soon__when { margin-top: 8px; }
+	.tsl-here .tsl-soon__brand { padding-right: 90px; }
+	.tsl-here .tsl-soon__card::after { display: none; }
+	.tsl-here .tsl-soon__card { transform: rotate(-.8deg); }
+}
+
+/* A sign or a card: the name of the site is on it, not in the bar on top. */
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; }
+.tsl-here .tsl-soon__foot > * { text-shadow: 0 1px 3px color-mix(in srgb, var(--s-bg) 80%, transparent); }

@@ -1,0 +1,20 @@
+/* Gone fishing: a fishing line drops from the top of the page into calm water at the foot; the float, in your colour,
+   bobs a few times and rests, with rings spreading. The old sign of a shop closed for a few days of rest. */
+.tsl-here { --t-water: color-mix(in srgb, var(--s-accent) 22%, color-mix(in srgb, var(--s-bg) 70%, #1d4f6b)); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { opacity: .12; filter: grayscale(1); }
+.tsl-here .tsl-soon__scene::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 18%; background: repeating-radial-gradient(ellipse 140px 10px at 72% 20%, transparent 0 8px, color-mix(in srgb, #fff 22%, transparent) 9px 10px, transparent 11px 24px), linear-gradient(color-mix(in srgb, #fff 14%, var(--t-water)), var(--t-water)); }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: 0; }
+.tsl-here .tsl-soon__deco i { position: absolute; display: block; }
+.tsl-here .tsl-soon__deco i:nth-child(1) { left: 72%; top: 0; width: 1.5px; height: calc(82% - 14px); background: color-mix(in srgb, var(--s-ink) 50%, transparent); }
+.tsl-here .tsl-soon__deco i:nth-child(2) { left: calc(72% - 9px); top: calc(82% - 24px); width: 18px; height: 28px; border-radius: 50% 50% 46% 46% / 40% 40% 60% 60%; background: linear-gradient(#fff 0 45%, var(--s-accent) 45%); box-shadow: 0 2px 4px rgb(0 0 0 / .3); }
+.tsl-here .tsl-soon__deco i:nth-child(n+3) { display: none; }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 600px), 100%); padding: clamp(28px, 4vw, 46px); margin-bottom: 14vh; background: color-mix(in srgb, var(--s-bg) 94%, transparent); border-radius: calc(var(--s-radius) * 1.4 + 2px); box-shadow: 0 20px 50px -24px rgb(0 0 0 / .4); }
+.tsl-here .tsl-soon__title { font-family: Georgia, "Times New Roman", serif; }
+.tsl-here .tsl-soon__foot { position: relative; --s-ink: #fff; --s-soft: rgb(255 255 255 / .88); color: #fff; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(1) { animation: tsl-soon-cast 1.2s cubic-bezier(.5, 0, .5, 1) both; transform-origin: top; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(2) { animation: tsl-soon-drop-in 1.2s cubic-bezier(.5, 0, .5, 1) both, tsl-soon-bob .8s 1.2s ease-in-out 4 alternate; }
+@keyframes tsl-soon-cast { from { transform: scaleY(0); } }
+@keyframes tsl-soon-drop-in { from { top: -30px; } }
+@keyframes tsl-soon-bob { to { translate: 0 6px; } }
+@media (max-width: 600px) { .tsl-here .tsl-soon__deco i:nth-child(1) { left: 88%; } .tsl-here .tsl-soon__deco i:nth-child(2) { left: calc(88% - 9px); } .tsl-here .tsl-soon__card { margin-bottom: 10vh; } }

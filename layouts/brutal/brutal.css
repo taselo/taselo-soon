@@ -1,0 +1,30 @@
+/* Raw grid: thick black lines, huge words and one strong colour. Every part of the card is a box of the grid;
+   the corners are square and the only shadow is a hard one. */
+.tsl-here { --t-rule: 3px solid var(--s-ink); background-image: linear-gradient(var(--s-line) 1px, transparent 1px), linear-gradient(90deg, var(--s-line) 1px, transparent 1px); background-size: 80px 80px; background-position: -1px -1px; }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 920px), 100%); padding: 0; overflow: hidden; background: var(--s-bg); border: var(--t-rule); border-top: 0; box-shadow: 12px 12px 0 var(--s-ink); }
+.tsl-here .tsl-soon__card * { border-radius: 0; }
+.tsl-here .tsl-soon__in { flex-direction: row; flex-wrap: wrap; align-items: stretch; text-align: start; }
+.tsl-here .tsl-soon__in > * { flex: 1 1 100%; width: auto; max-width: none; margin: 0; padding: clamp(16px, 2.4vw, 28px); border-top: var(--t-rule); box-shadow: -3px 0 0 var(--s-ink); }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__text, .tsl-here .tsl-soon__in > .tsl-soon__when, .tsl-here .tsl-soon__in > .tsl-soon__work, .tsl-here .tsl-soon__in > .tsl-soon__place { flex-basis: 320px; }
+.tsl-here .tsl-soon__kicker { padding-block: 12px; font-size: clamp(14px, 1.3vw, 17px); font-weight: 800; letter-spacing: .12em; color: var(--s-on); background: var(--s-accent); }
+.tsl-here .tsl-soon__title { font-size: clamp(44px, 7.4vw, 112px); font-weight: 900; line-height: .92; letter-spacing: -.04em; text-transform: uppercase; overflow-wrap: anywhere; }
+.tsl-here .tsl-soon__text { font-size: clamp(17px, 1.5vw, 20px); color: var(--s-ink); }
+.tsl-here .tsl-soon__when { align-items: flex-start; justify-content: center; }
+.tsl-here .tsl-soon__when.is-quiet .tsl-soon__day { font-size: clamp(20px, 2vw, 26px); font-weight: 800; }
+.tsl-here .tsl-soon__unit { background: transparent; border: var(--t-rule); }
+.tsl-here .tsl-soon__join { gap: 12px; }
+.tsl-here .tsl-soon__fields:not(.is-two), .tsl-here .tsl-soon__field input { background: var(--s-bg); border: var(--t-rule); }
+.tsl-here .tsl-soon__fields:not(.is-two) .tsl-soon__field input { border: 0; }
+.tsl-here .tsl-soon__btn { font-weight: 800; text-transform: uppercase; letter-spacing: .04em; border: var(--t-rule); box-shadow: 4px 4px 0 var(--s-ink); }
+.tsl-here .tsl-soon__btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--s-ink); filter: none; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here .tsl-soon__bar { height: 22px; border: var(--t-rule); background: transparent; }
+.tsl-here .tsl-soon__bar span { animation: none; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-slam .5s var(--s-ease) both; }
+@keyframes tsl-soon-slam { from { translate: 24px 24px; box-shadow: 0 0 0 var(--s-ink); } }
+@media (max-width: 760px) {
+	.tsl-here { background-size: 48px 48px; }
+	.tsl-here .tsl-soon__card { box-shadow: 6px 6px 0 var(--s-ink); }
+	.tsl-here .tsl-soon__title { font-size: clamp(38px, 12vw, 64px); }
+}

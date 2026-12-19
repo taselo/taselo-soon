@@ -1,0 +1,190 @@
+/* The waiting page of taselo.soon: what every layout shares. The page is alone (no theme), so it sets everything
+   it needs. Each layout (layouts/<key>/<key>.css) then gives it its shape, on the screens where it is chosen.
+
+   Variables, from the options:  --s-bg  --s-ink  --s-accent  --s-on (text on the accent)  --s-radius  --s-btn
+   --s-font  --s-dim (how much darker the picture)  --s-speed (Slideshow)  --s-width  --s-high */
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body.tsl-soon-body { background: var(--s-bg, #14170f); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+.tsl-soon {
+	--s-line: color-mix(in srgb, var(--s-ink) 22%, transparent);
+	--s-soft: color-mix(in srgb, var(--s-ink) 72%, var(--s-bg));
+	/* The spaces follow the height of the screen too: on a laptop the whole message fits without scrolling. */
+	--s-gap: clamp(10px, min(2.2vw, 2.6vh), 22px);
+	--s-ease: cubic-bezier(.22, 1, .36, 1);
+	--s-edge: clamp(16px, min(4vw, 4.6vh), 48px);
+	position: relative;
+	isolation: isolate;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-rows: auto 1fr auto;
+	grid-template-areas: "top" "card" "foot";
+	min-height: var(--s-high, 100vh);
+	min-height: var(--s-high, 100svh);
+	padding: var(--s-edge);
+	overflow: hidden;
+	background: var(--s-bg);
+	color: var(--s-ink);
+	font-family: var(--s-font);
+	font-size: 17px;
+	line-height: 1.55;
+}
+.tsl-soon a { color: inherit; }
+.tsl-soon :focus-visible { outline: 2px solid var(--s-accent); outline-offset: 3px; border-radius: 4px; }
+
+/* The scene: pictures and decorations, behind the words. Hidden unless the layout shows them. */
+.tsl-soon__scene { position: absolute; inset: 0; z-index: -1; display: none; }
+.tsl-soon__pics { position: absolute; inset: 0; overflow: hidden; }
+.tsl-soon__pic { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.6s ease; }
+.tsl-soon__pic.is-on { opacity: 1; }
+/* Slideshow: stop and start the pictures. Two bars, or a triangle when stopped. */
+.tsl-soon__pause { position: fixed; z-index: 5; inset-block-end: 16px; inset-inline-start: 16px; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; cursor: pointer; color: #fff; background: rgb(0 0 0 / .45); backdrop-filter: blur(6px); }
+.tsl-soon[data-here] .tsl-soon__pause { position: absolute; }
+.tsl-soon__pause[hidden] { display: none; }
+.tsl-soon__pause::before { content: ""; position: absolute; inset: 0; margin: auto; width: 12px; height: 14px; border-inline: 4px solid currentColor; box-sizing: border-box; }
+.tsl-soon__pause.is-held::before { width: 0; height: 0; border: 0; border-block: 7px solid transparent; border-inline-start: 12px solid currentColor; translate: 2px 0; }
+.tsl-soon__pause:hover { background: rgb(0 0 0 / .65); }
+.tsl-soon__pause:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.tsl-soon[data-pics="0"] .tsl-soon__pics { display: none; }
+.tsl-soon__deco { display: none; }
+.tsl-soon__place, .tsl-soon__at, .tsl-soon__dial, .tsl-soon__open, .tsl-soon__queue, .tsl-soon__cal, .tsl-soon__flaps, .tsl-soon__wa, .tsl-soon__list, .tsl-soon__foil, .tsl-soon__show, .tsl-soon__year, .tsl-soon__key, .tsl-soon__big { display: none; } /* shown by the layouts that draw them */
+.tsl-soon__in > .tsl-soon__place { flex-direction: column; align-items: inherit; gap: 8px; margin-top: calc(var(--s-gap) * 1.4); }
+.tsl-soon__place p { margin: 0; }
+.tsl-soon__label { display: block; margin-bottom: 2px; font-size: 12px; font-weight: 650; letter-spacing: .16em; text-transform: uppercase; color: var(--s-soft); }
+.tsl-soon__hours, .tsl-soon__address { font-size: 18px; font-weight: 600; text-wrap: balance; }
+.tsl-soon__route { margin-top: 6px !important; }
+.tsl-soon__sign { display: none; }
+
+/* The frame of the page: the logo on top, the message in the middle, the contacts at the foot. */
+.tsl-soon__top { grid-area: top; display: flex; align-items: center; min-height: 40px; }
+.tsl-soon[data-align="center"] .tsl-soon__top { justify-content: center; }
+.tsl-soon__foot { grid-area: foot; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; padding-top: 24px; font-size: 14px; color: var(--s-soft); }
+.tsl-soon__foot > .tsl-soon__contacts { flex: 1 1 auto; }
+.tsl-soon__copy { margin: 0 0 0 auto; font-size: 13px; opacity: .8; }
+/* Log in (Settings): a small button for who runs the site, before the copyright. */
+.tsl-soon__login { margin: 0 0 0 auto; }
+.tsl-soon__login + .tsl-soon__copy { margin-left: 0; }
+.tsl-soon__login .tsl-soon__btn { min-height: 32px; padding: 6px 14px; font-size: 13px; }
+
+/* The words. */
+.tsl-soon__card { grid-area: card; align-self: center; justify-self: center; position: relative; width: min(var(--s-width, 620px), 100%); padding: clamp(28px, 6vh, 64px) 0; }
+.tsl-soon__in { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.tsl-soon[data-align="start"] .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-soon[data-align="start"] .tsl-soon__card { justify-self: start; }
+.tsl-soon__in > * { margin: 0; max-width: 100%; }
+/* Rhythm: the small line close to the heading, the words a step below, the clock and the form a bigger step. */
+.tsl-soon__in > * + * { margin-top: var(--s-gap); }
+.tsl-soon__in > .tsl-soon__kicker + .tsl-soon__title { margin-top: 14px; }
+.tsl-soon__in > .tsl-soon__when, .tsl-soon__in > .tsl-soon__work, .tsl-soon__in > .tsl-soon__join, .tsl-soon__in > .tsl-soon__go { margin-top: calc(var(--s-gap) * 1.7); }
+.tsl-soon__in > .tsl-soon__join + .tsl-soon__go { margin-top: var(--s-gap); }
+.tsl-soon__in > .tsl-soon__brand { display: none; } /* shown in the card only by the layouts that are a sign or a card */
+.tsl-soon__in > .tsl-soon__brand + * { margin-top: 0; }
+
+.tsl-soon__brand { display: flex; align-items: center; min-height: 32px; }
+.tsl-soon__logo { display: block; max-height: 52px; max-width: min(200px, 55vw); width: auto; height: auto; }
+.tsl-soon__name { font-weight: 700; font-size: 15px; letter-spacing: .14em; text-transform: uppercase; }
+.tsl-soon__kicker { font-size: 13px; font-weight: 650; letter-spacing: .18em; text-transform: uppercase; color: var(--s-accent); }
+.tsl-soon__title { font-size: clamp(38px, 6.4vw, 76px); line-height: 1.02; font-weight: 700; letter-spacing: -.025em; text-wrap: balance; }
+.tsl-soon[data-scale="s"] .tsl-soon__title { font-size: clamp(30px, 4.4vw, 48px); line-height: 1.08; }
+.tsl-soon[data-scale="l"] .tsl-soon__title { font-size: clamp(46px, 9vw, 116px); line-height: .96; letter-spacing: -.035em; }
+.tsl-soon__text { max-width: 46ch; font-size: clamp(16px, 1.6vw, 19px); color: var(--s-soft); text-wrap: pretty; }
+.tsl-soon__text p { margin: 0 0 .7em; }
+.tsl-soon__text p:last-child { margin-bottom: 0; }
+
+/* The opening day and the countdown. */
+.tsl-soon__when { display: flex; flex-direction: column; align-items: inherit; gap: 14px; }
+.tsl-soon__day { order: 2; margin: 0; font-size: 15px; font-weight: 500; color: var(--s-soft); }
+.tsl-soon__when.is-quiet .tsl-soon__day { font-size: 17px; font-weight: 600; color: var(--s-ink); }
+.tsl-soon__clock { display: flex; gap: clamp(8px, 1.4vw, 12px); margin: 0; }
+.tsl-soon__unit { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: clamp(66px, 8vw, 84px); padding: 14px 10px 11px; background: color-mix(in srgb, var(--s-ink) 7%, transparent); border: 1px solid color-mix(in srgb, var(--s-ink) 9%, transparent); border-radius: calc(var(--s-radius) * .7); }
+.tsl-soon__unit b { font-size: clamp(28px, 3.4vw, 40px); line-height: 1; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.tsl-soon__unit small { font-size: 10.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--s-soft); }
+.tsl-soon__when.is-quiet .tsl-soon__clock { display: none; }
+
+/* How far the work is. */
+.tsl-soon__work { width: min(420px, 100%); display: flex; flex-direction: column; gap: 8px; align-items: inherit; }
+.tsl-soon__work--none { display: none; }
+.tsl-soon__bar { width: 100%; height: 10px; border-radius: 99px; background: var(--s-line); overflow: hidden; }
+.tsl-soon__bar span { display: block; height: 100%; border-radius: inherit; background: var(--s-accent); background-image: repeating-linear-gradient(-45deg, transparent 0 8px, color-mix(in srgb, var(--s-on) 18%, transparent) 8px 16px); background-size: 22.6px 100%; }
+.tsl-soon__done { margin: 0; font-size: 14px; font-weight: 600; color: var(--s-soft); font-variant-numeric: tabular-nums; }
+
+/* Tell me when you open. */
+.tsl-soon__join { width: min(460px, 100%); display: flex; flex-direction: column; gap: 10px; align-items: stretch; text-align: start; }
+.tsl-soon[data-align="center"] .tsl-soon__ask { text-align: center; }
+.tsl-soon__ask { margin: 0; font-size: 15px; font-weight: 500; }
+.tsl-soon__fields { display: flex; gap: 8px; flex-wrap: wrap; }
+.tsl-soon__field { flex: 1 1 200px; display: flex; }
+.tsl-soon__field input { width: 100%; min-height: 50px; padding: 0 18px; font: inherit; font-size: 16px; color: inherit; background: color-mix(in srgb, var(--s-ink) 7%, transparent); border: 1px solid var(--s-line); border-radius: var(--s-btn); transition: border-color .2s, background .2s; }
+.tsl-soon__field input::placeholder { color: color-mix(in srgb, var(--s-ink) 55%, transparent); }
+.tsl-soon__field input:focus { outline: none; border-color: var(--s-accent); background: color-mix(in srgb, var(--s-ink) 10%, transparent); }
+.tsl-soon__field input[aria-invalid="true"] { border-color: #f87171; }
+/* One address and the button: one bar, the button inside it. */
+.tsl-soon__fields:not(.is-two) { flex-wrap: nowrap; gap: 6px; padding: 5px; background: color-mix(in srgb, var(--s-ink) 7%, transparent); border: 1px solid var(--s-line); border-radius: calc(var(--s-btn) + 5px); transition: border-color .2s, background .2s; }
+.tsl-soon__fields:not(.is-two):focus-within { border-color: var(--s-accent); background: color-mix(in srgb, var(--s-ink) 10%, transparent); }
+.tsl-soon__fields:not(.is-two):has([aria-invalid="true"]) { border-color: #f87171; }
+.tsl-soon__fields:not(.is-two) .tsl-soon__field { flex: 1 1 auto; min-width: 0; }
+.tsl-soon__fields:not(.is-two) .tsl-soon__field input { min-height: 46px; padding: 0 14px; background: transparent; border: 0; }
+.tsl-soon__fields:not(.is-two) .tsl-soon__btn { flex: none; min-height: 46px; padding: 0 22px; }
+.tsl-soon__btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 24px; font: inherit; font-size: 16px; font-weight: 650; color: var(--s-on); background: var(--s-accent); border: 1px solid var(--s-accent); border-radius: var(--s-btn); cursor: pointer; text-decoration: none; transition: transform .2s var(--s-ease), filter .2s; }
+.tsl-soon__btn:hover { filter: brightness(1.06); transform: translateY(-1px); }
+.tsl-soon__btn:active { transform: translateY(0); }
+.tsl-soon__btn:disabled { opacity: .6; cursor: default; transform: none; }
+.tsl-soon__btn.is-second { color: inherit; background: transparent; border-color: var(--s-line); }
+.tsl-soon__btn.is-second:hover { border-color: currentColor; }
+.tsl-soon__agree { display: flex; gap: 9px; align-items: flex-start; padding: 0 6px; font-size: 13px; line-height: 1.45; color: var(--s-soft); cursor: pointer; }
+.tsl-soon[data-align="center"] .tsl-soon__agree { justify-content: center; }
+.tsl-soon__agree input { flex: none; width: 20px; height: 20px; margin: -1px 0 0; accent-color: var(--s-accent); }
+.tsl-soon__agree a { text-underline-offset: 2px; }
+.tsl-soon__said { margin: 0; font-size: 14px; color: #fca5a5; }
+.tsl-soon__said:empty { display: none; }
+.tsl-soon__thanks { margin: 0; padding: 14px 18px; font-weight: 600; text-align: center; border-radius: var(--s-btn); background: color-mix(in srgb, var(--s-accent) 18%, transparent); outline: none; }
+.tsl-soon__join.is-done > :not(.tsl-soon__thanks) { display: none; }
+.tsl-soon__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.tsl-soon__go { margin: 0; }
+
+/* Contacts and social pages. */
+.tsl-soon__contacts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+.tsl-soon__contacts a, .tsl-soon__contacts li > span { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--s-soft); transition: color .2s; }
+.tsl-soon__contacts a:hover { color: var(--s-ink); }
+.tsl-soon__contacts svg, .tsl-soon__social svg { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.tsl-soon__social { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.tsl-soon__social a { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid var(--s-line); border-radius: 50%; color: inherit; transition: background .2s, border-color .2s, transform .2s var(--s-ease); }
+.tsl-soon__social a:hover { border-color: var(--s-accent); background: color-mix(in srgb, var(--s-accent) 16%, transparent); transform: translateY(-2px); }
+
+.tsl-soon__hide { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+
+/* Arriving: the words rise in, one after the other. Not again at each change in the panel (data-still). */
+@keyframes tsl-soon-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.tsl-soon[data-motion]:not([data-still]) .tsl-soon__in > * { animation: tsl-soon-rise .9s var(--s-ease) both; }
+.tsl-soon[data-motion]:not([data-still]) .tsl-soon__in > :nth-child(2) { animation-delay: .08s; }
+.tsl-soon[data-motion]:not([data-still]) .tsl-soon__in > :nth-child(3) { animation-delay: .16s; }
+.tsl-soon[data-motion]:not([data-still]) .tsl-soon__in > :nth-child(4) { animation-delay: .24s; }
+.tsl-soon[data-motion]:not([data-still]) .tsl-soon__in > :nth-child(5) { animation-delay: .32s; }
+.tsl-soon[data-motion]:not([data-still]) .tsl-soon__in > :nth-child(n+6) { animation-delay: .4s; }
+.tsl-soon[data-motion]:not([data-still]) .tsl-soon__top, .tsl-soon[data-motion]:not([data-still]) .tsl-soon__foot { animation: tsl-soon-fade 1s .35s ease both; }
+@keyframes tsl-soon-fade { from { opacity: 0; } }
+.tsl-soon[data-motion] .tsl-soon__bar span { animation: tsl-soon-stripes 1.6s linear 3; /* stops by itself, under 5 seconds */ }
+@keyframes tsl-soon-stripes { to { background-position: 22.6px 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+	.tsl-soon *, .tsl-soon *::before, .tsl-soon *::after { animation: none !important; transition: none !important; }
+}
+@media (max-width: 600px) {
+	.tsl-soon { font-size: 16px; }
+	.tsl-soon__fields.is-two { flex-direction: column; }
+	.tsl-soon__fields.is-two .tsl-soon__field { flex-basis: auto; }
+	.tsl-soon__fields.is-two .tsl-soon__btn { width: 100%; }
+	.tsl-soon__fields:not(.is-two) .tsl-soon__btn { padding: 0 16px; }
+	.tsl-soon__unit { min-width: 0; flex: 1; padding-inline: 4px; }
+	.tsl-soon__unit small { letter-spacing: .06em; } /* "Seconds" fits a quarter of a phone, in every layout */
+	.tsl-soon__clock { width: 100%; max-width: 360px; }
+	.tsl-soon__foot { flex-direction: column; justify-content: center; gap: 14px; text-align: center; }
+	.tsl-soon__foot > .tsl-soon__contacts { flex: none; justify-content: center; }
+	.tsl-soon__copy, .tsl-soon__login { margin: 0; }
+}
+
+/* Papered window: the size of the wiped spot, registered here because a layout's own styles sit inside @media. */
+@property --p-r { syntax: "<number>"; inherits: true; initial-value: 1; }
+.tsl-soon__band { display: none; }

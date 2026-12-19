@@ -1,0 +1,21 @@
+/* Liquid glass: the words stand on a pane of frosted glass, thick enough to read on, with a bright edge and a
+   reflection that passes over it once. Behind it, your picture or soft round shapes of your colour. */
+.tsl-here { background: radial-gradient(40% 50% at 22% 28%, color-mix(in srgb, var(--s-accent) 70%, transparent), transparent 70%), radial-gradient(38% 46% at 80% 74%, color-mix(in srgb, var(--s-accent) 45%, #fff 10%), transparent 70%), radial-gradient(30% 36% at 78% 18%, color-mix(in srgb, var(--s-ink) 30%, transparent), transparent 70%), var(--s-bg); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 60%), transparent); }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: 0; }
+.tsl-here .tsl-soon__deco i { position: absolute; border-radius: 50%; background: radial-gradient(circle at 30% 30%, color-mix(in srgb, var(--s-accent) 50%, #fff), var(--s-accent) 60%, color-mix(in srgb, var(--s-accent) 60%, #000)); box-shadow: inset -10px -14px 30px rgb(0 0 0 / .25); }
+.tsl-here .tsl-soon__deco i:nth-child(1) { width: 26vmin; aspect-ratio: 1; left: 12%; top: 14%; }
+.tsl-here .tsl-soon__deco i:nth-child(2) { width: 16vmin; aspect-ratio: 1; right: 16%; top: 12%; opacity: .8; }
+.tsl-here .tsl-soon__deco i:nth-child(3) { width: 34vmin; aspect-ratio: 1; right: 8%; bottom: 6%; }
+.tsl-here .tsl-soon__deco i:nth-child(n+4) { display: none; }
+.tsl-here[data-pics]:not([data-pics="0"]) .tsl-soon__deco { display: none; }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 600px), 100%); padding: clamp(30px, 5vw, 56px); overflow: hidden; border-radius: calc(var(--s-radius) * 1.8 + 6px); background: linear-gradient(135deg, color-mix(in srgb, #fff 16%, transparent), color-mix(in srgb, #fff 4%, transparent) 60%), color-mix(in srgb, var(--s-bg) 62%, transparent); -webkit-backdrop-filter: blur(26px) saturate(1.6); backdrop-filter: blur(26px) saturate(1.6); border: 1px solid color-mix(in srgb, #fff 30%, transparent); box-shadow: inset 0 1px 0 color-mix(in srgb, #fff 55%, transparent), inset 0 -1px 0 color-mix(in srgb, #fff 12%, transparent), 0 30px 60px -24px rgb(0 0 0 / .5); }
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; inset: -40% -60%; background: linear-gradient(105deg, transparent 42%, color-mix(in srgb, #fff 22%, transparent) 48%, transparent 54%); transform: translateX(-60%); pointer-events: none; }
+.tsl-here .tsl-soon__unit, .tsl-here .tsl-soon__fields:not(.is-two) { background: color-mix(in srgb, #fff 9%, transparent); border-color: color-mix(in srgb, #fff 20%, transparent); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card::after { animation: tsl-soon-shine 2.2s .5s ease-in-out both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i { animation: tsl-soon-float 4s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(2) { animation-delay: .2s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(3) { animation-delay: .35s; }
+@keyframes tsl-soon-shine { to { transform: translateX(60%); } }
+@keyframes tsl-soon-float { from { transform: translateY(40px) scale(.8); opacity: 0; } }

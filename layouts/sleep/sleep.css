@@ -1,0 +1,20 @@
+/* Sleeping: a night sky with a crescent moon in your colour and a few stars; three letters Z float up and fade twice.
+   For a site closed at night or out of hours, or a shop that is resting. */
+.tsl-here { background: radial-gradient(circle, color-mix(in srgb, var(--s-ink) 80%, transparent) 0 1px, transparent 1.6px) 0 0 / 110px 110px, radial-gradient(circle, color-mix(in srgb, var(--s-ink) 50%, transparent) 0 1px, transparent 1.6px) 50px 30px / 70px 90px, linear-gradient(color-mix(in srgb, var(--s-bg) 70%, #000), var(--s-bg) 70%, color-mix(in srgb, var(--s-accent) 10%, var(--s-bg))); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { opacity: .1; }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; right: 14%; top: 10%; width: clamp(90px, 13vw, 170px); aspect-ratio: 1; border-radius: 50%; box-shadow: inset clamp(-26px, -3vw, -16px) clamp(-12px, -1.4vw, -8px) 0 0 var(--s-accent); filter: drop-shadow(0 0 24px color-mix(in srgb, var(--s-accent) 50%, transparent)); transform: rotate(-20deg); }
+.tsl-here .tsl-soon__deco i { position: absolute; display: block; font: 700 28px/1 Georgia, serif; color: var(--s-ink); opacity: 0; }
+.tsl-here .tsl-soon__deco i::before { content: "Z"; }
+.tsl-here .tsl-soon__deco i:nth-child(1) { left: -30%; top: 70%; }
+.tsl-here .tsl-soon__deco i:nth-child(2) { left: -50%; top: 46%; font-size: 22px; }
+.tsl-here .tsl-soon__deco i:nth-child(3) { left: -66%; top: 26%; font-size: 16px; }
+.tsl-here .tsl-soon__deco i:nth-child(n+4) { display: none; }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 600px), 100%); }
+.tsl-here .tsl-soon__title { font-weight: 400; letter-spacing: -.02em; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i { animation: tsl-soon-z 2.2s ease-out 2; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(2) { animation-delay: .4s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(3) { animation-delay: .8s; }
+.tsl-here:not([data-motion]) .tsl-soon__deco i, .tsl-here[data-still] .tsl-soon__deco i { opacity: .6; transform: rotate(-20deg); }
+@keyframes tsl-soon-z { 0% { opacity: 0; transform: translate(10px, 20px) rotate(20deg); } 30% { opacity: .8; } 100% { opacity: 0; transform: translate(-20px, -30px) rotate(20deg); } }
+@media (max-width: 600px) { .tsl-here .tsl-soon__deco { top: 64px; right: 10%; } }

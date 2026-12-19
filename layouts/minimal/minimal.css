@@ -1,0 +1,8 @@
+/* Minimal: no picture. A narrow column of words with air around it, a thin line, and the contacts. */
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 540px), 100%); }
+.tsl-here .tsl-soon__title { font-weight: 600; letter-spacing: -.035em; }
+.tsl-here .tsl-soon__kicker { display: inline-flex; align-items: center; gap: 10px; }
+.tsl-here .tsl-soon__kicker::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--s-accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--s-accent) 25%, transparent); }
+.tsl-here[data-motion] .tsl-soon__kicker::before { animation: tsl-soon-dot 2.4s ease-in-out 2; /* two breaths, then still */ }
+@keyframes tsl-soon-dot { 50% { box-shadow: 0 0 0 8px color-mix(in srgb, var(--s-accent) 0%, transparent); } }
+.tsl-here .tsl-soon__foot { border-top: 1px solid var(--s-line); }

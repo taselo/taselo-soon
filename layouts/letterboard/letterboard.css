@@ -1,0 +1,14 @@
+/* Letter board: the black felt board with grooves that cafés and shops hang up, in a thin wooden frame; the words are
+   set in white plastic capitals, slightly uneven, the way they are pushed in by hand. */
+.tsl-here { --t-felt: color-mix(in srgb, var(--s-bg) 25%, #191919); --t-wood: color-mix(in srgb, var(--s-accent) 25%, #b98a55); background: radial-gradient(70% 70% at 50% 40%, color-mix(in srgb, var(--s-bg) 80%, #fff), var(--s-bg)); }
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__card { --s-ink: #f4f2ec; --s-soft: #d8d4ca; --s-line: rgb(244 242 236 / .2); color: #f4f2ec; width: min(var(--s-width, 640px), 100%); padding: clamp(30px, 4vw, 52px); background: repeating-linear-gradient(rgb(0 0 0 / .45) 0 1px, rgb(255 255 255 / .05) 1px 2px, transparent 2px 9px), var(--t-felt); border: clamp(12px, 1.6vw, 18px) solid var(--t-wood); border-image: linear-gradient(135deg, color-mix(in srgb, var(--t-wood) 80%, #fff), var(--t-wood) 40%, color-mix(in srgb, var(--t-wood) 70%, #000)) 1; box-shadow: 0 30px 60px -24px rgb(0 0 0 / .6); font-family: "Arial Narrow", "Helvetica Neue", Arial, sans-serif; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; }
+.tsl-here .tsl-soon__in > :is(.tsl-soon__brand, .tsl-soon__kicker, .tsl-soon__title, .tsl-soon__text) { text-transform: uppercase; letter-spacing: .14em; text-shadow: 0 1px 0 rgb(0 0 0 / .6); }
+.tsl-here .tsl-soon__title { font-family: inherit; font-weight: 600; font-size: clamp(30px, 4.4vw, 54px); line-height: 1.2; letter-spacing: .12em; }
+.tsl-here .tsl-soon__kicker { color: color-mix(in srgb, var(--s-accent) 60%, #fff); }
+.tsl-here .tsl-soon__text { font-size: 16px; line-height: 1.8; color: #f4f2ec; }
+.tsl-here .tsl-soon__title::first-line { word-spacing: .1em; }
+.tsl-here .tsl-soon__unit { background: rgb(255 255 255 / .06); border-color: var(--s-line); border-radius: 2px; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__title { animation: tsl-soon-press-in 1s .2s var(--s-ease) both; }
+@keyframes tsl-soon-press-in { from { letter-spacing: .5em; opacity: 0; } }

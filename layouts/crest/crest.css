@@ -1,0 +1,16 @@
+/* Monogram: your logo or name stands in a round seal with a laurel wreath of little leaves in your colour; below it,
+   calm words in small capitals and a fine rule. For hotels, wine houses, ateliers and fine shops. */
+.tsl-here { background: radial-gradient(70% 60% at 50% 30%, color-mix(in srgb, var(--s-accent) 8%, var(--s-bg)), var(--s-bg)); }
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 560px), 100%); }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { position: relative; display: grid; place-items: center; width: clamp(150px, 22vh, 200px); aspect-ratio: 1; margin-bottom: calc(var(--s-gap) * 1.2); border-radius: 50%; border: 1px solid var(--s-accent); box-shadow: inset 0 0 0 6px var(--s-bg), inset 0 0 0 7px color-mix(in srgb, var(--s-accent) 60%, transparent); }
+.tsl-here .tsl-soon__in > .tsl-soon__brand::before { content: ""; position: absolute; inset: -22px; border-radius: 50%; background: repeating-conic-gradient(from 200deg, var(--s-accent) 0 3deg, transparent 3deg 10deg); -webkit-mask: radial-gradient(closest-side, transparent 0 86%, #000 87% 95%, transparent 96%), conic-gradient(from 150deg, transparent 0 60deg, #000 60deg); -webkit-mask-composite: source-in; mask: radial-gradient(closest-side, transparent 0 86%, #000 87% 95%, transparent 96%) intersect, conic-gradient(from 150deg, transparent 0 60deg, #000 60deg); opacity: .85; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand .tsl-soon__logo { max-width: 64%; max-height: 64%; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand .tsl-soon__name { max-width: 76%; font-size: 13px; text-align: center; line-height: 1.4; letter-spacing: .24em; font-family: Georgia, "Times New Roman", serif; }
+.tsl-here .tsl-soon__kicker { color: var(--s-accent); letter-spacing: .32em; font-size: 12px; }
+.tsl-here .tsl-soon__title { font-family: Georgia, "Times New Roman", serif; font-weight: 400; letter-spacing: .01em; font-size: clamp(30px, 4.2vw, 54px); }
+.tsl-here .tsl-soon__text { font-style: italic; font-family: Georgia, "Times New Roman", serif; }
+.tsl-here .tsl-soon__in > .tsl-soon__title + * { padding-top: var(--s-gap); background: linear-gradient(var(--s-accent), var(--s-accent)) 50% 0 / 60px 1px no-repeat; }
+.tsl-here .tsl-soon__btn { letter-spacing: .1em; text-transform: uppercase; font-size: 13.5px; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > .tsl-soon__brand::before { animation: tsl-soon-wreath 2s var(--s-ease) both; }
+@keyframes tsl-soon-wreath { from { transform: rotate(-60deg); opacity: 0; } }

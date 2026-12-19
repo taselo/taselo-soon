@@ -1,0 +1,4527 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the taselo-soon package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: taselo-soon 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/taselo-soon\n"
+"POT-Creation-Date: 2026-12-19 04:12+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: framework/Admin_Page.php:68 framework/Hub.php:270 framework/Options.php:51
+#: includes/Texts.php:594
+msgid "Settings"
+msgstr ""
+
+#: framework/Admin_Page.php:106
+msgid "Unsaved changes"
+msgstr ""
+
+#: framework/Admin_Page.php:107
+msgid "All changes saved"
+msgstr ""
+
+#: framework/Admin_Page.php:108 framework/Hub.php:124 includes/Texts.php:470
+msgid "Copied"
+msgstr ""
+
+#: framework/Admin_Page.php:109
+msgid "Remove image"
+msgstr ""
+
+#: framework/Admin_Page.php:110
+msgid "Drag to reorder, or use the arrow keys"
+msgstr ""
+
+#: framework/Admin_Page.php:114
+msgid "Theme: automatic (follows your computer)"
+msgstr ""
+
+#: framework/Admin_Page.php:115
+msgid "Theme: dark"
+msgstr ""
+
+#: framework/Admin_Page.php:116
+msgid "Theme: light"
+msgstr ""
+
+#: framework/Admin_Page.php:171
+msgid "Taselo help"
+msgstr ""
+
+#: framework/Admin_Page.php:172
+msgid "Docs"
+msgstr ""
+
+#: framework/Admin_Page.php:173
+msgid "Support"
+msgstr ""
+
+#: framework/Admin_Page.php:174
+msgid "Change panel theme"
+msgstr ""
+
+#: framework/Admin_Page.php:214
+msgid "Turn on JavaScript to use this panel."
+msgstr ""
+
+#: framework/Hub.php:125
+msgid "Start the animation"
+msgstr ""
+
+#: framework/Hub.php:126 framework/Hub.php:193 framework/Hub.php:195
+msgid "Stop the animation"
+msgstr ""
+
+#: framework/Hub.php:127
+msgid "Play the animation again"
+msgstr ""
+
+#: framework/Hub.php:149
+msgid "Your Taselo plugins"
+msgstr ""
+
+#: framework/Hub.php:181 includes/Texts.php:628
+msgid "Open"
+msgstr ""
+
+#: framework/Hub.php:220
+msgid "Changed last"
+msgstr ""
+
+#. translators: %s: a version number.
+#: framework/Hub.php:259
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: framework/Hub.php:266
+msgid "Leave a review"
+msgstr ""
+
+#: framework/Hub.php:273
+msgid "What it includes"
+msgstr ""
+
+#: framework/Hub.php:319
+msgid "Galleries with no gaps for your photos, videos and PDFs, with a lightbox. Free."
+msgstr ""
+
+#: framework/Hub.php:321
+msgid "Tables that read well on a phone: price lists, size charts and menus. Free."
+msgstr ""
+
+#: framework/Hub.php:333
+msgid "More Taselo plugins"
+msgstr ""
+
+#: framework/Hub.php:347
+msgid "Activate"
+msgstr ""
+
+#: framework/Hub.php:349
+msgid "Install"
+msgstr ""
+
+#: framework/Hub.php:353
+msgid "Installed, not active"
+msgstr ""
+
+#: framework/Hub.php:353
+msgid "Not installed"
+msgstr ""
+
+#: framework/Hub.php:354
+msgid "On WordPress.org"
+msgstr ""
+
+#: framework/Hub.php:368 includes/Texts.php:674
+msgid "Close"
+msgstr ""
+
+#: framework/Hub.php:403
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: framework/Hub.php:510 framework/Hub.php:515
+msgid "Technical summary"
+msgstr ""
+
+#: framework/Hub.php:518
+msgid "For a support request: versions only, nothing about you. It is sent only if you paste it."
+msgstr ""
+
+#: framework/Hub.php:520 includes/Texts.php:469
+msgid "Copy"
+msgstr ""
+
+#: framework/Store.php:57 framework/Store.php:69 framework/Store.php:253
+msgid "Main"
+msgstr ""
+
+#: framework/Store.php:184 framework/Store.php:242 includes/Page_Store.php:105
+#: includes/Page_Store.php:221
+msgid "Untitled"
+msgstr ""
+
+#: includes/Bar.php:34
+msgid "Closed today: Soon is on"
+msgstr ""
+
+#: includes/Bar.php:34 includes/Texts.php:515
+msgid "Soon is on"
+msgstr ""
+
+#: includes/Bar.php:38
+msgid "Visitors see the waiting page. You see the real site."
+msgstr ""
+
+#: includes/Editor.php:124 includes/Texts.php:642
+msgid "This waiting page has been deleted."
+msgstr ""
+
+#: includes/Editor.php:140 includes/Texts.php:643
+msgid "Someone else has changed this waiting page."
+msgstr ""
+
+#: includes/Editor.php:164
+msgid "WordPress could not save the waiting page."
+msgstr ""
+
+#: includes/Editor.php:256
+msgid "waiting page made"
+msgid_plural "waiting pages made"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Editor.php:257
+msgid "Off"
+msgstr ""
+
+#: includes/Editor.php:257
+msgid "On"
+msgstr ""
+
+#: includes/Editor.php:257
+msgid "visitors see a waiting page"
+msgstr ""
+
+#: includes/Editor.php:257
+msgid "visitors see your site"
+msgstr ""
+
+#: includes/Editor.php:259
+msgid "Make your waiting page"
+msgstr ""
+
+#: includes/Editor.php:259
+msgid "Open Soon"
+msgstr ""
+
+#: includes/Editor.php:260 includes/Plugin.php:44 includes/Texts.php:475
+msgid "New waiting page"
+msgstr ""
+
+#: includes/Editor.php:263
+msgid "Soon is on: visitors see a waiting page instead of your site."
+msgstr ""
+
+#: includes/Editor.php:264
+msgid "Turn it off"
+msgstr ""
+
+#: includes/Editor.php:273
+msgid "What it does"
+msgstr ""
+
+#: includes/Editor.php:276
+msgid "All of it free: no Pro, no ads in your dashboard, no plugin installed by itself"
+msgstr ""
+
+#: includes/Editor.php:277
+msgid "50 layouts, one for each screen: with a picture, words first, shop signs, closed for a while"
+msgstr ""
+
+#: includes/Editor.php:278
+msgid "Coming soon, or Closed for now: what Google is told, so the site keeps its place"
+msgstr ""
+
+#: includes/Editor.php:279
+msgid "You keep seeing your real site; so do the roles you choose, and whoever has a preview link or its password"
+msgstr ""
+
+#: includes/Editor.php:280
+msgid "Closures planned ahead: holidays every year, a day of the week, a day of stocktaking"
+msgstr ""
+
+#: includes/Editor.php:281
+msgid "Tell me when you open: email sign-ups kept on your site, and one email to all of them when you open"
+msgstr ""
+
+#: includes/Editor.php:282
+msgid "A countdown to the opening day, how far the work is, your contacts and social pages"
+msgstr ""
+
+#: includes/Editor.php:283
+msgid "Several waiting pages saved: one for the holidays, one for works"
+msgstr ""
+
+#: includes/Editor.php:284
+msgid "A light page: not your theme, no files from other sites, nothing for Google to hold against you"
+msgstr ""
+
+#: includes/Editor.php:350
+msgid "This preview has expired. Reload the panel."
+msgstr ""
+
+#: includes/Editor.php:374
+msgid "Your colours"
+msgstr ""
+
+#: includes/Editor.php:375
+msgid "The colours of your site, chosen in Settings"
+msgstr ""
+
+#: includes/Mail.php:87 includes/Plugin.php:134
+msgid "We are open!"
+msgstr ""
+
+#: includes/Mail.php:88 includes/Plugin.php:135
+msgid "Thank you for waiting: the doors are open. Come and see us."
+msgstr ""
+
+#. translators: %s: the name of the person, as they gave it.
+#: includes/Mail.php:92
+#, php-format
+msgid "Hello %s,"
+msgstr ""
+
+#: includes/Mail.php:92
+msgid "Hello,"
+msgstr ""
+
+#. translators: %s: the name of the site.
+#: includes/Mail.php:95
+#, php-format
+msgid "You get this email once, because you asked %s to tell you when it opens. Write back if you want your address deleted."
+msgstr ""
+
+#: includes/People.php:175
+msgid "You cannot download the sign-ups."
+msgstr ""
+
+#: includes/People.php:194 includes/People.php:222
+msgid "Taselo Soon sign-ups"
+msgstr ""
+
+#: includes/People.php:203 includes/Texts.php:587
+msgid "Sign-ups"
+msgstr ""
+
+#: includes/People.php:206
+msgid "Email address"
+msgstr ""
+
+#: includes/People.php:207 includes/Texts.php:771
+msgid "Name"
+msgstr ""
+
+#: includes/People.php:208
+msgid "Date"
+msgstr ""
+
+#: includes/People.php:209
+msgid "Agreed to"
+msgstr ""
+
+#: includes/People.php:239
+msgid "When you give your email address on the waiting page of this site, and tick the box to agree, we keep the address, your name if you give it, the day, and the words you agreed to. We keep them on this site only, to tell you when the site opens and to send you what you agreed to, until you ask us to stop or to delete them."
+msgstr ""
+
+#: includes/People.php:240
+msgid "We count how many times the waiting page is seen, without knowing who you are. Who has a preview link keeps it in a cookie of the browser, so the real site opens for them."
+msgstr ""
+
+#: includes/Plugin.php:35
+msgid "Coming soon and maintenance page: even your closed sign looks good."
+msgstr ""
+
+#: includes/Plugin.php:42
+msgid "waiting page"
+msgstr ""
+
+#: includes/Plugin.php:43 includes/Texts.php:472
+msgid "Waiting pages"
+msgstr ""
+
+#: includes/Plugin.php:45 includes/Texts.php:659
+msgid "Name of this waiting page"
+msgstr ""
+
+#: includes/Plugin.php:67 includes/Texts.php:672
+msgid "Layout"
+msgstr ""
+
+#: includes/Plugin.php:68
+msgid "The scene"
+msgstr ""
+
+#: includes/Plugin.php:69
+msgid "Photos"
+msgstr ""
+
+#: includes/Plugin.php:70
+msgid "Movement"
+msgstr ""
+
+#: includes/Plugin.php:71
+msgid "Texts and buttons"
+msgstr ""
+
+#: includes/Plugin.php:72
+msgid "On the page"
+msgstr ""
+
+#: includes/Plugin.php:73 includes/Plugin.php:99 includes/Texts.php:696
+msgid "Words"
+msgstr ""
+
+#: includes/Plugin.php:74 includes/Texts.php:736
+msgid "Use it"
+msgstr ""
+
+#: includes/Plugin.php:79
+msgid "On a computer"
+msgstr ""
+
+#: includes/Plugin.php:80
+msgid "On a tablet"
+msgstr ""
+
+#: includes/Plugin.php:81
+msgid "On a phone"
+msgstr ""
+
+#: includes/Plugin.php:82
+msgid "Left"
+msgstr ""
+
+#: includes/Plugin.php:82 includes/Plugin.php:89
+msgid "Picture"
+msgstr ""
+
+#: includes/Plugin.php:82
+msgid "Right"
+msgstr ""
+
+#: includes/Plugin.php:84 includes/Texts.php:768
+msgid "Background"
+msgstr ""
+
+#: includes/Plugin.php:85
+msgid "Automatic: white or black, whichever reads better on the background."
+msgstr ""
+
+#: includes/Plugin.php:85 includes/Texts.php:767
+msgid "Text"
+msgstr ""
+
+#: includes/Plugin.php:86
+msgid "Buttons and details"
+msgstr ""
+
+#: includes/Plugin.php:87
+msgid "Classic"
+msgstr ""
+
+#: includes/Plugin.php:87
+msgid "Letters"
+msgstr ""
+
+#: includes/Plugin.php:87
+msgid "Modern"
+msgstr ""
+
+#: includes/Plugin.php:87 includes/Plugin.php:97
+msgid "Round"
+msgstr ""
+
+#: includes/Plugin.php:87
+msgid "The letters of the visitor's own device: nothing is asked of other sites, and the page opens at once."
+msgstr ""
+
+#: includes/Plugin.php:87 includes/Texts.php:317
+#: layouts/typewriter/layout.php:7
+msgid "Typewriter"
+msgstr ""
+
+#: includes/Plugin.php:89
+msgid "Your shop, your work, your street. Minimal and Chalkboard do not show it."
+msgstr ""
+
+#: includes/Plugin.php:90
+msgid "For who cannot see it. Empty if it is only decoration."
+msgstr ""
+
+#: includes/Plugin.php:90
+msgid "What the picture shows"
+msgstr ""
+
+#: includes/Plugin.php:91
+msgid "Darker picture"
+msgstr ""
+
+#: includes/Plugin.php:91
+msgid "So the words on it read well."
+msgstr ""
+
+#: includes/Plugin.php:93
+msgid "A sign swings, a shutter rises, then all stands still; never for visitors who asked for less movement."
+msgstr ""
+
+#: includes/Plugin.php:93
+msgid "Gentle movement"
+msgstr ""
+
+#: includes/Plugin.php:94
+msgid "Each picture for"
+msgstr ""
+
+#: includes/Plugin.php:96
+msgid "Large"
+msgstr ""
+
+#: includes/Plugin.php:96
+msgid "Medium"
+msgstr ""
+
+#: includes/Plugin.php:96
+msgid "Size of the heading"
+msgstr ""
+
+#: includes/Plugin.php:96
+msgid "Small"
+msgstr ""
+
+#: includes/Plugin.php:97
+msgid "Shape of the buttons"
+msgstr ""
+
+#: includes/Plugin.php:97
+msgid "Soft"
+msgstr ""
+
+#: includes/Plugin.php:97
+msgid "Square"
+msgstr ""
+
+#: includes/Plugin.php:99
+msgid "In the middle"
+msgstr ""
+
+#: includes/Plugin.php:99
+msgid "On the left"
+msgstr ""
+
+#: includes/Plugin.php:99
+msgid "Signs and the postcard keep their own."
+msgstr ""
+
+#: includes/Plugin.php:100
+msgid "Round corners"
+msgstr ""
+
+#: includes/Plugin.php:101 includes/Plugin.php:103 includes/Texts.php:667
+msgid "Automatic"
+msgstr ""
+
+#: includes/Plugin.php:101
+msgid "Automatic: each layout keeps the words as wide as they read best."
+msgstr ""
+
+#: includes/Plugin.php:101 includes/Plugin.php:103
+msgid "Custom"
+msgstr ""
+
+#: includes/Plugin.php:101
+msgid "Width"
+msgstr ""
+
+#: includes/Plugin.php:102
+msgid "Largest width of the words"
+msgstr ""
+
+#: includes/Plugin.php:103
+msgid "Automatic: as tall as the screen, longer when the words need it."
+msgstr ""
+
+#: includes/Plugin.php:103
+msgid "Height"
+msgstr ""
+
+#: includes/Plugin.php:104
+msgid "Of the height of the screen."
+msgstr ""
+
+#: includes/Plugin.php:104
+msgid "Smallest height"
+msgstr ""
+
+#: includes/Plugin.php:106
+msgid "Empty: the name of your site, in letters."
+msgstr ""
+
+#: includes/Plugin.php:106
+msgid "Logo"
+msgstr ""
+
+#: includes/Plugin.php:107 includes/Plugin.php:132 includes/Texts.php:19
+msgid "Coming soon"
+msgstr ""
+
+#: includes/Plugin.php:107
+msgid "Small line on top"
+msgstr ""
+
+#: includes/Plugin.php:108
+msgid "Heading"
+msgstr ""
+
+#: includes/Plugin.php:109
+msgid "A few lines"
+msgstr ""
+
+#: includes/Plugin.php:110 includes/Texts.php:698
+msgid "Button"
+msgstr ""
+
+#: includes/Plugin.php:110
+msgid "Visit our old shop"
+msgstr ""
+
+#: includes/Plugin.php:111
+msgid "Where it goes"
+msgstr ""
+
+#: includes/Plugin.php:112 includes/Texts.php:366
+msgid "Opening day"
+msgstr ""
+
+#: includes/Plugin.php:112
+msgid "With a day, the page counts down to it; and Google is told when to come back."
+msgstr ""
+
+#: includes/Plugin.php:113
+msgid "At"
+msgstr ""
+
+#: includes/Plugin.php:114
+msgid "Countdown and Postcard always show the day."
+msgstr ""
+
+#: includes/Plugin.php:114
+msgid "Show the countdown"
+msgstr ""
+
+#: includes/Plugin.php:115
+msgid "Automatic: not shown. Building always shows it."
+msgstr ""
+
+#: includes/Plugin.php:115 includes/Plugin.php:381
+msgid "How far the work is"
+msgstr ""
+
+#: includes/Plugin.php:116 includes/Texts.php:697
+msgid "Tell me when you open"
+msgstr ""
+
+#: includes/Plugin.php:116
+msgid "Visitors leave their email address. It stays on your site: see it in Sign-ups."
+msgstr ""
+
+#: includes/Plugin.php:117
+msgid "Empty: none, the lines above say it"
+msgstr ""
+
+#: includes/Plugin.php:117
+msgid "Words before the form"
+msgstr ""
+
+#: includes/Plugin.php:118
+msgid "Ask for the name too"
+msgstr ""
+
+#: includes/Plugin.php:119
+msgid "Its button"
+msgstr ""
+
+#: includes/Plugin.php:119 includes/Plugin.php:568
+msgid "Notify me"
+msgstr ""
+
+#: includes/Plugin.php:120
+msgid "Beside a box to tick, with your privacy policy linked: nobody is signed up without ticking it."
+msgstr ""
+
+#: includes/Plugin.php:120 includes/Plugin.php:567 includes/Visitors.php:106
+msgid "Email me when the site opens."
+msgstr ""
+
+#: includes/Plugin.php:120
+msgid "What they agree to"
+msgstr ""
+
+#: includes/Plugin.php:121
+msgid "Once signed up"
+msgstr ""
+
+#: includes/Plugin.php:121 includes/Plugin.php:569
+msgid "Thank you: we will write when we open."
+msgstr ""
+
+#: includes/Plugin.php:122 includes/Texts.php:665
+msgid "Phone"
+msgstr ""
+
+#: includes/Plugin.php:123
+msgid "Email"
+msgstr ""
+
+#: includes/Plugin.php:124
+msgid "Address"
+msgstr ""
+
+#: includes/Plugin.php:124
+msgid "It opens on the map of the visitor's phone."
+msgstr ""
+
+#: includes/Plugin.php:125 includes/Plugin.php:522
+msgid "Opening hours"
+msgstr ""
+
+#: includes/Plugin.php:125
+msgid "Tue–Sat 9–18"
+msgstr ""
+
+#: includes/Plugin.php:130
+msgid "The number: a tap opens a chat with you."
+msgstr ""
+
+#: includes/Plugin.php:132 includes/Texts.php:625
+msgid "Closed for now"
+msgstr ""
+
+#: includes/Plugin.php:132
+msgid "Coming soon: Google waits to list a new site. Closed for now: Google comes back later and the site keeps its place."
+msgstr ""
+
+#: includes/Plugin.php:132
+msgid "What the site is"
+msgstr ""
+
+#: includes/Plugin.php:133
+msgid "Email the sign-ups when you open"
+msgstr ""
+
+#: includes/Plugin.php:133
+msgid "When this page goes away, WordPress sends one email to each address given on it, once."
+msgstr ""
+
+#: includes/Plugin.php:134
+msgid "Its subject"
+msgstr ""
+
+#: includes/Plugin.php:135
+msgid "Its words"
+msgstr ""
+
+#: includes/Plugin.php:135
+msgid "The address of your site follows them, as a link."
+msgstr ""
+
+#: includes/Plugin.php:165
+msgid "Night"
+msgstr ""
+
+#: includes/Plugin.php:166
+msgid "Paper"
+msgstr ""
+
+#: includes/Plugin.php:167
+msgid "Lime"
+msgstr ""
+
+#: includes/Plugin.php:168
+msgid "Café"
+msgstr ""
+
+#: includes/Plugin.php:169
+msgid "Kraft"
+msgstr ""
+
+#: includes/Plugin.php:170
+msgid "Chalk"
+msgstr ""
+
+#: includes/Plugin.php:171 layouts/neon/layout.php:7
+msgid "Neon"
+msgstr ""
+
+#: includes/Plugin.php:172
+msgid "Ocean"
+msgstr ""
+
+#: includes/Plugin.php:173
+msgid "Blush"
+msgstr ""
+
+#: includes/Plugin.php:174
+msgid "Steel"
+msgstr ""
+
+#: includes/Plugin.php:175
+msgid "Gold"
+msgstr ""
+
+#: includes/Plugin.php:176
+msgid "Seaside"
+msgstr ""
+
+#: includes/Plugin.php:361
+msgid "Scratch here"
+msgstr ""
+
+#: includes/Plugin.php:361
+msgid "Show it"
+msgstr ""
+
+#. translators: %d: how far the work is, in percent.
+#: includes/Plugin.php:383
+#, php-format
+msgid "%d%% done"
+msgstr ""
+
+#: includes/Plugin.php:395
+msgid "Write to us on WhatsApp"
+msgstr ""
+
+#: includes/Plugin.php:403
+msgid "Log in"
+msgstr ""
+
+#. translators: 1: the year, 2: the name of the site.
+#: includes/Plugin.php:406
+#, php-format
+msgid "© %1$s %2$s"
+msgstr ""
+
+#: includes/Plugin.php:423
+msgid "Have the password? Come in"
+msgstr ""
+
+#: includes/Plugin.php:424
+msgid "Password"
+msgstr ""
+
+#: includes/Plugin.php:425
+msgid "Come in"
+msgstr ""
+
+#: includes/Plugin.php:426
+msgid "That password does not open the site. Try again."
+msgstr ""
+
+#. translators: %s: a day, such as 7 January 2027.
+#: includes/Plugin.php:440
+#, php-format
+msgid "We open on %s"
+msgstr ""
+
+#. translators: %s: a time, such as 3:00 pm.
+#: includes/Plugin.php:442
+#, php-format
+msgid "Back at %s"
+msgstr ""
+
+#: includes/Plugin.php:443
+msgid "We are open"
+msgstr ""
+
+#: includes/Plugin.php:449
+msgid "Time left until we open"
+msgstr ""
+
+#: includes/Plugin.php:450
+msgid "days"
+msgstr ""
+
+#: includes/Plugin.php:451
+msgid "hours"
+msgstr ""
+
+#: includes/Plugin.php:452
+msgid "minutes"
+msgstr ""
+
+#: includes/Plugin.php:453
+msgid "seconds"
+msgstr ""
+
+#: includes/Plugin.php:507
+msgid "Your number"
+msgstr ""
+
+#. translators: %s: how many people have already left their email.
+#: includes/Plugin.php:510
+#, php-format
+msgid "%s person is already waiting"
+msgid_plural "%s people are already waiting"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Plugin.php:526
+msgid "Directions"
+msgstr ""
+
+#: includes/Plugin.php:576
+msgid "Your name"
+msgstr ""
+
+#: includes/Plugin.php:577
+msgid "Your email address"
+msgstr ""
+
+#: includes/Plugin.php:580
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/Plugin.php:581
+msgid "Leave this empty"
+msgstr ""
+
+#: includes/Site.php:108
+msgid "The site is not open yet."
+msgstr ""
+
+#: includes/Site.php:158
+msgid "Write your email address."
+msgstr ""
+
+#: includes/Site.php:159 includes/Visitors.php:98
+msgid "This email address does not look right."
+msgstr ""
+
+#: includes/Site.php:160 includes/Visitors.php:101
+msgid "Tick the box to agree first."
+msgstr ""
+
+#: includes/Site.php:161 includes/Texts.php:596
+msgid "It did not work. Try again."
+msgstr ""
+
+#: includes/Site.php:162
+msgid "Pause the pictures"
+msgstr ""
+
+#: includes/Site.php:163
+msgid "Play the pictures"
+msgstr ""
+
+#: includes/State.php:133
+msgid "Preview link"
+msgstr ""
+
+#: includes/Texts.php:17
+msgid "Opening soon"
+msgstr ""
+
+#: includes/Texts.php:18
+msgid "A new site, with the days to go"
+msgstr ""
+
+#: includes/Texts.php:20
+msgid "We open soon"
+msgstr ""
+
+#: includes/Texts.php:21
+msgid "Our new site is almost ready. Leave your email and you will be the first to know."
+msgstr ""
+
+#: includes/Texts.php:22
+msgid "Closed for the holidays"
+msgstr ""
+
+#: includes/Texts.php:23
+msgid "A postcard, back on the day you choose"
+msgstr ""
+
+#: includes/Texts.php:24
+msgid "Gone on holiday"
+msgstr ""
+
+#: includes/Texts.php:25
+msgid "See you soon"
+msgstr ""
+
+#: includes/Texts.php:26
+msgid "The shop is closed for a few days. Orders placed now leave when we are back."
+msgstr ""
+
+#: includes/Texts.php:27
+msgid "Works in progress"
+msgstr ""
+
+#: includes/Texts.php:28
+msgid "Striped tape, and how far the work is"
+msgstr ""
+
+#: includes/Texts.php:29
+msgid "New site on the way"
+msgstr ""
+
+#: includes/Texts.php:30
+msgid "We are rebuilding the site. In the meantime, call us or come to the shop."
+msgstr ""
+
+#: includes/Texts.php:31
+msgid "New shop"
+msgstr ""
+
+#: includes/Texts.php:32
+msgid "The sign of the shop door"
+msgstr ""
+
+#: includes/Texts.php:33
+msgid "Opening on Saturday"
+msgstr ""
+
+#: includes/Texts.php:34
+msgid "A new shop in the street. Come and say hello on the first day."
+msgstr ""
+
+#: includes/Texts.php:35 layouts/bag/layout.php:8 layouts/bigtype/layout.php:8
+#: layouts/curtain/layout.php:8 layouts/film/layout.php:8
+#: layouts/folk/layout.php:8 layouts/frame/layout.php:8
+#: layouts/globe/layout.php:8 layouts/keyhole/layout.php:8
+#: layouts/magazine/layout.php:8 layouts/marquee/layout.php:8
+#: layouts/mosaic/layout.php:8 layouts/news/layout.php:8
+#: layouts/paper/layout.php:8 layouts/patch/layout.php:8
+#: layouts/polaroid/layout.php:8 layouts/poster/layout.php:8
+#: layouts/record/layout.php:8 layouts/riso/layout.php:8
+#: layouts/slideshow/layout.php:8 layouts/split/layout.php:8
+#: layouts/stamp/layout.php:8 layouts/story/layout.php:8
+#: layouts/wanted/layout.php:8 layouts/window/layout.php:8
+msgid "With a picture"
+msgstr ""
+
+#: includes/Texts.php:36
+msgid "Your shop, as large as the screen"
+msgstr ""
+
+#: includes/Texts.php:37
+msgid "Something new is coming"
+msgstr ""
+
+#: includes/Texts.php:38
+msgid "Leave your email: we will tell you the day we open."
+msgstr ""
+
+#: includes/Texts.php:39
+msgid "Back soon"
+msgstr ""
+
+#: includes/Texts.php:40
+msgid "A few words, no picture"
+msgstr ""
+
+#: includes/Texts.php:41
+msgid "A short break"
+msgstr ""
+
+#: includes/Texts.php:42
+msgid "We will be right back"
+msgstr ""
+
+#: includes/Texts.php:43
+msgid "The site is having a quick tidy. Try again in a little while."
+msgstr ""
+
+#: includes/Texts.php:44
+msgid "Café opening"
+msgstr ""
+
+#: includes/Texts.php:45
+msgid "The board of the counter, in chalk"
+msgstr ""
+
+#: includes/Texts.php:46
+msgid "Fresh coffee is coming"
+msgstr ""
+
+#: includes/Texts.php:47
+msgid "Cakes from the oven, and a table by the window."
+msgstr ""
+
+#: includes/Texts.php:48
+msgid "Grand opening"
+msgstr ""
+
+#: includes/Texts.php:49
+msgid "A neon sign on a dark wall"
+msgstr ""
+
+#: includes/Texts.php:50
+msgid "Open soon"
+msgstr ""
+
+#: includes/Texts.php:51
+msgid "The lights go on in a few days. Be there."
+msgstr ""
+
+#: includes/Texts.php:52
+msgid "Closed today"
+msgstr ""
+
+#: includes/Texts.php:53
+msgid "The shutter of the shop, down"
+msgstr ""
+
+#: includes/Texts.php:54
+msgid "See you tomorrow"
+msgstr ""
+
+#: includes/Texts.php:55
+msgid "We are closed for stocktaking. Open again tomorrow at 9."
+msgstr ""
+
+#: includes/Texts.php:56
+msgid "New collection"
+msgstr ""
+
+#: includes/Texts.php:57
+msgid "Your pictures, one after the other"
+msgstr ""
+
+#: includes/Texts.php:58
+msgid "Spring"
+msgstr ""
+
+#: includes/Texts.php:59
+msgid "The new collection arrives soon"
+msgstr ""
+
+#: includes/Texts.php:60
+msgid "Be the first to see it."
+msgstr ""
+
+#: includes/Texts.php:61
+msgid "Our new site"
+msgstr ""
+
+#: includes/Texts.php:62
+msgid "A magazine cover with your name"
+msgstr ""
+
+#: includes/Texts.php:63
+msgid "A new site, a new look"
+msgstr ""
+
+#: includes/Texts.php:64
+msgid "Out for lunch"
+msgstr ""
+
+#: includes/Texts.php:65
+msgid "The sign with a clock, back at the time you choose"
+msgstr ""
+
+#: includes/Texts.php:66
+msgid "Lunch break"
+msgstr ""
+
+#: includes/Texts.php:67
+msgid "We are out for lunch"
+msgstr ""
+
+#: includes/Texts.php:68
+msgid "Call us or leave a message: we answer when we are back."
+msgstr ""
+
+#: includes/Texts.php:69
+msgid "A few days off"
+msgstr ""
+
+#: includes/Texts.php:70
+msgid "A note on the door, written by you"
+msgstr ""
+
+#: includes/Texts.php:71
+msgid "Closed for a few days"
+msgstr ""
+
+#: includes/Texts.php:72
+msgid "Back on Monday"
+msgstr ""
+
+#: includes/Texts.php:73
+msgid "We are taking a few days off. Orders placed now leave the day we are back."
+msgstr ""
+
+#: includes/Texts.php:74
+msgid "Summer holidays"
+msgstr ""
+
+#: includes/Texts.php:75
+msgid "A luggage tag, and the day you are back"
+msgstr ""
+
+#: includes/Texts.php:76
+msgid "Back in September"
+msgstr ""
+
+#: includes/Texts.php:77
+msgid "The shop is closed for the summer. Leave your email and we will tell you when we are open."
+msgstr ""
+
+#: includes/Texts.php:78
+msgid "Christmas closing"
+msgstr ""
+
+#: includes/Texts.php:79
+msgid "Lights, a card and your special hours"
+msgstr ""
+
+#: includes/Texts.php:80
+msgid "Happy holidays"
+msgstr ""
+
+#: includes/Texts.php:81
+msgid "Thank you for this year. See you in January."
+msgstr ""
+
+#: includes/Texts.php:82
+msgid "24 and 31 December 9–13"
+msgstr ""
+
+#: includes/Texts.php:83
+msgid "New hours"
+msgstr ""
+
+#: includes/Texts.php:84
+msgid "The plate of the door, with a sticker"
+msgstr ""
+
+#: includes/Texts.php:85
+msgid "Closed on Monday"
+msgstr ""
+
+#: includes/Texts.php:86
+msgid "Our opening hours"
+msgstr ""
+
+#: includes/Texts.php:87
+msgid "Tue–Sat 9–13 and 15:30–19:30"
+msgstr ""
+
+#: includes/Texts.php:88 layouts/moved/layout.php:7
+msgid "We have moved"
+msgstr ""
+
+#: includes/Texts.php:89
+msgid "A map, the new address and the way there"
+msgstr ""
+
+#: includes/Texts.php:90
+msgid "Same shop, new street"
+msgstr ""
+
+#: includes/Texts.php:91
+msgid "Come and see us at the new address."
+msgstr ""
+
+#: includes/Texts.php:92 layouts/window/layout.php:7
+msgid "Shop window"
+msgstr ""
+
+#: includes/Texts.php:93
+msgid "Your shop through the glass"
+msgstr ""
+
+#: includes/Texts.php:94
+msgid "A new shop in town"
+msgstr ""
+
+#: includes/Texts.php:95
+msgid "Come and see us on the first day."
+msgstr ""
+
+#: includes/Texts.php:96
+msgid "Tue–Sat 10–19"
+msgstr ""
+
+#: includes/Texts.php:97
+msgid "Ribbon cutting"
+msgstr ""
+
+#: includes/Texts.php:98
+msgid "A red ribbon, cut on the day"
+msgstr ""
+
+#: includes/Texts.php:99
+msgid "We cut the ribbon on Saturday"
+msgstr ""
+
+#: includes/Texts.php:100
+msgid "Come and celebrate with us."
+msgstr ""
+
+#: includes/Texts.php:101
+msgid "Launch offer"
+msgstr ""
+
+#: includes/Texts.php:102
+msgid "A coupon for who leaves the email"
+msgstr ""
+
+#. translators: .
+#: includes/Texts.php:104
+msgid "10% off your first order"
+msgstr ""
+
+#: includes/Texts.php:105
+msgid "Leave your email: the code arrives the day we open."
+msgstr ""
+
+#: includes/Texts.php:106
+msgid "Product drop"
+msgstr ""
+
+#: includes/Texts.php:107
+msgid "A number at the counter, and how many wait"
+msgstr ""
+
+#: includes/Texts.php:108
+msgid "The new collection"
+msgstr ""
+
+#: includes/Texts.php:109
+msgid "Get in line for the drop"
+msgstr ""
+
+#: includes/Texts.php:110
+msgid "One email on the day it goes live."
+msgstr ""
+
+#: includes/Texts.php:111
+msgid "Behind the paper"
+msgstr ""
+
+#: includes/Texts.php:112
+msgid "The window papered over, with a spot to peek"
+msgstr ""
+
+#: includes/Texts.php:113
+msgid "Something is coming"
+msgstr ""
+
+#: includes/Texts.php:114
+msgid "No peeking"
+msgstr ""
+
+#: includes/Texts.php:115
+msgid "A new shop opens behind this paper soon."
+msgstr ""
+
+#: includes/Texts.php:116
+msgid "Opening night"
+msgstr ""
+
+#: includes/Texts.php:117
+msgid "The lamps come on, one by one"
+msgstr ""
+
+#: includes/Texts.php:118
+msgid "The lights go on Friday"
+msgstr ""
+
+#: includes/Texts.php:119
+msgid "Wine, small plates and music from 7 pm."
+msgstr ""
+
+#: includes/Texts.php:120
+msgid "Save the date"
+msgstr ""
+
+#: includes/Texts.php:121
+msgid "A wall calendar, the day circled"
+msgstr ""
+
+#: includes/Texts.php:122
+msgid "Mark the day"
+msgstr ""
+
+#: includes/Texts.php:123
+msgid "Coffee is on us the first morning."
+msgstr ""
+
+#: includes/Texts.php:124
+msgid "Next stop"
+msgstr ""
+
+#: includes/Texts.php:125
+msgid "A station board, the day on flaps"
+msgstr ""
+
+#: includes/Texts.php:126
+msgid "Departures"
+msgstr ""
+
+#: includes/Texts.php:127
+msgid "Next stop: our new shop"
+msgstr ""
+
+#: includes/Texts.php:128
+msgid "Leave your email and we tell you when to board."
+msgstr ""
+
+#: includes/Texts.php:129 layouts/invite/layout.php:7
+msgid "Invitation"
+msgstr ""
+
+#: includes/Texts.php:130
+msgid "A card in its envelope, for the opening"
+msgstr ""
+
+#: includes/Texts.php:131
+msgid "You are invited"
+msgstr ""
+
+#: includes/Texts.php:132
+msgid "The opening of our shop"
+msgstr ""
+
+#: includes/Texts.php:133
+msgid "Saturday at 6 pm. A glass, some music, and the first look."
+msgstr ""
+
+#: includes/Texts.php:134
+msgid "I will be there"
+msgstr ""
+
+#: includes/Texts.php:135
+msgid "A chat with your answer, and WhatsApp"
+msgstr ""
+
+#: includes/Texts.php:136
+msgid "Are you open?"
+msgstr ""
+
+#: includes/Texts.php:137
+msgid "Not yet: back on Monday!"
+msgstr ""
+
+#: includes/Texts.php:138
+msgid "In the meantime write to us, we answer the same day."
+msgstr ""
+
+#: includes/Texts.php:139 layouts/stamp/layout.php:7
+msgid "Sold out"
+msgstr ""
+
+#: includes/Texts.php:140
+msgid "A stamp on the photo, and when it is back"
+msgstr ""
+
+#: includes/Texts.php:141
+msgid "Back in stock on the 12th"
+msgstr ""
+
+#: includes/Texts.php:142
+msgid "We make them in small batches. Leave your email and you hear first."
+msgstr ""
+
+#: includes/Texts.php:143
+msgid "Tell me"
+msgstr ""
+
+#: includes/Texts.php:144
+msgid "New release"
+msgstr ""
+
+#: includes/Texts.php:145
+msgid "A record half out of its sleeve"
+msgstr ""
+
+#: includes/Texts.php:146
+msgid "New in the shop"
+msgstr ""
+
+#: includes/Texts.php:147
+msgid "Records, books and coffee"
+msgstr ""
+
+#: includes/Texts.php:148
+msgid "A little shop for slow afternoons."
+msgstr ""
+
+#: includes/Texts.php:149
+msgid "On its way"
+msgstr ""
+
+#: includes/Texts.php:150
+msgid "A shipping label with a bar code"
+msgstr ""
+
+#: includes/Texts.php:151
+msgid "Priority"
+msgstr ""
+
+#: includes/Texts.php:152
+msgid "Our new site is on its way"
+msgstr ""
+
+#: includes/Texts.php:153
+msgid "Packed, labelled, almost there."
+msgstr ""
+
+#: includes/Texts.php:154 layouts/scratch/layout.php:7
+msgid "Scratch card"
+msgstr ""
+
+#: includes/Texts.php:155
+msgid "A gift under silver foil, to scratch"
+msgstr ""
+
+#. translators: .
+#: includes/Texts.php:157
+msgid "15% off"
+msgstr ""
+
+#: includes/Texts.php:158
+msgid "Scratch for your opening gift"
+msgstr ""
+
+#: includes/Texts.php:159
+msgid "Show this screen at the till on the first day."
+msgstr ""
+
+#: includes/Texts.php:160 layouts/grow/layout.php:7
+msgid "Growing"
+msgstr ""
+
+#: includes/Texts.php:161
+msgid "A plant as tall as the work done"
+msgstr ""
+
+#: includes/Texts.php:162
+msgid "Our shop is taking root"
+msgstr ""
+
+#: includes/Texts.php:163
+msgid "New pots, new plants, a new site."
+msgstr ""
+
+#: includes/Texts.php:164
+msgid "Almost ready"
+msgstr ""
+
+#: includes/Texts.php:165
+msgid "A to-do list, the opening day last"
+msgstr ""
+
+#: includes/Texts.php:166 layouts/blueprint/layout.php:8
+#: layouts/building/layout.php:8 layouts/checklist/layout.php:8
+#: layouts/desktop/layout.php:8 layouts/grow/layout.php:8
+#: layouts/paint/layout.php:8 layouts/pegboard/layout.php:8
+#: layouts/puzzle/layout.php:8
+msgid "Work in progress"
+msgstr ""
+
+#: includes/Texts.php:167
+msgid "Walls painted"
+msgstr ""
+
+#: includes/Texts.php:168
+msgid "Oven arrived"
+msgstr ""
+
+#: includes/Texts.php:169
+msgid "New tables in place"
+msgstr ""
+
+#: includes/Texts.php:170
+msgid "All in tiles"
+msgstr ""
+
+#: includes/Texts.php:171
+msgid "The picture, the day and the sign-up in a grid"
+msgstr ""
+
+#: includes/Texts.php:172
+msgid "Our new bakery opens in March"
+msgstr ""
+
+#: includes/Texts.php:173
+msgid "Bread from the wood oven, coffee and cakes."
+msgstr ""
+
+#: includes/Texts.php:174
+msgid "One big word"
+msgstr ""
+
+#: includes/Texts.php:175
+msgid "A huge word with your picture inside"
+msgstr ""
+
+#: includes/Texts.php:176
+msgid "Soon"
+msgstr ""
+
+#: includes/Texts.php:177
+msgid "A new shop for slow living"
+msgstr ""
+
+#: includes/Texts.php:178
+msgid "Cups, linen and small things for the home."
+msgstr ""
+
+#: includes/Texts.php:179
+msgid "Bands of words across your picture"
+msgstr ""
+
+#: includes/Texts.php:180
+msgid "The new collection lands on Friday"
+msgstr ""
+
+#: includes/Texts.php:181
+msgid "Linen, cotton and colour for the summer."
+msgstr ""
+
+#: includes/Texts.php:182
+msgid "A peek inside"
+msgstr ""
+
+#: includes/Texts.php:183
+msgid "Your photos as instant photos"
+msgstr ""
+
+#: includes/Texts.php:184
+msgid "We are almost ready"
+msgstr ""
+
+#: includes/Texts.php:185
+msgid "Shelves up, the coffee machine on its way."
+msgstr ""
+
+#: includes/Texts.php:186
+msgid "Quick maintenance"
+msgstr ""
+
+#: includes/Texts.php:187
+msgid "Tools on the wall, back at a time"
+msgstr ""
+
+#: includes/Texts.php:188
+msgid "Maintenance"
+msgstr ""
+
+#: includes/Texts.php:189
+msgid "Tightening a few screws"
+msgstr ""
+
+#: includes/Texts.php:190
+msgid "The site is back in a couple of hours."
+msgstr ""
+
+#: includes/Texts.php:191
+msgid "Closed for the season"
+msgstr ""
+
+#: includes/Texts.php:192
+msgid "The months in a ring, back in spring"
+msgstr ""
+
+#: includes/Texts.php:193
+msgid "Closed for the winter"
+msgstr ""
+
+#: includes/Texts.php:194
+msgid "See you in spring"
+msgstr ""
+
+#: includes/Texts.php:195
+msgid "Leave your email and we tell you the opening day."
+msgstr ""
+
+#: includes/Texts.php:196
+msgid "Installing the new site"
+msgstr ""
+
+#: includes/Texts.php:197
+msgid "An old computer window with a bar"
+msgstr ""
+
+#: includes/Texts.php:198
+msgid "Please wait"
+msgstr ""
+
+#: includes/Texts.php:199
+msgid "Installing our new site"
+msgstr ""
+
+#: includes/Texts.php:200
+msgid "Copying the last files. It takes a few more days."
+msgstr ""
+
+#: includes/Texts.php:201
+msgid "Something loud"
+msgstr ""
+
+#: includes/Texts.php:202
+msgid "Cut-out paper, tape and a sticker"
+msgstr ""
+
+#: includes/Texts.php:203
+msgid "Issue one"
+msgstr ""
+
+#: includes/Texts.php:204
+msgid "Something loud is coming"
+msgstr ""
+
+#: includes/Texts.php:205
+msgid "Records, posters and t-shirts from the city. Leave your email for the first issue."
+msgstr ""
+
+#: includes/Texts.php:206
+msgid "Bold and plain"
+msgstr ""
+
+#: includes/Texts.php:207
+msgid "Thick lines and huge words"
+msgstr ""
+
+#: includes/Texts.php:208
+msgid "New studio. New work."
+msgstr ""
+
+#: includes/Texts.php:209
+msgid "Design and print for small brands. Opening in May."
+msgstr ""
+
+#: includes/Texts.php:210
+msgid "Our badge"
+msgstr ""
+
+#: includes/Texts.php:211
+msgid "Your words on a sewn patch, over your picture"
+msgstr ""
+
+#: includes/Texts.php:212
+msgid "Handmade in our workshop"
+msgstr ""
+
+#: includes/Texts.php:213
+msgid "Jackets, bags and repairs. Back in the shop on Saturday."
+msgstr ""
+
+#: includes/Texts.php:214
+msgid "Painted border"
+msgstr ""
+
+#: includes/Texts.php:215
+msgid "Your picture in an arch, flowers all round"
+msgstr ""
+
+#: includes/Texts.php:216
+msgid "A little shop of local things"
+msgstr ""
+
+#: includes/Texts.php:217
+msgid "Honey, cheese, bread and pottery from the valley."
+msgstr ""
+
+#: includes/Texts.php:218
+msgid "Photo wall"
+msgstr ""
+
+#: includes/Texts.php:219 layouts/mosaic/layout.php:9
+msgid "Many of your pictures, the words in the middle"
+msgstr ""
+
+#: includes/Texts.php:220
+msgid "Our new collection"
+msgstr ""
+
+#: includes/Texts.php:221
+msgid "Forty new pieces, all made here. See them first."
+msgstr ""
+
+#: includes/Texts.php:222
+msgid "Glossy and fresh"
+msgstr ""
+
+#: includes/Texts.php:223
+msgid "Sky, water and bubbles: cheerful, for children and wellbeing"
+msgstr ""
+
+#: includes/Texts.php:224
+msgid "A fresh new start"
+msgstr ""
+
+#: includes/Texts.php:225
+msgid "Our new place opens soon. Leave your email and we tell you the first day."
+msgstr ""
+
+#: includes/Texts.php:226
+msgid "The shop cat"
+msgstr ""
+
+#: includes/Texts.php:227
+msgid "A drawn cat holds your sign: for bars, cake shops, toy shops"
+msgstr ""
+
+#: includes/Texts.php:228
+msgid "The cat is minding the shop"
+msgstr ""
+
+#: includes/Texts.php:229
+msgid "We are on holiday for a few days. See you soon!"
+msgstr ""
+
+#: includes/Texts.php:230
+msgid "Private preview"
+msgstr ""
+
+#: includes/Texts.php:231
+msgid "Who has the password comes in: private sales, clients"
+msgstr ""
+
+#: includes/Texts.php:232
+msgid "Private sale"
+msgstr ""
+
+#: includes/Texts.php:233
+msgid "For our friends only"
+msgstr ""
+
+#: includes/Texts.php:234
+msgid "The sale opens a day early for you. Write the password from our email."
+msgstr ""
+
+#: includes/Texts.php:235
+msgid "Half and half"
+msgstr ""
+
+#: includes/Texts.php:236
+msgid "The picture beside the words"
+msgstr ""
+
+#: includes/Texts.php:237
+msgid "Our shop is coming online"
+msgstr ""
+
+#: includes/Texts.php:238
+msgid "Soon you will order from home. Leave your email to hear first."
+msgstr ""
+
+#: includes/Texts.php:239
+msgid "In a frame"
+msgstr ""
+
+#: includes/Texts.php:240
+msgid "Your best picture framed, like a work on show"
+msgstr ""
+
+#: includes/Texts.php:241
+msgid "A new gallery in town"
+msgstr ""
+
+#: includes/Texts.php:242
+msgid "Prints, paintings and frames by local artists. Come to the first evening."
+msgstr ""
+
+#: includes/Texts.php:243 layouts/film/layout.php:7
+msgid "Film strip"
+msgstr ""
+
+#: includes/Texts.php:244
+msgid "Your pictures in a row, like a reel of film"
+msgstr ""
+
+#: includes/Texts.php:245
+msgid "Our studio opens its doors"
+msgstr ""
+
+#: includes/Texts.php:246
+msgid "Photo and video for weddings, shops and families. Book the first dates."
+msgstr ""
+
+#: includes/Texts.php:247
+msgid "Like a story"
+msgstr ""
+
+#: includes/Texts.php:248
+msgid "A tall picture with the bars of a phone story"
+msgstr ""
+
+#: includes/Texts.php:249
+msgid "New drop"
+msgstr ""
+
+#: includes/Texts.php:250
+msgid "Friday at six"
+msgstr ""
+
+#: includes/Texts.php:251
+msgid "The new pieces go live at 6 pm. Leave your email and get the link first."
+msgstr ""
+
+#: includes/Texts.php:252
+msgid "Two-colour print"
+msgstr ""
+
+#: includes/Texts.php:253
+msgid "Your picture printed in two inks, like a small press"
+msgstr ""
+
+#: includes/Texts.php:254
+msgid "A print shop for everyone"
+msgstr ""
+
+#: includes/Texts.php:255
+msgid "Posters, cards and zines printed by hand. Opening next month."
+msgstr ""
+
+#: includes/Texts.php:256 layouts/bag/layout.php:7
+msgid "Shopping bag"
+msgstr ""
+
+#: includes/Texts.php:257
+msgid "Your name on a paper bag: for clothes and gifts"
+msgstr ""
+
+#: includes/Texts.php:258
+msgid "The new shop on the high street"
+msgstr ""
+
+#: includes/Texts.php:259
+msgid "Clothes, bags and small gifts. Come and say hello on the first day."
+msgstr ""
+
+#: includes/Texts.php:260 layouts/curtain/layout.php:7
+msgid "Curtain up"
+msgstr ""
+
+#: includes/Texts.php:261
+msgid "Theatre curtains open on your news"
+msgstr ""
+
+#: includes/Texts.php:262
+msgid "The show starts soon"
+msgstr ""
+
+#: includes/Texts.php:263
+msgid "Our new season is almost ready. Leave your email to book first."
+msgstr ""
+
+#: includes/Texts.php:264 layouts/globe/layout.php:7
+msgid "Snow globe"
+msgstr ""
+
+#: includes/Texts.php:265
+msgid "Your picture inside a snow globe, for winter"
+msgstr ""
+
+#: includes/Texts.php:266
+msgid "Closed for winter"
+msgstr ""
+
+#: includes/Texts.php:267
+msgid "See you in the new year"
+msgstr ""
+
+#: includes/Texts.php:268
+msgid "We are closed from Christmas to the sixth of January. Warm wishes to all."
+msgstr ""
+
+#: includes/Texts.php:269 layouts/wanted/layout.php:7
+msgid "Wanted poster"
+msgstr ""
+
+#: includes/Texts.php:270
+msgid "An old western poster: for a reward or a game"
+msgstr ""
+
+#: includes/Texts.php:271
+msgid "Wanted"
+msgstr ""
+
+#: includes/Texts.php:272
+msgid "Our first customers"
+msgstr ""
+
+#: includes/Texts.php:273
+msgid "Reward: a free coffee for the first fifty people through the door."
+msgstr ""
+
+#: includes/Texts.php:274 layouts/news/layout.php:7
+msgid "Front page"
+msgstr ""
+
+#: includes/Texts.php:275
+msgid "Your news on the front page of a paper"
+msgstr ""
+
+#: includes/Texts.php:276
+msgid "Extra"
+msgstr ""
+
+#: includes/Texts.php:277
+msgid "A new bakery opens on Main Street"
+msgstr ""
+
+#: includes/Texts.php:278
+msgid "Bread from the wood oven every morning. Read all about it on opening day."
+msgstr ""
+
+#: includes/Texts.php:279
+msgid "Frosted glass"
+msgstr ""
+
+#: includes/Texts.php:280
+msgid "Soft colours behind a sheet of frosted glass"
+msgstr ""
+
+#: includes/Texts.php:281
+msgid "Something new is on the way"
+msgstr ""
+
+#: includes/Texts.php:282
+msgid "A fresh look and a better shop. Leave your email and see it first."
+msgstr ""
+
+#: includes/Texts.php:283 layouts/spotlight/layout.php:7
+msgid "Spotlight"
+msgstr ""
+
+#: includes/Texts.php:284
+msgid "A light follows the pointer across the page"
+msgstr ""
+
+#: includes/Texts.php:285
+msgid "All eyes on the launch"
+msgstr ""
+
+#: includes/Texts.php:286
+msgid "Our new product is almost here. Be the first to see it."
+msgstr ""
+
+#: includes/Texts.php:287
+msgid "Folded paper"
+msgstr ""
+
+#: includes/Texts.php:288
+msgid "A sheet that unfolds with your words"
+msgstr ""
+
+#: includes/Texts.php:289
+msgid "A studio of paper and ink"
+msgstr ""
+
+#: includes/Texts.php:290
+msgid "Stationery, notebooks and gifts made by hand. Opening this spring."
+msgstr ""
+
+#: includes/Texts.php:291
+msgid "Tilting card"
+msgstr ""
+
+#: includes/Texts.php:292
+msgid "A card that leans toward the pointer"
+msgstr ""
+
+#: includes/Texts.php:293
+msgid "Members only"
+msgstr ""
+
+#: includes/Texts.php:294
+msgid "Something special is coming"
+msgstr ""
+
+#: includes/Texts.php:295
+msgid "Join the list and get an invite before anyone else."
+msgstr ""
+
+#: includes/Texts.php:296
+msgid "Northern lights"
+msgstr ""
+
+#: includes/Texts.php:297
+msgid "Soft colours moving slowly in the sky"
+msgstr ""
+
+#: includes/Texts.php:298
+msgid "A calmer way to shop"
+msgstr ""
+
+#: includes/Texts.php:299
+msgid "Our new site is almost ready. Leave your email to hear first."
+msgstr ""
+
+#: includes/Texts.php:300
+msgid "Prism"
+msgstr ""
+
+#: includes/Texts.php:301
+msgid "A ray of light split into colours"
+msgstr ""
+
+#: includes/Texts.php:302
+msgid "Launching soon"
+msgstr ""
+
+#: includes/Texts.php:303
+msgid "Light, colour and design"
+msgstr ""
+
+#: includes/Texts.php:304
+msgid "Lamps and objects for the home. The shop opens soon."
+msgstr ""
+
+#: includes/Texts.php:305
+msgid "Stacked cards"
+msgstr ""
+
+#: includes/Texts.php:306
+msgid "Cards stacked one on another, the top one with your words"
+msgstr ""
+
+#: includes/Texts.php:307
+msgid "Many things, one new place"
+msgstr ""
+
+#: includes/Texts.php:308
+msgid "Food, books and a garden in the same courtyard. Opening soon."
+msgstr ""
+
+#: includes/Texts.php:309
+msgid "In focus"
+msgstr ""
+
+#: includes/Texts.php:310
+msgid "The picture comes into focus around the words"
+msgstr ""
+
+#: includes/Texts.php:311
+msgid "Look closer"
+msgstr ""
+
+#: includes/Texts.php:312
+msgid "The new collection is almost here. Leave your email and see it first."
+msgstr ""
+
+#: includes/Texts.php:313 layouts/bigdate/layout.php:7
+msgid "The big date"
+msgstr ""
+
+#: includes/Texts.php:314
+msgid "The opening day written very large"
+msgstr ""
+
+#: includes/Texts.php:315
+msgid "Our doors open"
+msgstr ""
+
+#: includes/Texts.php:316
+msgid "Come to the opening party: music, food and a gift for everyone."
+msgstr ""
+
+#: includes/Texts.php:318
+msgid "A letter typed out for your visitors"
+msgstr ""
+
+#: includes/Texts.php:319
+msgid "A note from us"
+msgstr ""
+
+#: includes/Texts.php:320
+msgid "We are writing a new chapter"
+msgstr ""
+
+#: includes/Texts.php:321
+msgid "The shop is closed for a few days while we get ready. Thank you for waiting."
+msgstr ""
+
+#: includes/Texts.php:322 layouts/terminal/layout.php:7
+msgid "Terminal"
+msgstr ""
+
+#: includes/Texts.php:323
+msgid "A command window: for studios and apps"
+msgstr ""
+
+#: includes/Texts.php:324
+msgid "We are updating the site"
+msgstr ""
+
+#: includes/Texts.php:325
+msgid "Back in about an hour. Thank you for your patience."
+msgstr ""
+
+#: includes/Texts.php:326 layouts/bauhaus/layout.php:7
+msgid "Shapes"
+msgstr ""
+
+#: includes/Texts.php:327
+msgid "Big plain shapes, like a modern poster"
+msgstr ""
+
+#: includes/Texts.php:328
+msgid "A design studio is opening"
+msgstr ""
+
+#: includes/Texts.php:329
+msgid "Brands, websites and print for small companies. Say hello soon."
+msgstr ""
+
+#: includes/Texts.php:330 layouts/deco/layout.php:7
+msgid "Art deco"
+msgstr ""
+
+#: includes/Texts.php:331
+msgid "Gold rays, for bars, hotels and evenings"
+msgstr ""
+
+#: includes/Texts.php:332
+msgid "The Golden Room"
+msgstr ""
+
+#: includes/Texts.php:333
+msgid "Cocktails and music from Thursday to Sunday. Opening night soon."
+msgstr ""
+
+#: includes/Texts.php:334 layouts/crest/layout.php:7
+msgid "Monogram"
+msgstr ""
+
+#: includes/Texts.php:335
+msgid "Your logo in a seal: for fine houses"
+msgstr ""
+
+#: includes/Texts.php:336
+msgid "A small hotel by the sea"
+msgstr ""
+
+#: includes/Texts.php:337
+msgid "Twelve rooms, a garden and breakfast on the terrace. Book from spring."
+msgstr ""
+
+#: includes/Texts.php:338 layouts/arcade/layout.php:7
+msgid "Press start"
+msgstr ""
+
+#: includes/Texts.php:339
+msgid "An old video game screen"
+msgstr ""
+
+#: includes/Texts.php:340
+msgid "Loading"
+msgstr ""
+
+#: includes/Texts.php:341
+msgid "New level coming soon"
+msgstr ""
+
+#: includes/Texts.php:342
+msgid "The game shop moves to a bigger space. Press start on opening day."
+msgstr ""
+
+#: includes/Texts.php:343 layouts/book/layout.php:7
+msgid "A new chapter"
+msgstr ""
+
+#: includes/Texts.php:344
+msgid "An open book, your picture on one page"
+msgstr ""
+
+#: includes/Texts.php:345
+msgid "A bookshop and café"
+msgstr ""
+
+#: includes/Texts.php:346
+msgid "Books, coffee and a quiet corner to read. Opening this autumn."
+msgstr ""
+
+#: includes/Texts.php:347 layouts/mailbox/layout.php:7
+msgid "Letterbox"
+msgstr ""
+
+#: includes/Texts.php:348
+msgid "A painted door: drop your email through the slot"
+msgstr ""
+
+#: includes/Texts.php:349
+msgid "Number 12, Market Street"
+msgstr ""
+
+#: includes/Texts.php:350
+msgid "Our door opens soon. Leave your email and we write to you first."
+msgstr ""
+
+#: includes/Texts.php:351 layouts/hourglass/layout.php:7
+msgid "Hourglass"
+msgstr ""
+
+#: includes/Texts.php:352
+msgid "The sand runs down: back in a moment"
+msgstr ""
+
+#: includes/Texts.php:353
+msgid "Back in a moment"
+msgstr ""
+
+#: includes/Texts.php:354
+msgid "A short pause"
+msgstr ""
+
+#: includes/Texts.php:355
+msgid "We are making a small change to the site. Back in a few minutes."
+msgstr ""
+
+#: includes/Texts.php:356 layouts/rocket/layout.php:7
+msgid "Launch"
+msgstr ""
+
+#: includes/Texts.php:357
+msgid "A rocket lifts off: for apps and products"
+msgstr ""
+
+#: includes/Texts.php:358
+msgid "Ready for take-off"
+msgstr ""
+
+#: includes/Texts.php:359
+msgid "Our app lands on your phone soon. Join the list to try it first."
+msgstr ""
+
+#: includes/Texts.php:360 layouts/balloons/layout.php:7
+msgid "Balloons"
+msgstr ""
+
+#: includes/Texts.php:361
+msgid "Balloons float up: for openings and birthdays"
+msgstr ""
+
+#: includes/Texts.php:362
+msgid "We turn ten!"
+msgstr ""
+
+#: includes/Texts.php:363
+msgid "Cake, music and a gift for everyone on Saturday. Come and celebrate."
+msgstr ""
+
+#: includes/Texts.php:364 layouts/bunting/layout.php:7
+msgid "Bunting"
+msgstr ""
+
+#: includes/Texts.php:365
+msgid "Little flags across the top, like a village fair"
+msgstr ""
+
+#: includes/Texts.php:367
+msgid "Come to the street party"
+msgstr ""
+
+#: includes/Texts.php:368
+msgid "Music, stalls and food for the opening of our new shop."
+msgstr ""
+
+#: includes/Texts.php:369 layouts/menu/layout.php:7
+msgid "Menu card"
+msgstr ""
+
+#: includes/Texts.php:370
+msgid "A printed menu on a checked tablecloth"
+msgstr ""
+
+#: includes/Texts.php:371
+msgid "Trattoria da Lina"
+msgstr ""
+
+#: includes/Texts.php:372
+msgid "Fresh pasta, wood oven and wine from the hills. Open for dinner soon."
+msgstr ""
+
+#: includes/Texts.php:373 layouts/oven/layout.php:7
+msgid "In the oven"
+msgstr ""
+
+#: includes/Texts.php:374
+msgid "Your picture baking behind the oven door"
+msgstr ""
+
+#: includes/Texts.php:375
+msgid "Something good is baking"
+msgstr ""
+
+#: includes/Texts.php:376
+msgid "Our pizzeria opens soon. Leave your email for a free pizza on the first night."
+msgstr ""
+
+#: includes/Texts.php:377 layouts/brewing/layout.php:7
+msgid "Brewing"
+msgstr ""
+
+#: includes/Texts.php:378
+msgid "A big cup with its steam"
+msgstr ""
+
+#: includes/Texts.php:379
+msgid "A new coffee bar is on the way"
+msgstr ""
+
+#: includes/Texts.php:380
+msgid "Coffee from small farms, cakes from our kitchen. Opening soon."
+msgstr ""
+
+#: includes/Texts.php:381 layouts/wine/layout.php:7
+msgid "Wine label"
+msgstr ""
+
+#: includes/Texts.php:382
+msgid "A fine bottle label on dark glass"
+msgstr ""
+
+#: includes/Texts.php:383
+msgid "The cellar of the valley"
+msgstr ""
+
+#: includes/Texts.php:384
+msgid "Wines from small vineyards, tasting evenings and gifts."
+msgstr ""
+
+#: includes/Texts.php:385 layouts/reserved/layout.php:7
+msgid "Reserved"
+msgstr ""
+
+#: includes/Texts.php:386
+msgid "A table card on a laid table"
+msgstr ""
+
+#: includes/Texts.php:387
+msgid "Reserved for you"
+msgstr ""
+
+#: includes/Texts.php:388
+msgid "Your table is almost ready"
+msgstr ""
+
+#: includes/Texts.php:389
+msgid "The restaurant opens next month. Leave your email to book the first evening."
+msgstr ""
+
+#: includes/Texts.php:390 layouts/letterboard/layout.php:7
+msgid "Letter board"
+msgstr ""
+
+#: includes/Texts.php:391
+msgid "White letters on a felt board, like in cafés"
+msgstr ""
+
+#: includes/Texts.php:392
+msgid "Closed for a little paint"
+msgstr ""
+
+#: includes/Texts.php:393
+msgid "We reopen on Monday with a new look. See you then."
+msgstr ""
+
+#: includes/Texts.php:394 layouts/loyalty/layout.php:7
+msgid "Stamp card"
+msgstr ""
+
+#: includes/Texts.php:395
+msgid "A coffee card: the last stamp is the opening day"
+msgstr ""
+
+#: includes/Texts.php:396
+msgid "Almost there"
+msgstr ""
+
+#: includes/Texts.php:397
+msgid "Four stamps down, one to go"
+msgstr ""
+
+#: includes/Texts.php:398
+msgid "Leave your email and your first coffee is on us."
+msgstr ""
+
+#: includes/Texts.php:399 layouts/vanity/layout.php:7
+msgid "Mirror lights"
+msgstr ""
+
+#: includes/Texts.php:400
+msgid "A dressing-room mirror ringed with bulbs"
+msgstr ""
+
+#: includes/Texts.php:401
+msgid "A new beauty studio"
+msgstr ""
+
+#: includes/Texts.php:402
+msgid "Hair, nails and make-up. Book your first visit before we open."
+msgstr ""
+
+#: includes/Texts.php:403 layouts/barber/layout.php:7
+msgid "Barber pole"
+msgstr ""
+
+#: includes/Texts.php:404
+msgid "The striped pole of a barber shop"
+msgstr ""
+
+#: includes/Texts.php:405
+msgid "A proper barber shop"
+msgstr ""
+
+#: includes/Texts.php:406
+msgid "Cuts, shaves and a good chat. Walk in from the first day."
+msgstr ""
+
+#: includes/Texts.php:407 layouts/breathe/layout.php:7
+msgid "Breathe"
+msgstr ""
+
+#: includes/Texts.php:408
+msgid "Soft rings that breathe in and out"
+msgstr ""
+
+#: includes/Texts.php:409
+msgid "A quiet place to slow down"
+msgstr ""
+
+#: includes/Texts.php:410
+msgid "Yoga, massage and a warm tea. Our studio opens soon."
+msgstr ""
+
+#: includes/Texts.php:411 layouts/bouquet/layout.php:7
+msgid "Bouquet"
+msgstr ""
+
+#: includes/Texts.php:412
+msgid "A bunch of flowers in your colours"
+msgstr ""
+
+#: includes/Texts.php:413
+msgid "Fresh flowers every morning"
+msgstr ""
+
+#: includes/Texts.php:414
+msgid "Bouquets, plants and flowers for weddings. Opening for spring."
+msgstr ""
+
+#: includes/Texts.php:415 layouts/blueprint/layout.php:7
+msgid "Blueprint"
+msgstr ""
+
+#: includes/Texts.php:416
+msgid "A drawing on squared paper: new premises"
+msgstr ""
+
+#: includes/Texts.php:417
+msgid "Our new place is being built"
+msgstr ""
+
+#: includes/Texts.php:418
+msgid "The new shop opens in the spring. Here is how far we are."
+msgstr ""
+
+#: includes/Texts.php:419 layouts/puzzle/layout.php:7
+msgid "Puzzle"
+msgstr ""
+
+#: includes/Texts.php:420
+msgid "The last piece is on its way"
+msgstr ""
+
+#: includes/Texts.php:421
+msgid "Just one piece left"
+msgstr ""
+
+#: includes/Texts.php:422
+msgid "The new site is nearly done. Leave your email and we tell you the day."
+msgstr ""
+
+#: includes/Texts.php:423 layouts/paint/layout.php:7
+msgid "Fresh paint"
+msgstr ""
+
+#: includes/Texts.php:424
+msgid "A stroke of paint across the page"
+msgstr ""
+
+#: includes/Texts.php:425
+msgid "Wet paint"
+msgstr ""
+
+#: includes/Texts.php:426
+msgid "A new look is coming"
+msgstr ""
+
+#: includes/Texts.php:427
+msgid "We are giving the shop a fresh coat. Back on Monday."
+msgstr ""
+
+#: includes/Texts.php:428 layouts/awning/layout.php:7
+msgid "Shop front"
+msgstr ""
+
+#: includes/Texts.php:429
+msgid "A striped awning and your name on the sign"
+msgstr ""
+
+#: includes/Texts.php:430
+msgid "The corner shop is back"
+msgstr ""
+
+#: includes/Texts.php:431
+msgid "Fruit, bread and the daily paper, from seven every morning."
+msgstr ""
+
+#: includes/Texts.php:432 layouts/fishing/layout.php:7
+msgid "Gone fishing"
+msgstr ""
+
+#: includes/Texts.php:433
+msgid "A line drops into calm water"
+msgstr ""
+
+#: includes/Texts.php:434
+msgid "We are taking a short rest. Back on Thursday, fresh as a fish."
+msgstr ""
+
+#: includes/Texts.php:435 layouts/sleep/layout.php:7
+msgid "Sleeping"
+msgstr ""
+
+#: includes/Texts.php:436
+msgid "The shop asleep under the moon"
+msgstr ""
+
+#: includes/Texts.php:437
+msgid "Closed for the night"
+msgstr ""
+
+#: includes/Texts.php:438
+msgid "We are asleep"
+msgstr ""
+
+#: includes/Texts.php:439
+msgid "Orders open again at eight in the morning. Good night."
+msgstr ""
+
+#: includes/Texts.php:440 layouts/autoreply/layout.php:7
+msgid "Out of office"
+msgstr ""
+
+#: includes/Texts.php:441
+msgid "An automatic reply: away until the day you choose"
+msgstr ""
+
+#: includes/Texts.php:442
+msgid "Automatic reply"
+msgstr ""
+
+#: includes/Texts.php:443
+msgid "Out of the office until Monday"
+msgstr ""
+
+#: includes/Texts.php:444
+msgid "For urgent things call us on the number below."
+msgstr ""
+
+#: includes/Texts.php:445 layouts/beach/layout.php:7
+msgid "Beach"
+msgstr ""
+
+#: includes/Texts.php:446
+msgid "A beach umbrella by the sea: closed for summer"
+msgstr ""
+
+#: includes/Texts.php:447
+msgid "Closed for summer"
+msgstr ""
+
+#: includes/Texts.php:448
+msgid "Gone to the seaside"
+msgstr ""
+
+#: includes/Texts.php:449
+msgid "We are closed for August. Back on the first of September."
+msgstr ""
+
+#: includes/Texts.php:450 layouts/library/layout.php:7
+msgid "Library card"
+msgstr ""
+
+#: includes/Texts.php:451
+msgid "The return date stamped in ink"
+msgstr ""
+
+#: includes/Texts.php:452 layouts/autoreply/layout.php:8
+#: layouts/backat/layout.php:8 layouts/beach/layout.php:8
+#: layouts/festive/layout.php:8 layouts/fishing/layout.php:8
+#: layouts/hours/layout.php:8 layouts/library/layout.php:8
+#: layouts/luggage/layout.php:8 layouts/note/layout.php:8
+#: layouts/postcard/layout.php:8 layouts/season/layout.php:8
+#: layouts/sleep/layout.php:8
+msgid "Closed for a while"
+msgstr ""
+
+#: includes/Texts.php:453
+msgid "Back on the date below"
+msgstr ""
+
+#: includes/Texts.php:454
+msgid "The bookshop is closed for stocktaking. Thank you for waiting."
+msgstr ""
+
+#: includes/Texts.php:455
+msgid "Mon"
+msgstr ""
+
+#: includes/Texts.php:456
+msgid "Tue"
+msgstr ""
+
+#: includes/Texts.php:457
+msgid "Wed"
+msgstr ""
+
+#: includes/Texts.php:458
+msgid "Thu"
+msgstr ""
+
+#: includes/Texts.php:459
+msgid "Fri"
+msgstr ""
+
+#: includes/Texts.php:460
+msgid "Sat"
+msgstr ""
+
+#: includes/Texts.php:461
+msgid "Sun"
+msgstr ""
+
+#: includes/Texts.php:462
+msgid "Monday"
+msgstr ""
+
+#: includes/Texts.php:463
+msgid "Tuesday"
+msgstr ""
+
+#: includes/Texts.php:464
+msgid "Wednesday"
+msgstr ""
+
+#: includes/Texts.php:465
+msgid "Thursday"
+msgstr ""
+
+#: includes/Texts.php:466
+msgid "Friday"
+msgstr ""
+
+#: includes/Texts.php:467
+msgid "Saturday"
+msgstr ""
+
+#: includes/Texts.php:468
+msgid "Sunday"
+msgstr ""
+
+#: includes/Texts.php:471
+msgid "You are here"
+msgstr ""
+
+#: includes/Texts.php:473
+msgid "What visitors see"
+msgstr ""
+
+#: includes/Texts.php:474
+msgid "Search waiting pages"
+msgstr ""
+
+#: includes/Texts.php:476
+msgid "Start empty, or from an example to change."
+msgstr ""
+
+#: includes/Texts.php:477
+msgid "Empty page"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:479
+#, php-format
+msgid "Show %s to visitors?"
+msgstr ""
+
+#: includes/Texts.php:480
+msgid "Visitors will see it instead of your site. You, and the roles you chose, keep seeing the real site."
+msgstr ""
+
+#: includes/Texts.php:481
+msgid "Show it now"
+msgstr ""
+
+#: includes/Texts.php:482
+msgid "Cancel"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:484
+#, php-format
+msgid "On: visitors see %s."
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:486
+#, php-format
+msgid "Move %s to the trash?"
+msgstr ""
+
+#: includes/Texts.php:487
+msgid "Visitors see it now: they will see another waiting page, or your site if there is none."
+msgstr ""
+
+#: includes/Texts.php:488
+msgid "Move to the trash"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:490
+#, php-format
+msgid "%s is in the trash."
+msgstr ""
+
+#. translators: %1$s: a name or words, %2$s: a name or words.
+#: includes/Texts.php:492
+#, php-format
+msgid "At %1$s Soon emails 1 person that %2$s is open."
+msgstr ""
+
+#. translators: %1$s: a name or words, %2$d: a number, %3$s: a name or words.
+#: includes/Texts.php:494
+#, php-format
+msgid "At %1$s Soon emails %2$d people that %3$s is open."
+msgstr ""
+
+#: includes/Texts.php:495
+msgid "Do not send"
+msgstr ""
+
+#: includes/Texts.php:496
+msgid "Not sent: they are told the next time the page goes."
+msgstr ""
+
+#: includes/Texts.php:497
+msgid "Show a waiting page to visitors"
+msgstr ""
+
+#: includes/Texts.php:498
+msgid "Show the waiting page to visitors?"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:500
+#, php-format
+msgid "Visitors will see %s instead of your site. You, and the roles you chose, keep seeing the real site."
+msgstr ""
+
+#: includes/Texts.php:501
+msgid "Turn it on"
+msgstr ""
+
+#: includes/Texts.php:502
+msgid "On: visitors see the waiting page."
+msgstr ""
+
+#: includes/Texts.php:503
+msgid "Off: visitors see your site."
+msgstr ""
+
+#: includes/Texts.php:504
+msgid "Publish a waiting page first: until then visitors keep seeing your site."
+msgstr ""
+
+#. translators: %1$s: a name or words, %2$s: a name or words.
+#: includes/Texts.php:506
+#, php-format
+msgid "Closed today (%1$s): visitors see %2$s until midnight. You keep seeing the real site."
+msgstr ""
+
+#: includes/Texts.php:507
+msgid "a closure planned"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:509
+#, php-format
+msgid "Visitors see %s instead of your site. You keep seeing the real site."
+msgstr ""
+
+#: includes/Texts.php:510
+msgid "Visitors see your site. Turn it on, and they see a waiting page instead."
+msgstr ""
+
+#: includes/Texts.php:511
+msgid "Google is told the site is closed for now and to come back later: it keeps its place."
+msgstr ""
+
+#: includes/Texts.php:512
+msgid "Google is told not to list the waiting page."
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:514
+#, php-format
+msgid "On since %s."
+msgstr ""
+
+#: includes/Texts.php:516
+msgid "Soon is off"
+msgstr ""
+
+#: includes/Texts.php:517
+msgid "The page visitors see"
+msgstr ""
+
+#. translators: %d: a number.
+#: includes/Texts.php:519
+#, php-format
+msgid "Closures planned (%d)"
+msgstr ""
+
+#: includes/Texts.php:520
+msgid "Closures planned"
+msgstr ""
+
+#. translators: %d: a number.
+#: includes/Texts.php:522
+#, php-format
+msgid "Preview links (%d)"
+msgstr ""
+
+#: includes/Texts.php:523
+msgid "Preview links"
+msgstr ""
+
+#: includes/Texts.php:524
+msgid "Who sees the site"
+msgstr ""
+
+#: includes/Texts.php:525
+msgid "None yet."
+msgstr ""
+
+#: includes/Texts.php:526
+msgid "When"
+msgstr ""
+
+#: includes/Texts.php:527
+msgid "On some days"
+msgstr ""
+
+#: includes/Texts.php:528
+msgid "Every week"
+msgstr ""
+
+#: includes/Texts.php:529
+msgid "From"
+msgstr ""
+
+#: includes/Texts.php:530
+msgid "To"
+msgstr ""
+
+#: includes/Texts.php:531
+msgid "Every year, on the same days"
+msgstr ""
+
+#: includes/Texts.php:532
+msgid "Days of the week"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:534
+#, php-format
+msgid "The same as the switch: %s"
+msgstr ""
+
+#: includes/Texts.php:535
+msgid "The same as the switch"
+msgstr ""
+
+#: includes/Texts.php:536
+msgid "Name, for you: Christmas, Sundays"
+msgstr ""
+
+#: includes/Texts.php:537
+msgid "Name of the closure"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:539
+#, php-format
+msgid "Delete %s"
+msgstr ""
+
+#: includes/Texts.php:540
+msgid "this closure"
+msgstr ""
+
+#: includes/Texts.php:541
+msgid "Visitors see"
+msgstr ""
+
+#: includes/Texts.php:542
+msgid "Add a closure"
+msgstr ""
+
+#: includes/Texts.php:543
+msgid "Holidays, Sundays, a stocktaking day: on these days the waiting page shows by itself, even with Soon off."
+msgstr ""
+
+#: includes/Texts.php:544
+msgid "Who it is for"
+msgstr ""
+
+#: includes/Texts.php:545
+msgid "Password (if you want one)"
+msgstr ""
+
+#: includes/Texts.php:546
+msgid "Last day it works (you can leave it empty)"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:548
+#, php-format
+msgid "Password: %s"
+msgstr ""
+
+#: includes/Texts.php:549
+msgid "Works until you delete it"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:551
+#, php-format
+msgid "Ended on %s"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:553
+#, php-format
+msgid "Works until %s"
+msgstr ""
+
+#: includes/Texts.php:554
+msgid "Copy the link"
+msgstr ""
+
+#: includes/Texts.php:555
+msgid "Deleted: the link does not work any more."
+msgstr ""
+
+#: includes/Texts.php:556
+msgid "No links yet."
+msgstr ""
+
+#: includes/Texts.php:557
+msgid "Make a link"
+msgstr ""
+
+#: includes/Texts.php:558
+msgid "A password needs eight letters or numbers at least."
+msgstr ""
+
+#: includes/Texts.php:559
+msgid "That password is taken: the link has a secret key instead."
+msgstr ""
+
+#: includes/Texts.php:560
+msgid "Link made: copy it and send it."
+msgstr ""
+
+#: includes/Texts.php:561
+msgid "Whoever opens a preview link sees the real site without logging in, until you delete the link."
+msgstr ""
+
+#: includes/Texts.php:562
+msgid "With a password, visitors can also come in from the Keyhole layout."
+msgstr ""
+
+#: includes/Texts.php:563
+msgid "Pages left open"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:565
+#, php-format
+msgid "Take away %s"
+msgstr ""
+
+#: includes/Texts.php:566
+msgid "Search pages and posts"
+msgstr ""
+
+#: includes/Texts.php:567
+msgid "Nothing found."
+msgstr ""
+
+#: includes/Texts.php:568
+msgid "They keep seeing the real site"
+msgstr ""
+
+#: includes/Texts.php:569
+msgid "When they are logged in. Administrators always do."
+msgstr ""
+
+#: includes/Texts.php:570
+msgid "When they are logged in. Administrators choose who."
+msgstr ""
+
+#: includes/Texts.php:571
+msgid "Everyone sees these as usual: your terms, a page you share. The privacy policy is always open."
+msgstr ""
+
+#: includes/Texts.php:572
+msgid "Who can make waiting pages"
+msgstr ""
+
+#: includes/Texts.php:573
+msgid "Administrators"
+msgstr ""
+
+#: includes/Texts.php:574
+msgid "Only who looks after the site."
+msgstr ""
+
+#: includes/Texts.php:575
+msgid "Editors and administrators"
+msgstr ""
+
+#: includes/Texts.php:576
+msgid "Who can change every page of the site."
+msgstr ""
+
+#: includes/Texts.php:577
+msgid "Authors too"
+msgstr ""
+
+#: includes/Texts.php:578
+msgid "Who writes and publishes posts. They see and change every waiting page, and turn Soon on and off."
+msgstr ""
+
+#. translators: %d: a number.
+#: includes/Texts.php:580
+#, php-format
+msgid "Deleting the plugin will also delete all the waiting pages (now %d), with their drafts, styles and trash, the closures, the preview links and the email addresses of Sign-ups, for good. The pictures of your media library stay."
+msgstr ""
+
+#: includes/Texts.php:581
+msgid "If Taselo Soon is deleted"
+msgstr ""
+
+#: includes/Texts.php:582
+msgid "Keep the waiting pages"
+msgstr ""
+
+#: includes/Texts.php:583
+msgid "They come back if you install it again."
+msgstr ""
+
+#: includes/Texts.php:584
+msgid "Delete them too"
+msgstr ""
+
+#: includes/Texts.php:585
+msgid "For good, with their drafts, styles, trash, closures and sign-ups."
+msgstr ""
+
+#: includes/Texts.php:586
+msgid "Send it to"
+msgstr ""
+
+#: includes/Texts.php:588
+msgid "Email me at each new sign-up"
+msgstr ""
+
+#: includes/Texts.php:589
+msgid "On the waiting page"
+msgstr ""
+
+#: includes/Texts.php:590
+msgid "Show a small Log in button"
+msgstr ""
+
+#: includes/Texts.php:591
+msgid "For you, when you open the site from your phone."
+msgstr ""
+
+#: includes/Texts.php:592
+msgid "Statistics code"
+msgstr ""
+
+#: includes/Texts.php:593
+msgid "Paste the code from Google Analytics or another service. It goes on the waiting page only."
+msgstr ""
+
+#: includes/Texts.php:595
+msgid "Saved"
+msgstr ""
+
+#: includes/Texts.php:597
+msgid "Restore"
+msgstr ""
+
+#: includes/Texts.php:598
+msgid "Delete for good"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:600
+#, php-format
+msgid "Delete %s for good?"
+msgstr ""
+
+#: includes/Texts.php:601
+msgid "It cannot be brought back."
+msgstr ""
+
+#: includes/Texts.php:602
+msgid "The trash is empty."
+msgstr ""
+
+#: includes/Texts.php:603
+msgid "Trash"
+msgstr ""
+
+#: includes/Texts.php:604
+msgid "Download as CSV"
+msgstr ""
+
+#: includes/Texts.php:605
+msgid "Search addresses and names"
+msgstr ""
+
+#: includes/Texts.php:606
+msgid "One address."
+msgstr ""
+
+#. translators: %d: a number.
+#: includes/Texts.php:608
+#, php-format
+msgid "%d addresses."
+msgstr ""
+
+#: includes/Texts.php:609
+msgid "told we opened"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:611
+#, php-format
+msgid "Delete %s?"
+msgstr ""
+
+#: includes/Texts.php:612
+msgid "Delete"
+msgstr ""
+
+#: includes/Texts.php:613
+msgid "No address has these words."
+msgstr ""
+
+#: includes/Texts.php:614
+msgid "No sign-ups yet. They come from \"Tell me when you open\", in the Words of a waiting page."
+msgstr ""
+
+#: includes/Texts.php:615
+msgid "Deleted"
+msgstr ""
+
+#: includes/Texts.php:616
+msgid "Addresses left with the box ticked: they stay on your site, and Soon writes to them once when you open."
+msgstr ""
+
+#. translators: %d: a number.
+#: includes/Texts.php:618
+#, php-format
+msgid "%d seen"
+msgstr ""
+
+#. translators: %d: a number.
+#: includes/Texts.php:620
+#, php-format
+msgid "%d signed up"
+msgstr ""
+
+#: includes/Texts.php:621
+msgid "Not published yet"
+msgstr ""
+
+#: includes/Texts.php:622
+msgid "Visitors see it now"
+msgstr ""
+
+#: includes/Texts.php:623
+msgid "Changes not published"
+msgstr ""
+
+#: includes/Texts.php:624
+msgid "Ready"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:627
+#, php-format
+msgid "Actions for %s"
+msgstr ""
+
+#: includes/Texts.php:629
+msgid "Show it to visitors"
+msgstr ""
+
+#: includes/Texts.php:630
+msgid "Rename"
+msgstr ""
+
+#: includes/Texts.php:631
+msgid "Duplicate"
+msgstr ""
+
+#: includes/Texts.php:632
+msgid "Live"
+msgstr ""
+
+#: includes/Texts.php:633
+msgid "No waiting page has these words."
+msgstr ""
+
+#: includes/Texts.php:634
+msgid "No waiting pages yet"
+msgstr ""
+
+#: includes/Texts.php:635
+msgid "A new site on the way, works, holidays, a day of stocktaking: a page that tells visitors what is happening, and when you are back."
+msgstr ""
+
+#: includes/Texts.php:636
+msgid "Publish"
+msgstr ""
+
+#: includes/Texts.php:637
+msgid "Published"
+msgstr ""
+
+#: includes/Texts.php:638
+msgid "Saving…"
+msgstr ""
+
+#: includes/Texts.php:639
+msgid "Draft saved"
+msgstr ""
+
+#: includes/Texts.php:640
+msgid "Not saved"
+msgstr ""
+
+#: includes/Texts.php:641
+msgid "Try again"
+msgstr ""
+
+#: includes/Texts.php:644
+msgid "Load their version"
+msgstr ""
+
+#: includes/Texts.php:645
+msgid "Keep mine"
+msgstr ""
+
+#: includes/Texts.php:646
+msgid "Preview"
+msgstr ""
+
+#: includes/Texts.php:647
+msgid "Show it arriving again"
+msgstr ""
+
+#: includes/Texts.php:648
+msgid "The preview could not be loaded."
+msgstr ""
+
+#: includes/Texts.php:649
+msgid "The page has no words yet: write them in Words."
+msgstr ""
+
+#: includes/Texts.php:650
+msgid "Go to Words"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:652
+#, php-format
+msgid "%s is made for a picture: choose one under Photos. Until then it shows a soft colour."
+msgstr ""
+
+#: includes/Texts.php:653
+msgid "Slideshow needs two pictures or more: add them under Photos."
+msgstr ""
+
+#: includes/Texts.php:654
+msgid "Photo mosaic looks best with four pictures or more: add them under Photos."
+msgstr ""
+
+#: includes/Texts.php:655
+msgid "Keyhole lets in who has a password: make one in Preview links, on the first page of Soon."
+msgstr ""
+
+#: includes/Texts.php:656
+msgid "Go there"
+msgstr ""
+
+#: includes/Texts.php:657
+msgid "Countdown counts the days to the opening: choose the day in Words."
+msgstr ""
+
+#: includes/Texts.php:658
+msgid "The opening day has passed: the countdown stays at zero. Change the day in Words."
+msgstr ""
+
+#: includes/Texts.php:660
+msgid "Undo"
+msgstr ""
+
+#: includes/Texts.php:661
+msgid "Redo"
+msgstr ""
+
+#: includes/Texts.php:662
+msgid "Preview size"
+msgstr ""
+
+#: includes/Texts.php:663
+msgid "Computer"
+msgstr ""
+
+#: includes/Texts.php:664
+msgid "Tablet"
+msgstr ""
+
+#: includes/Texts.php:666
+msgid "Not saved yet. Check the connection and try again."
+msgstr ""
+
+#: includes/Texts.php:668
+msgid "This text may be hard to read on this background."
+msgstr ""
+
+#: includes/Texts.php:669
+msgid "Choose"
+msgstr ""
+
+#: includes/Texts.php:670
+msgid "Remove"
+msgstr ""
+
+#: includes/Texts.php:671
+msgid "Change"
+msgstr ""
+
+#: includes/Texts.php:673
+msgid "Change layout"
+msgstr ""
+
+#: includes/Texts.php:675
+msgid "Each screen has its own: choose the screen at the top."
+msgstr ""
+
+#: includes/Texts.php:676
+msgid "Name of the style"
+msgstr ""
+
+#: includes/Texts.php:677
+msgid "Update with this design"
+msgstr ""
+
+#: includes/Texts.php:678
+msgid "Your waiting pages do not change."
+msgstr ""
+
+#: includes/Texts.php:679
+msgid "Save the design of this page as a style, to use it in others."
+msgstr ""
+
+#: includes/Texts.php:680
+msgid "Save as a style"
+msgstr ""
+
+#: includes/Texts.php:681
+msgid "My style"
+msgstr ""
+
+#: includes/Texts.php:682
+msgid "Simple"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:684
+#, php-format
+msgid "%s · changed"
+msgstr ""
+
+#: includes/Texts.php:685
+msgid "Quick styles"
+msgstr ""
+
+#: includes/Texts.php:686
+msgid "One click sets the whole look, on every screen; change anything after."
+msgstr ""
+
+#: includes/Texts.php:687
+msgid "Styles"
+msgstr ""
+
+#: includes/Texts.php:688
+msgid "My styles"
+msgstr ""
+
+#: includes/Texts.php:689
+msgid "Add pictures"
+msgstr ""
+
+#: includes/Texts.php:690
+msgid "More pictures"
+msgstr ""
+
+#: includes/Texts.php:691
+msgid "Add"
+msgstr ""
+
+#: includes/Texts.php:692
+msgid "More pictures, for Slideshow"
+msgstr ""
+
+#: includes/Texts.php:693
+msgid "They take turns after the first picture, up to twelve in all. Their descriptions come from the media library."
+msgstr ""
+
+#. translators: %d: a number.
+#: includes/Texts.php:695
+#, php-format
+msgid "Take away picture %d"
+msgstr ""
+
+#: includes/Texts.php:699
+msgid "How to reach you"
+msgstr ""
+
+#: includes/Texts.php:700
+msgid "Social pages"
+msgstr ""
+
+#: includes/Texts.php:701
+msgid "Seen"
+msgstr ""
+
+#: includes/Texts.php:702
+msgid "Signed up"
+msgstr ""
+
+#: includes/Texts.php:703
+msgid "Start again from zero"
+msgstr ""
+
+#: includes/Texts.php:704
+msgid "Start again from zero?"
+msgstr ""
+
+#: includes/Texts.php:705
+msgid "The numbers of this page go back to zero. The sign-ups stay."
+msgstr ""
+
+#: includes/Texts.php:706
+msgid "Numbers"
+msgstr ""
+
+#. translators: %s: a name or words.
+#: includes/Texts.php:708
+#, php-format
+msgid "Since %s, on this site only. Visits by people who are logged in do not count."
+msgstr ""
+
+#: includes/Texts.php:709
+msgid "They start when visitors see the page. Visits by people who are logged in do not count."
+msgstr ""
+
+#: includes/Texts.php:710
+msgid "Back to the published version"
+msgstr ""
+
+#: includes/Texts.php:711
+msgid "Back to the published version?"
+msgstr ""
+
+#: includes/Texts.php:712
+msgid "The changes since the last Publish will be lost."
+msgstr ""
+
+#: includes/Texts.php:713
+msgid "Show it to visitors now"
+msgstr ""
+
+#: includes/Texts.php:714
+msgid "Show this page to visitors now?"
+msgstr ""
+
+#: includes/Texts.php:715
+msgid "On: visitors see this page."
+msgstr ""
+
+#: includes/Texts.php:716
+msgid "Turn Soon off"
+msgstr ""
+
+#: includes/Texts.php:717
+msgid "Publish it first: then it can be shown to visitors."
+msgstr ""
+
+#: includes/Texts.php:718
+msgid "Visitors see this page now, instead of your site."
+msgstr ""
+
+#: includes/Texts.php:719
+msgid "Your latest changes go there when you choose Publish."
+msgstr ""
+
+#: includes/Texts.php:720
+msgid "Published, and ready to show."
+msgstr ""
+
+#: includes/Texts.php:721
+msgid "One person is waiting to be told."
+msgstr ""
+
+#. translators: %d: a number.
+#: includes/Texts.php:723
+#, php-format
+msgid "%d people are waiting to be told."
+msgstr ""
+
+#: includes/Texts.php:724
+msgid "The picture has no description, for who cannot see it."
+msgstr ""
+
+#: includes/Texts.php:725
+msgid "The button has no link yet: write where it goes, in Words."
+msgstr ""
+
+#: includes/Texts.php:726
+msgid "The opening day has passed."
+msgstr ""
+
+#: includes/Texts.php:727
+msgid "Nobody can sign up on this page: turn on \"Tell me when you open\" in Words, or the opening email has nobody to go to."
+msgstr ""
+
+#: includes/Texts.php:728
+msgid "Visitors"
+msgstr ""
+
+#: includes/Texts.php:729
+msgid "Closures planned, preview links and who sees the site are on the first page of Soon."
+msgstr ""
+
+#: includes/Texts.php:730
+msgid "What Google is told"
+msgstr ""
+
+#: includes/Texts.php:731
+msgid "When you open"
+msgstr ""
+
+#: includes/Texts.php:732
+msgid "To look at"
+msgstr ""
+
+#: includes/Texts.php:733
+msgid "Publishing"
+msgstr ""
+
+#: includes/Texts.php:734
+msgid "Visitors see the changes only when you choose Publish."
+msgstr ""
+
+#: includes/Texts.php:735
+msgid "Design"
+msgstr ""
+
+#: includes/Texts.php:737
+msgid "Settings found"
+msgstr ""
+
+#: includes/Texts.php:738
+msgid "No setting found."
+msgstr ""
+
+#: includes/Texts.php:739
+msgid "This setting needs another one first: another layout, a picture, or another choice."
+msgstr ""
+
+#: includes/Texts.php:740
+msgid "Find a setting"
+msgstr ""
+
+#: includes/Texts.php:741
+msgid "All the steps"
+msgstr ""
+
+#: includes/Texts.php:742
+msgid "First steps"
+msgstr ""
+
+#: includes/Texts.php:743
+msgid "Hide the first steps"
+msgstr ""
+
+#: includes/Texts.php:744
+msgid "The first steps are hidden. Use it shows them again."
+msgstr ""
+
+#. translators: %1$d: a number, %2$d: a number.
+#: includes/Texts.php:746
+#, php-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: includes/Texts.php:747
+msgid "Done"
+msgstr ""
+
+#: includes/Texts.php:748
+msgid "Done: visitors see this page."
+msgstr ""
+
+#: includes/Texts.php:749
+msgid "Welcome to Taselo Soon"
+msgstr ""
+
+#: includes/Texts.php:750
+msgid "Four steps, and visitors see your waiting page:"
+msgstr ""
+
+#: includes/Texts.php:751
+msgid "The first steps stay at the top of the options, and tick themselves as you go."
+msgstr ""
+
+#: includes/Texts.php:752
+msgid "Read the guide"
+msgstr ""
+
+#: includes/Texts.php:753
+msgid "Start: write the words"
+msgstr ""
+
+#: includes/Texts.php:754
+msgid "Help"
+msgstr ""
+
+#: includes/Texts.php:755
+msgid "Show the first steps"
+msgstr ""
+
+#: includes/Texts.php:756
+msgid "Save"
+msgstr ""
+
+#. translators: %d: a number.
+#: includes/Texts.php:758
+#, php-format
+msgid "%d found"
+msgstr ""
+
+#: includes/Texts.php:759
+msgid "Clear the search"
+msgstr ""
+
+#: includes/Texts.php:760
+msgid "Search"
+msgstr ""
+
+#: includes/Texts.php:761
+msgid "Expand the panel"
+msgstr ""
+
+#: includes/Texts.php:762
+msgid "Back to WordPress"
+msgstr ""
+
+#: includes/Texts.php:763
+msgid "Reduce the panel"
+msgstr ""
+
+#: includes/Texts.php:764
+msgid "Hide the options"
+msgstr ""
+
+#: includes/Texts.php:765
+msgid "Show the options"
+msgstr ""
+
+#: includes/Texts.php:766
+msgid "Main colour"
+msgstr ""
+
+#: includes/Texts.php:769
+msgid "A background of their own"
+msgstr ""
+
+#: includes/Texts.php:770
+msgid "Use those of the theme"
+msgstr ""
+
+#: includes/Texts.php:772
+msgid "Price"
+msgstr ""
+
+#: includes/Texts.php:773
+msgid "Now they are those of your theme."
+msgstr ""
+
+#: includes/Texts.php:774
+msgid "Colours of your site"
+msgstr ""
+
+#: includes/Texts.php:775
+msgid "For every Taselo plugin: galleries and tables offer them as a quick style, Your colours."
+msgstr ""
+
+#: includes/Texts.php:776
+msgid "Write the words"
+msgstr ""
+
+#: includes/Texts.php:777
+msgid "A heading and a few lines: what is coming, and when."
+msgstr ""
+
+#: includes/Texts.php:778
+msgid "Choose how it looks"
+msgstr ""
+
+#: includes/Texts.php:779
+msgid "In Design, a layout for each screen, a picture and the colours."
+msgstr ""
+
+#: includes/Texts.php:780
+msgid "The page is ready when you choose Publish; visitors do not see it yet."
+msgstr ""
+
+#: includes/Texts.php:781
+msgid "In Use it: the page goes in front of your site. You keep seeing the real one."
+msgstr ""
+
+#: includes/Visitors.php:104
+msgid "Too many tries. Try again in a few minutes."
+msgstr ""
+
+#. translators: %s: the name of the site.
+#: includes/Visitors.php:122
+#, php-format
+msgid "A new sign-up on %s"
+msgstr ""
+
+#. translators: 1: an email address, 2: the address of the Sign-ups list in WordPress.
+#: includes/Visitors.php:124
+#, php-format
+msgid ""
+"%1$s asked to be told when the site opens.\n"
+"\n"
+"All the sign-ups: %2$s"
+msgstr ""
+
+#: layouts/aero/layout.php:7
+msgid "Glossy sky"
+msgstr ""
+
+#: layouts/aero/layout.php:8 layouts/aurora/layout.php:8
+#: layouts/focus/layout.php:8 layouts/fold/layout.php:8
+#: layouts/glass/layout.php:8 layouts/layers/layout.php:8
+#: layouts/prism/layout.php:8 layouts/spotlight/layout.php:8
+#: layouts/tilt/layout.php:8
+msgid "With effects"
+msgstr ""
+
+#: layouts/aero/layout.php:9
+msgid "Sky, water, shiny bubbles and a glass panel"
+msgstr ""
+
+#: layouts/arcade/layout.php:8 layouts/bauhaus/layout.php:8
+#: layouts/bento/layout.php:8 layouts/bigdate/layout.php:8
+#: layouts/book/layout.php:8 layouts/brutal/layout.php:8
+#: layouts/calendar/layout.php:8 layouts/chat/layout.php:8
+#: layouts/countdown/layout.php:8 layouts/crest/layout.php:8
+#: layouts/deco/layout.php:8 layouts/hourglass/layout.php:8
+#: layouts/label/layout.php:8 layouts/mailbox/layout.php:8
+#: layouts/minimal/layout.php:8 layouts/queue/layout.php:8
+#: layouts/terminal/layout.php:8 layouts/typewriter/layout.php:8
+#: layouts/zine/layout.php:8
+msgid "Words first"
+msgstr ""
+
+#: layouts/arcade/layout.php:9
+msgid "An old video game screen: blocky letters, scan lines and a level loading"
+msgstr ""
+
+#: layouts/aurora/layout.php:7
+msgid "Aurora"
+msgstr ""
+
+#: layouts/aurora/layout.php:9
+msgid "Soft clouds of your colour drift for a moment, then rest behind the words"
+msgstr ""
+
+#: layouts/autoreply/layout.php:9
+msgid "An email window with your automatic reply: away until the day you choose"
+msgstr ""
+
+#: layouts/awning/layout.php:8 layouts/departures/layout.php:8
+#: layouts/door/layout.php:8 layouts/hoarding/layout.php:8
+#: layouts/mascot/layout.php:8 layouts/moved/layout.php:8
+#: layouts/neon/layout.php:8 layouts/shutter/layout.php:8
+msgid "Shop signs"
+msgstr ""
+
+#: layouts/awning/layout.php:9
+msgid "A shop front: a striped awning, your name on the sign board below"
+msgstr ""
+
+#: layouts/backat/layout.php:7
+msgid "Back at"
+msgstr ""
+
+#: layouts/backat/layout.php:9
+msgid "The sign with a clock: its hands show the time you are back"
+msgstr ""
+
+#: layouts/bag/layout.php:9
+msgid "Your words printed on a paper shopping bag, your shop behind"
+msgstr ""
+
+#: layouts/balloons/layout.php:8 layouts/bunting/layout.php:8
+#: layouts/coupon/layout.php:8 layouts/invite/layout.php:8
+#: layouts/lights/layout.php:8 layouts/ribbon/layout.php:8
+#: layouts/rocket/layout.php:8 layouts/scratch/layout.php:8
+msgid "Openings and parties"
+msgstr ""
+
+#: layouts/balloons/layout.php:9
+msgid "Shiny balloons in your colours float up around the words, for a party"
+msgstr ""
+
+#: layouts/barber/layout.php:8 layouts/bouquet/layout.php:8
+#: layouts/breathe/layout.php:8 layouts/vanity/layout.php:8
+msgid "Beauty and wellbeing"
+msgstr ""
+
+#: layouts/barber/layout.php:9
+msgid "A barber pole beside the words, its stripes turning for a moment"
+msgstr ""
+
+#: layouts/bauhaus/layout.php:9
+msgid "Big plain shapes in your colours beside bold words, like a modern poster"
+msgstr ""
+
+#: layouts/beach/layout.php:9
+msgid "A striped umbrella on the sand by the sea: closed for the summer"
+msgstr ""
+
+#: layouts/bento/layout.php:7
+msgid "Bento grid"
+msgstr ""
+
+#: layouts/bento/layout.php:9
+msgid "Tiles in a grid: the picture, the day, the sign-up"
+msgstr ""
+
+#: layouts/bigdate/layout.php:9
+msgid "The opening day written huge, the month and year beside it"
+msgstr ""
+
+#: layouts/bigtype/layout.php:7
+msgid "Big word"
+msgstr ""
+
+#: layouts/bigtype/layout.php:9
+msgid "One huge word, your picture inside the letters"
+msgstr ""
+
+#: layouts/blueprint/layout.php:9
+msgid "A drawing on squared paper with measure lines, the plans of your new place"
+msgstr ""
+
+#: layouts/book/layout.php:9
+msgid "An open book: your picture on the left page, the words on the right"
+msgstr ""
+
+#: layouts/bouquet/layout.php:9
+msgid "A bunch of flowers wrapped in paper, in your colours: for florists"
+msgstr ""
+
+#: layouts/breathe/layout.php:9
+msgid "Soft rings that breathe in and out once around calm words"
+msgstr ""
+
+#: layouts/brewing/layout.php:8 layouts/chalkboard/layout.php:8
+#: layouts/letterboard/layout.php:8 layouts/loyalty/layout.php:8
+#: layouts/menu/layout.php:8 layouts/oven/layout.php:8
+#: layouts/reserved/layout.php:8 layouts/wine/layout.php:8
+msgid "Food and drink"
+msgstr ""
+
+#: layouts/brewing/layout.php:9
+msgid "A big cup with steam rising from it: something good is brewing"
+msgstr ""
+
+#: layouts/brutal/layout.php:7
+msgid "Raw grid"
+msgstr ""
+
+#: layouts/brutal/layout.php:9
+msgid "Thick lines, huge words, one strong colour"
+msgstr ""
+
+#: layouts/building/layout.php:7
+msgid "Building"
+msgstr ""
+
+#: layouts/building/layout.php:9
+msgid "Works in progress: tape across the corners, and how far the work is"
+msgstr ""
+
+#: layouts/bunting/layout.php:9
+msgid "Strings of little flags across the top, as at a village fair"
+msgstr ""
+
+#: layouts/calendar/layout.php:7
+msgid "Wall calendar"
+msgstr ""
+
+#: layouts/calendar/layout.php:9
+msgid "The month on the wall, the days gone crossed out and the opening day circled"
+msgstr ""
+
+#: layouts/chalkboard/layout.php:7
+msgid "Chalkboard"
+msgstr ""
+
+#: layouts/chalkboard/layout.php:9
+msgid "The board of the counter, written in chalk, in a wooden frame"
+msgstr ""
+
+#: layouts/chat/layout.php:7
+msgid "Chat"
+msgstr ""
+
+#: layouts/chat/layout.php:9
+msgid "A chat: the question of who visits, and your answers in bubbles"
+msgstr ""
+
+#: layouts/checklist/layout.php:7
+msgid "Checklist"
+msgstr ""
+
+#: layouts/checklist/layout.php:9
+msgid "A notepad with the jobs done ticked, one per line"
+msgstr ""
+
+#: layouts/countdown/layout.php:7
+msgid "Countdown"
+msgstr ""
+
+#: layouts/countdown/layout.php:9
+msgid "The days to the opening, large: the heading above them"
+msgstr ""
+
+#: layouts/coupon/layout.php:7
+msgid "Coupon"
+msgstr ""
+
+#: layouts/coupon/layout.php:9
+msgid "A coupon with a dashed edge, for an offer to who leaves the email"
+msgstr ""
+
+#: layouts/crest/layout.php:9
+msgid "Your logo in a round seal with a laurel wreath, calm words below"
+msgstr ""
+
+#: layouts/curtain/layout.php:9
+msgid "Stage curtains open on your picture, the words in the spotlight"
+msgstr ""
+
+#: layouts/deco/layout.php:9
+msgid "Gold rays and a stepped frame with double lines, like a 1920s cinema"
+msgstr ""
+
+#: layouts/departures/layout.php:7
+msgid "Departures board"
+msgstr ""
+
+#: layouts/departures/layout.php:9
+msgid "The board of the station: the day and the time turn on their flaps"
+msgstr ""
+
+#: layouts/desktop/layout.php:7
+msgid "Old computer"
+msgstr ""
+
+#: layouts/desktop/layout.php:9
+msgid "An old computer window installing your new site"
+msgstr ""
+
+#: layouts/door/layout.php:7
+msgid "Door sign"
+msgstr ""
+
+#: layouts/door/layout.php:9
+msgid "A sign hanging on the shop door, that swings and stops"
+msgstr ""
+
+#: layouts/festive/layout.php:7
+msgid "Festive lights"
+msgstr ""
+
+#: layouts/festive/layout.php:9
+msgid "Closed for the holidays: lights that twinkle, then rest, and your special hours"
+msgstr ""
+
+#: layouts/film/layout.php:9
+msgid "Your pictures on a strip of film across the screen, the words below"
+msgstr ""
+
+#: layouts/fishing/layout.php:9
+msgid "Gone fishing: a line drops into calm water, the float bobs and rests"
+msgstr ""
+
+#: layouts/focus/layout.php:7
+msgid "Into focus"
+msgstr ""
+
+#: layouts/focus/layout.php:9
+msgid "Your picture comes slowly into focus, with the marks of a camera around it"
+msgstr ""
+
+#: layouts/fold/layout.php:7
+msgid "Folded letter"
+msgstr ""
+
+#: layouts/fold/layout.php:9
+msgid "A letter folded in three opens out towards you, its creases still showing"
+msgstr ""
+
+#: layouts/folk/layout.php:7
+msgid "Folk frame"
+msgstr ""
+
+#: layouts/folk/layout.php:9
+msgid "A painted folk border, your picture in an arch"
+msgstr ""
+
+#: layouts/frame/layout.php:7
+msgid "Gallery frame"
+msgstr ""
+
+#: layouts/frame/layout.php:9
+msgid "Your picture framed on a gallery wall, the words on the plate beside it"
+msgstr ""
+
+#: layouts/glass/layout.php:7
+msgid "Liquid glass"
+msgstr ""
+
+#: layouts/glass/layout.php:9
+msgid "Frosted glass with a reflection that passes once, over soft colour or your picture"
+msgstr ""
+
+#: layouts/globe/layout.php:9
+msgid "Your picture inside a snow globe, the snow falls once and settles"
+msgstr ""
+
+#: layouts/grow/layout.php:9
+msgid "A small plant that grows as the work goes on"
+msgstr ""
+
+#: layouts/hoarding/layout.php:7
+msgid "Hoarding"
+msgstr ""
+
+#: layouts/hoarding/layout.php:9
+msgid "The boards around the works, printed with your picture, and tickets to tear off"
+msgstr ""
+
+#: layouts/hourglass/layout.php:9
+msgid "An hourglass where the sand runs down once, beside the words"
+msgstr ""
+
+#: layouts/hours/layout.php:7
+msgid "Hours plate"
+msgstr ""
+
+#: layouts/hours/layout.php:9
+msgid "The plate with your hours, and a sticker for the day you are closed"
+msgstr ""
+
+#: layouts/invite/layout.php:9
+msgid "A card out of its envelope, to invite people to the opening"
+msgstr ""
+
+#: layouts/keyhole/layout.php:7
+msgid "Keyhole"
+msgstr ""
+
+#: layouts/keyhole/layout.php:9
+msgid "Your picture through a keyhole; who has the password comes in. Make it in Preview links"
+msgstr ""
+
+#: layouts/label/layout.php:7
+msgid "Shipping label"
+msgstr ""
+
+#: layouts/label/layout.php:9
+msgid "A parcel label with a bar code: your site is on its way"
+msgstr ""
+
+#: layouts/layers/layout.php:7
+msgid "Paper layers"
+msgstr ""
+
+#: layouts/layers/layout.php:9
+msgid "Hills cut from paper in shades of your colour, rising layer after layer"
+msgstr ""
+
+#: layouts/letterboard/layout.php:9
+msgid "A felt letter board in a wooden frame, the words in white plastic letters"
+msgstr ""
+
+#: layouts/library/layout.php:9
+msgid "A library card with the return date stamped in ink: back on that day"
+msgstr ""
+
+#: layouts/lights/layout.php:7
+msgid "Lights on"
+msgstr ""
+
+#: layouts/lights/layout.php:9
+msgid "Your shop in the dark, and the lamps that come on one by one"
+msgstr ""
+
+#: layouts/loyalty/layout.php:9
+msgid "A coffee stamp card: the first stamps are in, the last is the opening day"
+msgstr ""
+
+#: layouts/luggage/layout.php:7
+msgid "Luggage tag"
+msgstr ""
+
+#: layouts/luggage/layout.php:9
+msgid "A luggage tag on its string: gone on holiday, back on the day you choose"
+msgstr ""
+
+#: layouts/magazine/layout.php:7
+msgid "Magazine"
+msgstr ""
+
+#: layouts/magazine/layout.php:9
+msgid "A magazine cover: your name across the top, the words at the foot"
+msgstr ""
+
+#: layouts/mailbox/layout.php:9
+msgid "A painted shop door with a brass letterbox: the email goes in the slot"
+msgstr ""
+
+#: layouts/marquee/layout.php:7
+msgid "Moving band"
+msgstr ""
+
+#: layouts/marquee/layout.php:9
+msgid "Two bands of words slide across your picture, then stop"
+msgstr ""
+
+#: layouts/mascot/layout.php:7
+msgid "Shop cat"
+msgstr ""
+
+#: layouts/mascot/layout.php:9
+msgid "A drawn cat holds up the sign with your words"
+msgstr ""
+
+#: layouts/menu/layout.php:9
+msgid "A printed menu card on a checked tablecloth, the news as the dish of the day"
+msgstr ""
+
+#: layouts/minimal/layout.php:7
+msgid "Minimal"
+msgstr ""
+
+#: layouts/minimal/layout.php:9
+msgid "Your logo, a few words and how to reach you: no picture"
+msgstr ""
+
+#: layouts/mosaic/layout.php:7
+msgid "Photo mosaic"
+msgstr ""
+
+#: layouts/moved/layout.php:9
+msgid "A map with a pin, the new address and the way there; for a move, or for a while"
+msgstr ""
+
+#: layouts/neon/layout.php:9
+msgid "The heading lights up as a neon sign on a dark wall"
+msgstr ""
+
+#: layouts/news/layout.php:9
+msgid "The front page of a newspaper: your name on top, the news as the headline"
+msgstr ""
+
+#: layouts/note/layout.php:7
+msgid "Note on the door"
+msgstr ""
+
+#: layouts/note/layout.php:9
+msgid "A note taped to the glass of the door, signed by you"
+msgstr ""
+
+#: layouts/oven/layout.php:9
+msgid "The glowing glass door of an oven, your picture baking inside"
+msgstr ""
+
+#: layouts/paint/layout.php:9
+msgid "A broad stroke of fresh paint across the page, the heading on it"
+msgstr ""
+
+#: layouts/paper/layout.php:7
+msgid "Papered window"
+msgstr ""
+
+#: layouts/paper/layout.php:9
+msgid "The window covered in paper, and a wiped spot where your shop shows through"
+msgstr ""
+
+#: layouts/patch/layout.php:7
+msgid "Sewn patch"
+msgstr ""
+
+#: layouts/patch/layout.php:9
+msgid "Your words on an embroidered patch, over your picture"
+msgstr ""
+
+#: layouts/pegboard/layout.php:7
+msgid "Workshop wall"
+msgstr ""
+
+#: layouts/pegboard/layout.php:9
+msgid "Tools on a workshop wall and a sign: back soon"
+msgstr ""
+
+#: layouts/polaroid/layout.php:7
+msgid "Instant photos"
+msgstr ""
+
+#: layouts/polaroid/layout.php:9
+msgid "Your pictures as instant photos on the table"
+msgstr ""
+
+#: layouts/postcard/layout.php:7
+msgid "Postcard"
+msgstr ""
+
+#: layouts/postcard/layout.php:9
+msgid "A postcard with a stamp: closed for the holidays, back on the day you choose"
+msgstr ""
+
+#: layouts/poster/layout.php:7
+msgid "Poster"
+msgstr ""
+
+#: layouts/poster/layout.php:9
+msgid "A picture as large as the screen, and the words on it"
+msgstr ""
+
+#: layouts/prism/layout.php:7
+msgid "Holographic"
+msgstr ""
+
+#: layouts/prism/layout.php:9
+msgid "A heading in shining foil, its colours turn as the light passes over it"
+msgstr ""
+
+#: layouts/puzzle/layout.php:9
+msgid "A six-piece puzzle in your colours, the last piece on its way"
+msgstr ""
+
+#: layouts/queue/layout.php:7
+msgid "Take a number"
+msgstr ""
+
+#: layouts/queue/layout.php:9
+msgid "The ticket of the counter: the number of who signs up next, and how many wait"
+msgstr ""
+
+#: layouts/record/layout.php:7
+msgid "Record sleeve"
+msgstr ""
+
+#: layouts/record/layout.php:9
+msgid "Your picture as a record sleeve, the disc sliding out"
+msgstr ""
+
+#: layouts/reserved/layout.php:9
+msgid "A folded card standing on a laid table: a place kept for your guests"
+msgstr ""
+
+#: layouts/ribbon/layout.php:7
+msgid "Ribbon"
+msgstr ""
+
+#: layouts/ribbon/layout.php:9
+msgid "A red ribbon with a bow, cut on the day you open"
+msgstr ""
+
+#: layouts/riso/layout.php:7
+msgid "Riso print"
+msgstr ""
+
+#: layouts/riso/layout.php:9
+msgid "Your picture printed in your colour, like a grainy two-ink poster"
+msgstr ""
+
+#: layouts/rocket/layout.php:9
+msgid "A little rocket lifts off on its cloud of smoke: for launches"
+msgstr ""
+
+#: layouts/scratch/layout.php:9
+msgid "A card to scratch: under the silver, the day or the offer"
+msgstr ""
+
+#: layouts/season/layout.php:7
+msgid "Seasons"
+msgstr ""
+
+#: layouts/season/layout.php:9
+msgid "The months in a ring: closed until your month"
+msgstr ""
+
+#: layouts/shutter/layout.php:7
+msgid "Shutter"
+msgstr ""
+
+#: layouts/shutter/layout.php:9
+msgid "The shop shutter rises a little, and the shop shows below"
+msgstr ""
+
+#: layouts/sleep/layout.php:9
+msgid "The shop asleep under the moon and stars: closed for the night"
+msgstr ""
+
+#: layouts/slideshow/layout.php:7
+msgid "Slideshow"
+msgstr ""
+
+#: layouts/slideshow/layout.php:9
+msgid "Your pictures take turns, slowly, behind the words"
+msgstr ""
+
+#: layouts/split/layout.php:7
+msgid "Split"
+msgstr ""
+
+#: layouts/split/layout.php:9
+msgid "The picture on one side, the words on the other"
+msgstr ""
+
+#: layouts/spotlight/layout.php:9
+msgid "A dark page where a soft light follows the mouse and shows your picture"
+msgstr ""
+
+#: layouts/stamp/layout.php:9
+msgid "Your product with a big stamp on it, and the day it is back"
+msgstr ""
+
+#: layouts/story/layout.php:7
+msgid "Phone story"
+msgstr ""
+
+#: layouts/story/layout.php:9
+msgid "Your pictures as a story on a phone, one after the other, the words beside it"
+msgstr ""
+
+#: layouts/terminal/layout.php:9
+msgid "A command window where your message appears line by line"
+msgstr ""
+
+#: layouts/tilt/layout.php:7
+msgid "3D card"
+msgstr ""
+
+#: layouts/tilt/layout.php:9
+msgid "A thick card that leans towards the mouse in 3D, its parts at different depths"
+msgstr ""
+
+#: layouts/typewriter/layout.php:9
+msgid "A sheet in a typewriter: the heading is typed out, then the cursor rests"
+msgstr ""
+
+#: layouts/vanity/layout.php:9
+msgid "A dressing-room mirror ringed with bulbs, your picture in the glass"
+msgstr ""
+
+#: layouts/wanted/layout.php:9
+msgid "An old poster nailed to the wall, your picture and big printed words"
+msgstr ""
+
+#: layouts/window/layout.php:9
+msgid "Your shop through the glass, with the words stuck on it"
+msgstr ""
+
+#: layouts/wine/layout.php:9
+msgid "A fine bottle label with cut corners and a foil band, on dark glass"
+msgstr ""
+
+#: layouts/zine/layout.php:7
+msgid "Fanzine"
+msgstr ""
+
+#: layouts/zine/layout.php:9
+msgid "Cut-out paper, tape and a sticker, like a fanzine"
+msgstr ""
+
+#. Plugin Name of the plugin
+msgid "Taselo Soon"
+msgstr ""
+
+#. Description of the plugin
+msgid "Coming soon and maintenance page: one beautiful page for visitors while you build the site or the shop is closed. You keep seeing your real site."
+msgstr ""

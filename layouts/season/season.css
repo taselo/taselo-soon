@@ -1,0 +1,13 @@
+/* Seasons: the twelve months in a ring, the months the shop stays shut shaded, the month it comes back filled with
+   the accent and its name in the middle. Made for beach bars, ski huts, ice-cream shops: "See you in spring". */
+.tsl-here { background: linear-gradient(180deg, color-mix(in srgb, var(--s-accent) 16%, var(--s-bg)), var(--s-bg) 70%); --t-ring: clamp(200px, 26vh, 260px); }
+.tsl-here .tsl-soon__in > .tsl-soon__when { order: -1; margin: 0 0 calc(var(--s-gap) * 1.4); gap: 14px; }
+.tsl-here .tsl-soon__year { position: relative; display: grid; place-items: center; width: var(--t-ring); aspect-ratio: 1; border-radius: 50%; }
+.tsl-here .tsl-soon__year::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from calc(var(--from) - 15deg), color-mix(in srgb, var(--s-ink) 16%, transparent) 0 var(--span), color-mix(in srgb, var(--s-accent) 22%, transparent) var(--span) 360deg); -webkit-mask: radial-gradient(closest-side, transparent 70%, #000 71% 99%, transparent); mask: radial-gradient(closest-side, transparent 70%, #000 71% 99%, transparent); }
+.tsl-here .tsl-soon__year b { position: relative; max-width: 60%; color: var(--s-accent); font-size: clamp(20px, 2.6vw, 30px); font-weight: 800; line-height: 1.05; text-align: center; }
+.tsl-here .tsl-soon__year i { --a: calc(var(--n) * 30deg); position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; color: var(--s-ink); font-size: 12px; font-style: normal; font-weight: 700; transform: rotate(var(--a)) translateY(calc(var(--t-ring) / -2 + 17px)) rotate(calc(-1 * var(--a))); }
+.tsl-here .tsl-soon__year i.is-off { color: var(--s-soft); opacity: .6; text-decoration: line-through; }
+.tsl-here .tsl-soon__year i.is-back { color: var(--s-on); background: var(--s-accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--s-accent) 30%, transparent); }
+.tsl-here .tsl-soon__title { font-size: clamp(32px, 4.4vw, 60px); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__year::before { animation: tsl-soon-year 1.6s var(--s-ease) both; }
+@keyframes tsl-soon-year { from { opacity: 0; transform: rotate(-90deg); } }

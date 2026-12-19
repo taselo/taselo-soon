@@ -1,0 +1,24 @@
+/* Building: works in progress. Striped tape crosses two corners; the heading is heavy and upright; the bar shows how
+   far the work is, and moves even without a number. */
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { display: none; }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: 0; overflow: hidden; }
+.tsl-here .tsl-soon__deco i { position: absolute; width: 80%; height: clamp(34px, 4.6vw, 54px); margin-top: calc(clamp(34px, 4.6vw, 54px) / -2); background: repeating-linear-gradient(-45deg, var(--s-accent) 0 26px, #111 26px 52px); box-shadow: 0 8px 24px rgba(0, 0, 0, .25); }
+.tsl-here .tsl-soon__deco i:nth-child(1) { left: -20%; top: 19%; transform: rotate(-28deg); }
+.tsl-here .tsl-soon__deco i:nth-child(2) { left: 48%; top: 70%; transform: rotate(-28deg); }
+.tsl-here .tsl-soon__deco i:nth-child(n+3) { display: none; }
+.tsl-here .tsl-soon__card { padding: clamp(30px, 4.4vw, 52px); background: var(--s-bg); border-radius: var(--s-radius); box-shadow: 0 0 0 1px var(--s-line), 0 30px 60px -20px rgba(0, 0, 0, .35); width: min(var(--s-width, 600px), 100%); }
+.tsl-here .tsl-soon__title { text-transform: uppercase; font-weight: 800; letter-spacing: -.01em; }
+.tsl-here .tsl-soon__work--none { display: flex; }
+.tsl-here .tsl-soon__work--none .tsl-soon__bar span { width: 100% !important; }
+.tsl-here .tsl-soon__bar { height: 16px; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(1) { animation: tsl-soon-tape-a 1s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(2) { animation: tsl-soon-tape-b 1s .15s var(--s-ease) both; }
+@keyframes tsl-soon-tape-a { from { transform: translate(-70%, 40%) rotate(-28deg); } }
+@keyframes tsl-soon-tape-b { from { transform: translate(70%, -40%) rotate(-28deg); } }
+
+/* A sign or a card: the name of the site is on it, not in the bar on top. */
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand + * { margin-top: var(--s-gap); }
+.tsl-here .tsl-soon__foot > * { text-shadow: 0 1px 2px var(--s-bg); }

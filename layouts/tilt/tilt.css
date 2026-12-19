@@ -1,0 +1,19 @@
+/* 3D card: a thick card stands in space and leans towards the pointer; its words sit at different depths, so they
+   shift a little against each other, and a glare slides on its face. On a phone it rests, slightly turned. */
+.tsl-here { --s-follow: 1; --mx: .5; --my: .5; perspective: 1100px; background: radial-gradient(60% 60% at calc(var(--mx) * 100%) calc(var(--my) * 100%), color-mix(in srgb, var(--s-accent) 22%, var(--s-bg)), var(--s-bg) 70%); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { transform: scale(1.08) translate(calc((var(--mx) - .5) * -24px), calc((var(--my) - .5) * -24px)); }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 15%), transparent); }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 600px), 100%); padding: clamp(32px, 5vw, 60px); transform-style: preserve-3d; transform: rotateY(calc((var(--mx) - .5) * 16deg)) rotateX(calc((var(--my) - .5) * -14deg)); transition: transform .35s var(--s-ease);
+	background: linear-gradient(145deg, color-mix(in srgb, var(--s-ink) 8%, var(--s-bg)), var(--s-bg)); border: 1px solid var(--s-line); border-radius: calc(var(--s-radius) * 1.6 + 4px);
+	box-shadow: 0 1px 0 color-mix(in srgb, #fff 18%, transparent) inset, calc((var(--mx) - .5) * -40px) calc(30px + (var(--my) - .5) * -30px) 60px -20px rgb(0 0 0 / .6), 0 0 0 6px color-mix(in srgb, var(--s-accent) 14%, transparent); }
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; background: radial-gradient(circle 300px at calc(var(--mx) * 100%) calc(var(--my) * 100%), color-mix(in srgb, #fff 14%, transparent), transparent 70%); }
+.tsl-here .tsl-soon__in { transform-style: preserve-3d; }
+.tsl-here .tsl-soon__kicker { transform: translateZ(30px); }
+.tsl-here .tsl-soon__title { transform: translateZ(60px); }
+.tsl-here .tsl-soon__text { transform: translateZ(36px); }
+.tsl-here .tsl-soon__when, .tsl-here .tsl-soon__join, .tsl-here .tsl-soon__work { transform: translateZ(46px); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > * { animation: none; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-turn 1.4s var(--s-ease) both; }
+@keyframes tsl-soon-turn { from { opacity: 0; transform: rotateY(-35deg) rotateX(12deg) translateZ(-200px); } }
+@media (max-width: 760px), (hover: none) { .tsl-here { --mx: .62; --my: .44; } }

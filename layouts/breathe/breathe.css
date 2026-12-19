@@ -1,0 +1,18 @@
+/* Breathe: soft rings of your colour around the words take one slow breath, in and out, and then rest. For spas, yoga,
+   therapy and wellbeing: a page that slows the visitor down. */
+.tsl-here { background: radial-gradient(circle at 50% 48%, color-mix(in srgb, var(--s-accent) 14%, var(--s-bg)), var(--s-bg) 60%); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { opacity: .14; filter: blur(2px) grayscale(.3); }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; left: 50%; top: 48%; width: min(130vh, 120vw); aspect-ratio: 1; translate: -50% -50%; }
+.tsl-here .tsl-soon__deco i { position: absolute; inset: 0; margin: auto; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--s-accent) 40%, transparent); background: radial-gradient(circle, transparent 60%, color-mix(in srgb, var(--s-accent) 8%, transparent)); }
+.tsl-here .tsl-soon__deco i:nth-child(1) { width: 40%; height: 40%; }
+.tsl-here .tsl-soon__deco i:nth-child(2) { width: 52%; height: 52%; }
+.tsl-here .tsl-soon__deco i:nth-child(3) { width: 64%; height: 64%; opacity: .8; }
+.tsl-here .tsl-soon__deco i:nth-child(4) { width: 76%; height: 76%; opacity: .6; }
+.tsl-here .tsl-soon__deco i:nth-child(5) { width: 88%; height: 88%; opacity: .4; }
+.tsl-here .tsl-soon__deco i:nth-child(6) { width: 100%; height: 100%; opacity: .2; }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 560px), 100%); }
+.tsl-here .tsl-soon__title { font-weight: 300; letter-spacing: -.02em; }
+.tsl-here .tsl-soon__kicker { letter-spacing: .4em; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco { animation: tsl-soon-breath 4.8s ease-in-out both; }
+@keyframes tsl-soon-breath { 0% { scale: .7; opacity: 0; } 45% { scale: 1.08; opacity: 1; } 100% { scale: 1; } }

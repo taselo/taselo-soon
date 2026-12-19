@@ -1,0 +1,46 @@
+/* Luggage tag: a manila tag with a metal eyelet, tied with a string that runs off the screen. The words on the tag; the
+   day back is stamped on it, in the colour of the page's buttons. Across on a computer, upright on a phone. */
+.tsl-here { --l-tag: color-mix(in srgb, var(--s-accent) 18%, #f2e2bd); --l-cut: clamp(56px, 7vw, 84px); background: radial-gradient(90% 80% at 60% 40%, color-mix(in srgb, var(--s-bg) 92%, #fff), var(--s-bg)); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { filter: saturate(.9); }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 20%), transparent); }
+.tsl-here .tsl-soon__card { justify-self: center; width: min(var(--s-width, 720px), 100%); padding: clamp(30px, 4.4vw, 48px) clamp(26px, 4vw, 48px) clamp(30px, 4.4vw, 48px) calc(var(--l-cut) + clamp(30px, 4vw, 52px));
+	--s-ink: #2f2617; --s-soft: #5a4d37; --s-line: rgba(47, 38, 23, .22); color: #2f2617;
+	filter: drop-shadow(0 22px 26px rgba(0, 0, 0, .32)) drop-shadow(0 3px 4px rgba(0, 0, 0, .14)); transform: rotate(-3deg); transform-origin: 0 50%; }
+/* The tag: its cut corners, its reinforcement and the hole of the eyelet, where the page shows through */
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; inset: 0; z-index: -1;
+	background: radial-gradient(circle at calc(var(--l-cut) * .62) 50%, transparent 0 9px, #b9b2a5 10px 13px, #ece7dc 14px 16px, #8f877a 17px 18px, transparent 19px), radial-gradient(circle at calc(var(--l-cut) * .62) 50%, color-mix(in srgb, var(--l-tag) 80%, #8a6d3b) 0 30px, transparent 31px), var(--l-tag);
+	background-image: radial-gradient(circle at calc(var(--l-cut) * .62) 50%, transparent 0 9px, #b9b2a5 10px 13px, #ece7dc 14px 16px, #8f877a 17px 18px, transparent 19px), radial-gradient(circle at calc(var(--l-cut) * .62) 50%, color-mix(in srgb, var(--l-tag) 82%, #8a6d3b) 0 30px, transparent 31px), radial-gradient(rgba(120, 90, 40, .08) 1px, transparent 1px);
+	background-size: auto, auto, 6px 6px;
+	-webkit-mask: radial-gradient(circle at calc(var(--l-cut) * .62) 50%, transparent 0 9px, #000 10px); mask: radial-gradient(circle at calc(var(--l-cut) * .62) 50%, transparent 0 9px, #000 10px);
+	clip-path: polygon(var(--l-cut) 0, 100% 0, 100% 100%, var(--l-cut) 100%, 0 calc(100% - var(--l-cut) * .8), 0 calc(var(--l-cut) * .8)); border-radius: 4px; }
+/* The string, from the eyelet off the screen */
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; top: 50%; right: calc(100% - var(--l-cut) * .62); width: 70vw; height: 3px; margin-top: -1.5px; border-radius: 2px; background: repeating-linear-gradient(90deg, #c9b48a 0 5px, #a8915f 5px 7px); transform: rotate(14deg); transform-origin: 100% 50%; z-index: -2; }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__title { font-size: clamp(32px, 4.6vw, 56px); }
+.tsl-here .tsl-soon__kicker { color: var(--s-soft); }
+/* The day back, stamped */
+.tsl-here .tsl-soon__when { align-items: flex-start; }
+.tsl-here .tsl-soon__day, .tsl-here .tsl-soon__when.is-quiet .tsl-soon__day { order: 0; padding: 6px 12px; font-size: 15px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--s-accent); border: 3px solid var(--s-accent); border-radius: 6px; transform: rotate(-3deg); opacity: .92; }
+.tsl-here .tsl-soon__unit { padding: 7px 6px 6px; background: rgba(255, 255, 255, .35); border-color: var(--s-line); border-radius: 4px; }
+.tsl-here .tsl-soon__unit b { font-size: clamp(20px, 2.2vw, 26px); }
+.tsl-here .tsl-soon__agree { justify-content: flex-start; padding: 0; }
+.tsl-here .tsl-soon__ask { text-align: start; }
+.tsl-here .tsl-soon__foot > * { text-shadow: 0 1px 3px color-mix(in srgb, var(--s-bg) 80%, transparent); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-tag 2.4s cubic-bezier(.3, .6, .4, 1) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > * { animation: none; }
+@keyframes tsl-soon-tag { 0% { opacity: 0; transform: rotate(-14deg) translateX(-30px); } 15% { opacity: 1; } 40% { transform: rotate(1deg); } 62% { transform: rotate(-4.5deg); } 82% { transform: rotate(-2.4deg); } 100% { transform: rotate(-3deg); } }
+@media (max-width: 700px) {
+	/* Upright: the eyelet on top, the string going up */
+	.tsl-here .tsl-soon__card { margin-top: 30px; padding: calc(var(--l-cut) + 22px) 24px 30px; transform: rotate(-1.5deg); transform-origin: 50% 0; }
+	.tsl-here .tsl-soon__card::before { background-image: radial-gradient(circle at 50% calc(var(--l-cut) * .62), transparent 0 9px, #b9b2a5 10px 13px, #ece7dc 14px 16px, #8f877a 17px 18px, transparent 19px), radial-gradient(circle at 50% calc(var(--l-cut) * .62), color-mix(in srgb, var(--l-tag) 82%, #8a6d3b) 0 30px, transparent 31px), radial-gradient(rgba(120, 90, 40, .08) 1px, transparent 1px);
+		-webkit-mask: radial-gradient(circle at 50% calc(var(--l-cut) * .62), transparent 0 9px, #000 10px); mask: radial-gradient(circle at 50% calc(var(--l-cut) * .62), transparent 0 9px, #000 10px);
+		clip-path: polygon(calc(var(--l-cut) * .8) 0, calc(100% - var(--l-cut) * .8) 0, 100% var(--l-cut), 100% 100%, 0 100%, 0 var(--l-cut)); }
+	.tsl-here .tsl-soon__card::after { top: auto; bottom: calc(100% - var(--l-cut) * .62); right: auto; left: 50%; width: 3px; height: 60vh; margin: 0 0 0 -1.5px; background: repeating-linear-gradient(0deg, #c9b48a 0 5px, #a8915f 5px 7px); transform: rotate(8deg); transform-origin: 50% 100%; }
+	@keyframes tsl-soon-tag { 0% { opacity: 0; transform: rotate(-10deg); } 15% { opacity: 1; } 45% { transform: rotate(3deg); } 70% { transform: rotate(-2.5deg); } 100% { transform: rotate(-1.5deg); } }
+}
+
+/* A tag: the name of the site is on it, not in the bar on top. */
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand + * { margin-top: var(--s-gap); }

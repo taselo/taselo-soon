@@ -1,0 +1,21 @@
+/* Aurora: large soft clouds of colour, made from your colour and two near shades, drift and blend for a few seconds
+   and then rest. A fine grain keeps them from looking flat. The words stand on a calm, solid panel. */
+.tsl-here { background: var(--s-bg); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { opacity: .35; filter: blur(30px) saturate(1.4); }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: -20%; filter: blur(60px); }
+.tsl-here .tsl-soon__deco i { position: absolute; width: 55%; aspect-ratio: 1.3; border-radius: 50%; opacity: .8; mix-blend-mode: screen; }
+.tsl-here .tsl-soon__deco i:nth-child(1) { left: 6%; top: 10%; background: var(--s-accent); }
+.tsl-here .tsl-soon__deco i:nth-child(2) { right: 4%; top: 4%; background: var(--s-accent); filter: hue-rotate(55deg); }
+.tsl-here .tsl-soon__deco i:nth-child(3) { left: 28%; bottom: 2%; background: var(--s-accent); filter: hue-rotate(-60deg) saturate(1.3); }
+.tsl-here .tsl-soon__deco i:nth-child(4) { right: 20%; bottom: 18%; width: 30%; background: color-mix(in srgb, var(--s-accent) 40%, #fff); opacity: .45; }
+.tsl-here .tsl-soon__deco i:nth-child(n+5) { display: none; }
+.tsl-here .tsl-soon__scene::after { content: ""; position: absolute; inset: 0; opacity: .14; background-image: radial-gradient(#fff .5px, transparent .8px), radial-gradient(#000 .5px, transparent .8px); background-size: 3px 3px, 4px 4px; background-position: 0 0, 1px 2px; }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 620px), 100%); padding: clamp(30px, 5vw, 56px); background: color-mix(in srgb, var(--s-bg) 78%, transparent); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border: 1px solid color-mix(in srgb, var(--s-ink) 12%, transparent); border-radius: calc(var(--s-radius) * 1.6 + 4px); }
+.tsl-here .tsl-soon__title { letter-spacing: -.035em; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i { animation: tsl-soon-drift 5s ease-in-out both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(2) { animation-name: tsl-soon-drift2; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(3) { animation-name: tsl-soon-drift3; }
+@keyframes tsl-soon-drift { from { transform: translate(-18%, 14%) scale(.8); opacity: 0; } }
+@keyframes tsl-soon-drift2 { from { transform: translate(20%, -10%) scale(1.2); opacity: 0; } }
+@keyframes tsl-soon-drift3 { from { transform: translate(10%, 26%) rotate(30deg); opacity: 0; } }

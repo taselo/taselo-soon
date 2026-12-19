@@ -1,0 +1,17 @@
+/* Scratch card: a gold-edged card; the small line sits large in its window, under silver foil the visitor scratches
+   with a finger or the mouse. "Show it" uncovers it at once, for who cannot scratch. The line is always in the page
+   for screen readers: the foil is only drawn over it. */
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 560px), 100%); padding: clamp(28px, 5vw, 48px); background: color-mix(in srgb, var(--s-ink) 6%, var(--s-bg)); border-radius: 18px; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--s-accent) 70%, transparent), inset 0 0 0 7px color-mix(in srgb, var(--s-ink) 6%, var(--s-bg)), inset 0 0 0 8px color-mix(in srgb, var(--s-accent) 35%, transparent), 0 30px 60px -26px rgba(0, 0, 0, .5); }
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; background: radial-gradient(circle, color-mix(in srgb, var(--s-accent) 22%, transparent) 1px, transparent 1.5px) 0 0 / 14px 14px; -webkit-mask: linear-gradient(#000, transparent 40%, transparent 60%, #000); mask: linear-gradient(#000, transparent 40%, transparent 60%, #000); }
+/* The window under the foil */
+.tsl-here .tsl-soon__in > .tsl-soon__kicker { position: relative; display: grid; place-items: center; align-self: stretch; max-width: none; min-height: clamp(96px, 16vh, 140px); margin-bottom: calc(var(--s-gap) * .6); padding: 14px; color: var(--s-accent); background: color-mix(in srgb, var(--s-accent) 12%, var(--s-bg)); border: 2px dashed color-mix(in srgb, var(--s-accent) 55%, transparent); border-radius: 12px; font-size: clamp(32px, 5vw, 54px); font-weight: 900; letter-spacing: .02em; text-transform: none; line-height: 1.05; }
+.tsl-here .tsl-soon__foil { display: block; position: absolute; inset: -2px; border-radius: 12px; overflow: hidden; transition: opacity .6s ease; }
+.tsl-here .tsl-soon__foil canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+.tsl-here .tsl-soon__foil.is-gone { opacity: 0; pointer-events: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__show { display: inline-flex; margin: 0 0 var(--s-gap); padding: 4px 10px; font: inherit; font-size: 13px; font-weight: 600; color: var(--s-soft); background: none; border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.tsl-here .tsl-soon__in > .tsl-soon__show[hidden] { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__show + .tsl-soon__title { margin-top: 0; }
+.tsl-here .tsl-soon__title { font-size: clamp(26px, 3.4vw, 40px); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-deal .9s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > * { animation: none; }
+@keyframes tsl-soon-deal { from { opacity: 0; transform: translateY(30px) rotate(3deg); } }

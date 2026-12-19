@@ -1,0 +1,15 @@
+/* Letterbox: the card is a painted shop door in your colour, with raised panels and gold lettering; the sign-up field is
+   set in a brass letterbox plate, so leaving the email feels like posting a note through the door. */
+.tsl-here { --t-door: var(--s-accent); --t-paint: var(--s-on); --t-brass: color-mix(in srgb, #d4a94e 85%, var(--s-accent)); background: repeating-linear-gradient(0deg, rgb(0 0 0 / .06) 0 1px, transparent 1px 28px), var(--s-bg); }
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__card { --s-ink: var(--t-paint); --s-soft: color-mix(in srgb, var(--t-paint) 78%, var(--t-door)); --s-line: color-mix(in srgb, var(--t-paint) 25%, transparent); color: var(--t-paint); width: min(var(--s-width, 560px), 100%); padding: clamp(30px, 4vw, 48px); background: linear-gradient(90deg, rgb(255 255 255 / .06), transparent 30%, rgb(0 0 0 / .08)), var(--t-door); border-radius: 6px 6px 2px 2px; box-shadow: inset 0 0 0 12px color-mix(in srgb, var(--t-door) 88%, #000), inset 0 0 0 14px color-mix(in srgb, var(--t-door) 75%, #fff), 0 30px 60px -24px rgb(0 0 0 / .55); }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; padding: 8px 18px; border: 1px solid color-mix(in srgb, var(--t-brass) 70%, transparent); }
+.tsl-here .tsl-soon__name { color: var(--t-paint); font-family: Georgia, "Times New Roman", serif; letter-spacing: .22em; }
+.tsl-here .tsl-soon__title { color: var(--t-paint); font-family: Georgia, "Times New Roman", serif; text-shadow: 0 2px 0 color-mix(in srgb, var(--t-brass) 70%, transparent); }
+.tsl-here .tsl-soon__kicker { color: var(--t-paint); opacity: .85; }
+.tsl-here .tsl-soon__fields:not(.is-two) { padding: 14px; border-radius: 8px; border: 0; background: linear-gradient(rgb(255 255 255 / .45), transparent 40%, rgb(0 0 0 / .25)), var(--t-brass); box-shadow: 0 3px 8px rgb(0 0 0 / .35); }
+.tsl-here .tsl-soon__fields:not(.is-two) .tsl-soon__field input { background: #1b1a17; color: #f5f2ea; border-radius: 3px; box-shadow: inset 0 3px 6px rgb(0 0 0 / .7); }
+.tsl-here .tsl-soon__fields:not(.is-two) .tsl-soon__field input::placeholder { color: rgb(245 242 234 / .55); }
+.tsl-here .tsl-soon__btn:not(.is-second) { color: #1b1a17; background: color-mix(in srgb, var(--t-brass) 70%, #fff); border-color: color-mix(in srgb, var(--t-brass) 60%, #000); border-radius: 3px; }
+.tsl-here .tsl-soon__unit { background: color-mix(in srgb, #000 14%, transparent); border-color: var(--s-line); }
+.tsl-here .tsl-soon__foot { --s-soft: color-mix(in srgb, var(--s-ink) 70%, var(--s-bg)); }

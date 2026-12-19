@@ -1,0 +1,26 @@
+/* Keyhole: the page is a door; on it a brass plate with a keyhole, and your picture seen through it (a warm light
+   without one). Who has the password of a preview link writes it and comes in. */
+.tsl-here { --t-h: min(60vh, 46vw, 560px); background: repeating-linear-gradient(90deg, transparent 0 calc(25% - 2px), color-mix(in srgb, #000 22%, transparent) calc(25% - 2px) 25%), linear-gradient(90deg, color-mix(in srgb, var(--s-bg) 92%, #fff), var(--s-bg) 40%, color-mix(in srgb, var(--s-bg) 85%, #000)); }
+.tsl-here .tsl-soon__scene { display: block; }
+/* The plate */
+.tsl-here .tsl-soon__scene::before { content: ""; position: absolute; left: 25%; top: 50%; width: calc(var(--t-h) * .78); height: calc(var(--t-h) * 1.18); translate: -50% -50%; border-radius: 999px; background: radial-gradient(circle at 50% 8%, color-mix(in srgb, #2a1d0a 70%, transparent) 0 3.5%, transparent 4%), radial-gradient(circle at 50% 92%, color-mix(in srgb, #2a1d0a 70%, transparent) 0 3.5%, transparent 4%), linear-gradient(135deg, color-mix(in srgb, var(--s-accent) 30%, #f3d48a), color-mix(in srgb, var(--s-accent) 30%, #c9952f) 45%, color-mix(in srgb, var(--s-accent) 30%, #8a5f17) 100%); box-shadow: inset 0 2px 0 rgba(255, 255, 255, .5), inset 0 -3px 6px rgba(0, 0, 0, .3), 0 18px 40px -12px rgba(0, 0, 0, .6); }
+/* The keyhole, and what is behind it */
+.tsl-here .tsl-soon__pics, .tsl-here[data-pics="0"] .tsl-soon__pics { display: block; left: 25%; top: 50%; inset-inline-end: auto; bottom: auto; width: calc(var(--t-h) * .5); height: calc(var(--t-h) * .8); translate: -50% -50%; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 160'%3E%3Ccircle cx='50' cy='48' r='44'/%3E%3Cpath d='M28 76 14 160h72L72 76z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 160'%3E%3Ccircle cx='50' cy='48' r='44'/%3E%3Cpath d='M28 76 14 160h72L72 76z'/%3E%3C/svg%3E") center / contain no-repeat; }
+.tsl-here[data-pics="0"] .tsl-soon__pics { background: radial-gradient(circle at 50% 34%, #fffbea, color-mix(in srgb, var(--s-accent) 70%, #fff3c4) 38%, color-mix(in srgb, var(--s-accent) 70%, #000) 100%); }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 8px 18px rgba(0, 0, 0, .55); }
+/* The words, on the right */
+.tsl-here .tsl-soon__card { justify-self: end; width: min(var(--s-width, 500px), 46%); padding: clamp(28px, 4vw, 44px); background: var(--s-bg); border-radius: var(--s-radius); box-shadow: 0 24px 60px -20px rgba(0, 0, 0, .55); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__kicker { display: flex; align-items: center; gap: 8px; }
+.tsl-here .tsl-soon__kicker::before { content: ""; width: 12px; height: 16px; background: currentColor; -webkit-mask: radial-gradient(circle at 50% 30%, #000 0 4px, transparent 4.5px), linear-gradient(#000 0 0) 50% 100% / 5px 9px no-repeat; mask: radial-gradient(circle at 50% 30%, #000 0 4px, transparent 4.5px), linear-gradient(#000 0 0) 50% 100% / 5px 9px no-repeat; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here .tsl-soon__key { display: flex; flex-direction: column; gap: 8px; width: min(460px, 100%); margin-top: calc(var(--s-gap) * 1.6); }
+.tsl-here .tsl-soon__key .tsl-soon__label { margin: 0; }
+.tsl-here .tsl-soon__no { margin: 0; font-size: 14px; font-weight: 600; color: #f87171; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__pics { animation: tsl-soon-glow 1.6s var(--s-ease) both; }
+@keyframes tsl-soon-glow { from { opacity: 0; } }
+@media (max-width: 760px) {
+	.tsl-here { --t-h: 34vh; }
+	.tsl-here .tsl-soon__scene::before, .tsl-here .tsl-soon__pics, .tsl-here[data-pics="0"] .tsl-soon__pics { left: 50%; top: calc(70px + var(--t-h) * .6); }
+	.tsl-here .tsl-soon__card { justify-self: stretch; width: 100%; margin-top: calc(var(--t-h) * 1.2 + 10px); }
+}

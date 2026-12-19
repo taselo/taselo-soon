@@ -1,0 +1,23 @@
+/* Checklist: a notepad on the counter. Each line of the text is a job done, ticked in pen and struck through; the
+   opening day is the last line, its box still empty. The ticks come one after the other, once. */
+.tsl-here .tsl-soon__card { --s-ink: #1f2937; --s-soft: #4b5563; --s-line: rgba(31, 41, 55, .2); color: #1f2937; width: min(var(--s-width, 560px), 100%); padding: clamp(40px, 6vw, 56px) clamp(26px, 5vw, 48px) clamp(28px, 4vw, 40px); background: color-mix(in srgb, var(--s-bg) 14%, #fffef8) linear-gradient(transparent 0 calc(100% - 1px), color-mix(in srgb, var(--s-accent) 18%, transparent) calc(100% - 1px)) 0 12px / 100% 34px; border-radius: 4px; box-shadow: 0 1px 0 rgba(0, 0, 0, .05), 0 26px 50px -24px rgba(0, 0, 0, .4); }
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 18px; border-radius: 4px 4px 0 0; background: radial-gradient(circle at 50% 120%, transparent 4px, color-mix(in srgb, var(--s-ink) 70%, #000) 4.5px) 0 0 / 26px 18px repeat-x; }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__kicker { color: var(--s-accent); }
+.tsl-here .tsl-soon__title { font-size: clamp(30px, 4vw, 46px); }
+.tsl-here .tsl-soon__in > .tsl-soon__text { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__list { display: flex; flex-direction: column; gap: 10px; margin-block: calc(var(--s-gap) * 1.2) 0; padding: 0; list-style: none; font-size: clamp(17px, 1.8vw, 20px); }
+.tsl-here .tsl-soon__list li, .tsl-here .tsl-soon__when .tsl-soon__day { position: relative; padding-left: 38px; }
+.tsl-here .tsl-soon__list li { color: var(--s-soft); text-decoration: line-through; text-decoration-color: color-mix(in srgb, var(--s-accent) 70%, transparent); text-decoration-thickness: 2px; }
+.tsl-here .tsl-soon__list li::before, .tsl-here .tsl-soon__when .tsl-soon__day::before { content: ""; position: absolute; left: 0; top: .1em; width: 22px; height: 22px; border: 2px solid var(--s-ink); border-radius: 4px; }
+.tsl-here .tsl-soon__list li::after { content: ""; position: absolute; left: 5px; top: -.05em; width: 9px; height: 18px; border: solid var(--s-accent); border-width: 0 4px 4px 0; transform: rotate(40deg); }
+.tsl-here .tsl-soon__in > .tsl-soon__when { margin-top: 10px; align-items: flex-start; }
+.tsl-here .tsl-soon__when .tsl-soon__day, .tsl-here .tsl-soon__when.is-quiet .tsl-soon__day { order: 0; font-size: clamp(17px, 1.8vw, 20px); font-weight: 700; color: var(--s-ink); }
+.tsl-here .tsl-soon__agree { justify-content: flex-start; padding: 0; }
+.tsl-here .tsl-soon__ask { text-align: start; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__list li::after { animation: tsl-soon-tick .35s both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__list li:nth-child(1)::after { animation-delay: .6s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__list li:nth-child(2)::after { animation-delay: .9s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__list li:nth-child(3)::after { animation-delay: 1.2s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__list li:nth-child(n+4)::after { animation-delay: 1.5s; }
+@keyframes tsl-soon-tick { from { opacity: 0; transform: rotate(40deg) scale(.3); } }

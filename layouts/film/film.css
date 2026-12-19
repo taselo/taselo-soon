@@ -1,0 +1,25 @@
+/* Film strip: a band of film runs across the screen, sprocket holes above and below, and your pictures sit in its
+   frames side by side. It slides in once. The words stand below it. Best with three pictures. */
+.tsl-here { --t-film: color-mix(in srgb, var(--s-bg) 25%, #0b0b0b); --t-high: clamp(150px, 30vh, 300px);
+	grid-template-rows: auto auto 1fr auto; grid-template-areas: "top" "pic" "card" "foot"; }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__pics { grid-area: pic; position: relative; inset: auto; display: flex; gap: 14px; height: var(--t-high); margin: clamp(10px, 3vh, 30px) calc(var(--s-edge) * -1) 0; padding: 30px 14px; background-color: var(--t-film);
+	background-image: radial-gradient(closest-side, color-mix(in srgb, var(--s-bg) 70%, #000) 0 98%, transparent), radial-gradient(closest-side, color-mix(in srgb, var(--s-bg) 70%, #000) 0 98%, transparent);
+	background-size: 26px 26px, 26px 26px; background-position: 0 2px, 0 calc(100% - 2px); background-repeat: repeat-x; box-shadow: 0 18px 40px -16px rgb(0 0 0 / .6); transform: rotate(-1.2deg); }
+.tsl-here .tsl-soon__pics::before, .tsl-here .tsl-soon__pics::after { content: ""; position: absolute; left: 0; right: 0; height: 12px; background: repeating-linear-gradient(90deg, transparent 0 9px, color-mix(in srgb, var(--s-bg) 60%, #fff) 9px 19px, transparent 19px 30px); border-radius: 2px; }
+.tsl-here .tsl-soon__pics::before { top: 9px; }
+.tsl-here .tsl-soon__pics::after { bottom: 9px; }
+.tsl-here .tsl-soon__pic { position: relative; inset: auto; flex: 1 1 0; min-width: 0; width: auto; height: 100%; opacity: 1; border-radius: 3px; filter: saturate(.9) contrast(1.05); }
+.tsl-here[data-pics="1"] .tsl-soon__pic { flex-basis: 100%; }
+.tsl-here[data-pics="0"] .tsl-soon__pics { background-image: radial-gradient(closest-side, color-mix(in srgb, var(--s-bg) 70%, #000) 0 98%, transparent), radial-gradient(closest-side, color-mix(in srgb, var(--s-bg) 70%, #000) 0 98%, transparent), repeating-linear-gradient(90deg, color-mix(in srgb, var(--s-accent) 50%, #222) 14px calc(33.3% - 7px), transparent calc(33.3% - 7px) calc(33.3% + 7px)); background-size: 26px 26px, 26px 26px, 100% calc(100% - 60px); background-position: 0 2px, 0 calc(100% - 2px), 0 30px; background-repeat: repeat-x, repeat-x, no-repeat; }
+.tsl-here .tsl-soon__pic:nth-child(n+5) { display: none; }
+.tsl-here .tsl-soon__card { padding-top: clamp(20px, 4vh, 44px); }
+.tsl-here .tsl-soon__kicker { display: inline-flex; gap: 10px; align-items: center; }
+.tsl-here .tsl-soon__kicker::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #ef4444; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__pics { animation: tsl-soon-roll 1.6s var(--s-ease) both; }
+@keyframes tsl-soon-roll { from { transform: translateX(-30%) rotate(-1.2deg); opacity: 0; } }
+@media (max-width: 600px) {
+	.tsl-here { --t-high: 170px; }
+	.tsl-here .tsl-soon__pics { gap: 8px; padding-inline: 8px; }
+	.tsl-here .tsl-soon__pic:nth-child(n+3) { display: none; }
+}

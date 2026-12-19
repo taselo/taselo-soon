@@ -1,0 +1,18 @@
+/* Split: the picture takes one half, the words the other. On a narrow screen the picture goes above. */
+.tsl-here { grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr auto; grid-template-areas: "pic top" "pic card" "pic foot"; column-gap: 0; padding: 0; }
+.tsl-here[data-side="end"] { grid-template-areas: "top pic" "card pic" "foot pic"; }
+.tsl-here .tsl-soon__scene { grid-area: pic; display: block; position: relative; inset: auto; z-index: 0; min-height: 280px; background: color-mix(in srgb, var(--s-accent) 28%, var(--s-bg)); }
+.tsl-here .tsl-soon__top { justify-content: flex-start; padding: var(--s-edge) clamp(24px, 5vw, 72px) 0; }
+.tsl-here .tsl-soon__foot { padding: 24px clamp(24px, 5vw, 72px) var(--s-edge); }
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 560px), 100%); padding: clamp(32px, 6vh, 72px) clamp(24px, 5vw, 72px); }
+.tsl-here[data-pics="0"] .tsl-soon__scene { background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--s-accent) 30%, var(--s-bg)) 0 2px, transparent 2px 22px), color-mix(in srgb, var(--s-accent) 16%, var(--s-bg)); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__scene { animation: tsl-soon-split 1.2s var(--s-ease) both; }
+@keyframes tsl-soon-split { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
+@media (max-width: 760px) {
+	.tsl-here, .tsl-here[data-side="end"] { grid-template-columns: 1fr; grid-template-rows: auto auto 1fr auto; grid-template-areas: "pic" "top" "card" "foot"; }
+	.tsl-here .tsl-soon__scene { min-height: 38vh; min-height: 38svh; }
+	.tsl-here .tsl-soon__top { padding-top: 24px; }
+}
+@media (min-width: 601px) {
+	.tsl-here .tsl-soon__foot > .tsl-soon__contacts { flex-basis: 100%; } /* a line of its own; on a phone the footer is a column already */
+}

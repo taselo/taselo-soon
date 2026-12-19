@@ -1,0 +1,29 @@
+.tsl-here { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto 1fr auto; grid-template-areas: "top top" "pic card" "foot foot"; column-gap: clamp(30px, 6vw, 90px); }
+.tsl-here .tsl-soon__scene { display: contents; }
+.tsl-here .tsl-soon__card { justify-self: start; width: min(var(--s-width, 520px), 100%); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+/* Puzzle: six big pieces in shades of your colour, five already in place and the last one lying beside, turned, on its
+   way. The pieces have their knobs. For "almost ready" and work in progress. */
+.tsl-here .tsl-soon__pics { display: none; }
+.tsl-here .tsl-soon__deco { grid-area: pic; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); align-self: center; justify-self: end; width: min(100%, 460px); aspect-ratio: 3 / 2; margin-right: 40px; }
+.tsl-here .tsl-soon__deco i { position: relative; background: var(--c); box-shadow: inset 0 0 0 1px rgb(0 0 0 / .12); }
+.tsl-here .tsl-soon__deco i::after { content: ""; position: absolute; z-index: 1; left: calc(100% - 4px); top: 50%; width: 30%; aspect-ratio: 1; translate: 0 -50%; border-radius: 50%; background: var(--c); }
+.tsl-here .tsl-soon__deco i::before { content: ""; position: absolute; z-index: 1; top: calc(100% - 4px); left: 50%; width: 30%; aspect-ratio: 1; translate: -50% 0; border-radius: 50%; background: var(--c); }
+.tsl-here .tsl-soon__deco i:nth-child(1) { --c: var(--s-accent); }
+.tsl-here .tsl-soon__deco i:nth-child(2) { --c: color-mix(in srgb, var(--s-accent) 60%, var(--s-bg)); }
+.tsl-here .tsl-soon__deco i:nth-child(3) { --c: color-mix(in srgb, var(--s-accent) 70%, #fff); }
+.tsl-here .tsl-soon__deco i:nth-child(3)::after, .tsl-here .tsl-soon__deco i:nth-child(6)::after, .tsl-here .tsl-soon__deco i:nth-child(n+4)::before { display: none; }
+.tsl-here .tsl-soon__deco i:nth-child(4) { --c: color-mix(in srgb, var(--s-accent) 50%, var(--s-ink)); }
+.tsl-here .tsl-soon__deco i:nth-child(5) { --c: var(--s-accent); }
+.tsl-here .tsl-soon__deco i:nth-child(6) { --c: color-mix(in srgb, var(--s-accent) 55%, #fff); transform: translate(40%, 30%) rotate(18deg); box-shadow: 0 16px 24px -10px rgb(0 0 0 / .45); outline: 2px dashed color-mix(in srgb, var(--s-ink) 30%, transparent); outline-offset: 0; }
+.tsl-here .tsl-soon__deco { background: linear-gradient(color-mix(in srgb, var(--s-ink) 8%, transparent), color-mix(in srgb, var(--s-ink) 8%, transparent)) 100% 100% / 33.4% 50% no-repeat; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(6) { animation: tsl-soon-piece 1.8s var(--s-ease) both; }
+@keyframes tsl-soon-piece { from { transform: translate(140%, 90%) rotate(60deg); opacity: 0; } }
+@media (max-width: 760px) {
+	.tsl-here { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "top" "pic" "card" "foot"; }
+	.tsl-here .tsl-soon__card { justify-self: center; }
+	.tsl-here .tsl-soon__in { align-items: center; text-align: center; }
+	.tsl-here .tsl-soon__agree { justify-content: center; }
+	.tsl-here .tsl-soon__deco { justify-self: center; width: min(72vw, 32vh * 1.5); margin: 12px 0 0; }
+}

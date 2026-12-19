@@ -1,0 +1,29 @@
+/* Shipping label: the page is the label of a parcel on its way. A black band on top with the small line, the title
+   large, the day in a box like a delivery date, and a bar code at the bottom. The label sits on kraft board. */
+.tsl-here { --l-ink: #111; }
+.tsl-here .tsl-soon__card { --s-ink: var(--l-ink); --s-soft: #44403c; --s-line: rgba(0, 0, 0, .25); color: var(--l-ink); width: min(var(--s-width, 560px), 100%); padding: 0 0 92px; background: #fff; border: 3px solid var(--l-ink); border-radius: 4px; box-shadow: 0 2px 0 rgba(0, 0, 0, .05), 0 22px 44px -20px rgba(0, 0, 0, .45); transform: rotate(-1deg); }
+.tsl-here .tsl-soon__in { align-items: stretch; text-align: start; }
+.tsl-here .tsl-soon__in > * { margin: 0; padding-inline: clamp(18px, 4vw, 30px); }
+.tsl-here .tsl-soon__in > * + * { margin-top: 0; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; padding-block: 14px; border-bottom: 3px solid var(--l-ink); font-size: 15px; }
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__kicker { padding-block: 10px; color: #fff; background: var(--l-ink); font-size: clamp(15px, 1.8vw, 19px); font-weight: 900; letter-spacing: .14em; }
+.tsl-here .tsl-soon__in > .tsl-soon__title { padding-block: 22px 8px; font-size: clamp(30px, 4.2vw, 46px); font-weight: 900; line-height: 1.02; text-transform: uppercase; letter-spacing: -.01em; }
+.tsl-here .tsl-soon__in > .tsl-soon__text { max-width: none; padding-bottom: 18px; border-bottom: 3px solid var(--l-ink); font-size: 16px; }
+.tsl-here .tsl-soon__in > .tsl-soon__when { align-items: flex-start; margin: 0; padding-block: 16px; border-bottom: 3px solid var(--l-ink); }
+.tsl-here .tsl-soon__when .tsl-soon__day { order: 0; padding: 6px 12px; color: var(--l-ink); border: 2px solid var(--l-ink); font-size: 17px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
+.tsl-here .tsl-soon__unit { border-color: var(--s-line); border-radius: 2px; }
+.tsl-here .tsl-soon__in > .tsl-soon__join, .tsl-here .tsl-soon__in > .tsl-soon__go { width: auto; margin-top: 20px; }
+.tsl-here .tsl-soon__fields:not(.is-two), .tsl-here .tsl-soon__field input, .tsl-here .tsl-soon__btn { border-radius: 2px; }
+.tsl-here .tsl-soon__btn { color: #fff; background: var(--l-ink); text-transform: uppercase; letter-spacing: .06em; }
+.tsl-here .tsl-soon__agree { justify-content: flex-start; padding: 0; }
+.tsl-here .tsl-soon__ask { text-align: start; }
+/* The bar code */
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; left: clamp(18px, 4vw, 30px); right: clamp(18px, 4vw, 30px); bottom: 20px; height: 52px; background: linear-gradient(90deg, var(--l-ink) 0 3px, transparent 3px 5px, var(--l-ink) 5px 6px, transparent 6px 9px, var(--l-ink) 9px 13px, transparent 13px 14px, var(--l-ink) 14px 15px, transparent 15px 18px, var(--l-ink) 18px 20px, transparent 20px 23px, var(--l-ink) 23px 24px, transparent 24px 26px) 0 0 / 26px 100%, linear-gradient(90deg, var(--l-ink) 0 2px, transparent 2px 4px, var(--l-ink) 4px 7px, transparent 7px 8px, var(--l-ink) 8px 9px, transparent 9px 12px) 0 0 / 15px 100%; background-blend-mode: multiply; }
+/* The kraft board */
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { display: none; }
+.tsl-here .tsl-soon__scene::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(92deg, rgba(0, 0, 0, .025) 0 2px, transparent 2px 6px), repeating-linear-gradient(3deg, rgba(255, 255, 255, .03) 0 1px, transparent 1px 4px); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-label 1s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > * { animation: none; }
+@keyframes tsl-soon-label { from { opacity: 0; transform: translateY(-30px) rotate(-6deg); } }

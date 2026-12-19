@@ -1,0 +1,36 @@
+/* Take a number: the ticket of the counter, pulled from its red dispenser. On it the number the next one to sign up
+   gets and how many already wait, real numbers from the sign-ups; then the words and the email. The paper stays white
+   whatever the page's colours, as a real ticket. */
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 400px), 100%); margin-top: 64px; padding: 26px clamp(22px, 6vw, 34px) 30px; --s-ink: #1c1917; --s-soft: #57534e; --s-line: rgba(28, 25, 23, .2); color: #1c1917; filter: drop-shadow(0 22px 26px rgba(0, 0, 0, .3)); }
+/* The paper, with its torn edges */
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: color-mix(in srgb, var(--s-bg) 14%, #fffef9);
+	-webkit-mask: linear-gradient(#000 0 0) center / 100% calc(100% - 16px) no-repeat, conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) top / 16px 8px repeat-x, conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) bottom / 16px 8px repeat-x;
+	mask: linear-gradient(#000 0 0) center / 100% calc(100% - 16px) no-repeat, conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) top / 16px 8px repeat-x, conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) bottom / 16px 8px repeat-x; }
+/* The dispenser it comes from */
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; left: 50%; bottom: calc(100% - 6px); width: min(300px, 92%); height: 74px; transform: translateX(-50%); border-radius: 40px 40px 12px 12px; background: linear-gradient(transparent calc(100% - 14px), #111 calc(100% - 14px) calc(100% - 8px), color-mix(in srgb, var(--s-accent) 70%, #000) calc(100% - 8px)), radial-gradient(120% 90% at 50% 0, color-mix(in srgb, var(--s-accent) 80%, #fff), var(--s-accent) 50%, color-mix(in srgb, var(--s-accent) 70%, #000)); box-shadow: 0 10px 18px -8px rgba(0, 0, 0, .4); }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { order: -3; justify-content: center; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand .tsl-soon__name { font-size: 13px; }
+/* The number */
+.tsl-here .tsl-soon__in > .tsl-soon__queue { order: -2; display: flex; flex-direction: column; align-items: center; gap: 6px; width: 100%; margin: 8px 0 4px; padding-bottom: 14px; border-bottom: 2px dashed var(--s-line); }
+.tsl-here .tsl-soon__number { display: flex; flex-direction: column; align-items: center; margin: 0; }
+.tsl-here .tsl-soon__number small { font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--s-accent); filter: brightness(.85); }
+.tsl-here .tsl-soon__number b { font-size: clamp(64px, min(10vw, 11vh), 104px); font-weight: 800; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.tsl-here .tsl-soon__waiting { margin: 0; font-size: 14px; font-weight: 600; color: var(--s-soft); }
+.tsl-here .tsl-soon__in > .tsl-soon__queue + * { margin-top: var(--s-gap); }
+.tsl-here .tsl-soon__title { font-size: clamp(26px, 3.2vw, 36px); }
+.tsl-here[data-scale="l"] .tsl-soon__title { font-size: clamp(32px, 4vw, 46px); }
+.tsl-here .tsl-soon__text { font-size: 15px; }
+.tsl-here { --s-gap: clamp(10px, 1.8vh, 16px); }
+.tsl-here .tsl-soon__unit { min-width: 0; flex: 1; padding: 8px 4px; background: none; border-color: var(--s-line); }
+.tsl-here .tsl-soon__unit b { font-size: 24px; }
+.tsl-here .tsl-soon__fields:not(.is-two) { flex-wrap: wrap; padding: 0; background: none; border: 0; }
+.tsl-here .tsl-soon__fields:not(.is-two) .tsl-soon__field { flex-basis: 100%; }
+.tsl-here .tsl-soon__fields:not(.is-two) .tsl-soon__field input { border: 1px solid var(--s-line); border-radius: var(--s-btn); background: rgba(28, 25, 23, .04); }
+.tsl-here .tsl-soon__fields:not(.is-two) .tsl-soon__btn { flex: 1 1 100%; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-ticket 1.2s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__in > * { animation: none; }
+@keyframes tsl-soon-ticket { from { clip-path: inset(-80px 0 100% 0); transform: translateY(-30px); } to { clip-path: inset(-80px 0 -60px 0); } }
+
+/* A ticket: the name of the site is on it, not in the bar on top. */
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; }

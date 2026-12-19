@@ -1,0 +1,44 @@
+/* Shop window: the picture of the shop is seen through the glass, a little soft and darker; the frame of the shopfront
+   holds it, a light runs across the glass once, and the words are on a frosted panel stuck to the glass, as the vinyl
+   lettering of a real window. The hours, written small under them, as on a door. */
+.tsl-here { --w-frame: color-mix(in srgb, var(--s-bg) 70%, #000); --w-bar: clamp(10px, 1.4vw, 18px); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { filter: blur(1.5px) saturate(.95); transform: scale(1.02); }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 18%), transparent); }
+.tsl-here[data-pics="0"] .tsl-soon__scene { background: radial-gradient(30% 40% at 22% 30%, color-mix(in srgb, var(--s-accent) 26%, transparent), transparent), radial-gradient(34% 40% at 78% 64%, rgba(255, 214, 150, .16), transparent), var(--s-bg); }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.tsl-here .tsl-soon__deco i { position: absolute; display: block; }
+/* The frame of the shopfront, its transom and two mullions */
+.tsl-here .tsl-soon__deco i:nth-child(1) { inset: 0; box-shadow: inset 0 0 0 var(--w-bar) var(--w-frame), inset 0 0 0 calc(var(--w-bar) + 1px) rgba(255, 255, 255, .14), inset 0 18px 40px rgba(0, 0, 0, .35); }
+.tsl-here .tsl-soon__deco i:nth-child(2) { left: 0; right: 0; top: clamp(70px, 11vh, 110px); height: var(--w-bar); background: var(--w-frame); box-shadow: 0 1px 0 rgba(255, 255, 255, .14); }
+.tsl-here .tsl-soon__deco i:nth-child(3), .tsl-here .tsl-soon__deco i:nth-child(4) { top: clamp(70px, 11vh, 110px); bottom: 0; width: var(--w-bar); background: var(--w-frame); box-shadow: 1px 0 0 rgba(255, 255, 255, .12); }
+.tsl-here .tsl-soon__deco i:nth-child(3) { left: 14%; }
+.tsl-here .tsl-soon__deco i:nth-child(4) { right: 14%; }
+/* The light on the glass */
+.tsl-here .tsl-soon__deco i:nth-child(5) { inset: -10% -40%; background: linear-gradient(115deg, transparent 38%, rgba(255, 255, 255, .09) 42%, rgba(255, 255, 255, .02) 47%, transparent 48%, transparent 52%, rgba(255, 255, 255, .06) 54%, transparent 57%); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(5) { animation: tsl-soon-glass 3.2s .4s var(--s-ease) both; }
+@keyframes tsl-soon-glass { from { transform: translateX(-30%); } }
+/* The brand in the transom, as the sign over the window */
+.tsl-here .tsl-soon__top { justify-content: center; min-height: 0; margin-top: calc(clamp(70px, 11vh, 110px) / 2 - var(--s-edge) - 6px); }
+.tsl-here .tsl-soon__top .tsl-soon__name { letter-spacing: .3em; }
+/* The frosted panel on the glass */
+.tsl-here .tsl-soon__card { width: min(var(--s-width, 600px), 100%); margin-top: 28px; padding: clamp(30px, 4.6vw, 50px) clamp(24px, 4vw, 52px); background: color-mix(in srgb, var(--s-bg) 52%, transparent); -webkit-backdrop-filter: blur(14px) saturate(1.1); backdrop-filter: blur(14px) saturate(1.1); border: 1px solid rgba(255, 255, 255, .28); border-radius: max(4px, calc(var(--s-radius) * .6)); box-shadow: inset 0 0 0 5px color-mix(in srgb, var(--s-bg) 30%, transparent), inset 0 0 0 6px color-mix(in srgb, var(--s-accent) 55%, transparent); }
+.tsl-here .tsl-soon__in { align-items: center; text-align: center; }
+.tsl-here .tsl-soon__kicker { display: flex; align-items: center; gap: 12px; }
+.tsl-here .tsl-soon__kicker::before, .tsl-here .tsl-soon__kicker::after { content: ""; width: 26px; height: 1px; background: currentColor; }
+.tsl-here .tsl-soon__title { font-size: clamp(34px, 5vw, 62px); font-weight: 650; letter-spacing: .01em; }
+.tsl-here[data-scale="l"] .tsl-soon__title { font-size: clamp(42px, 7vw, 86px); }
+/* The hours, small, as the decal at the bottom of a door */
+.tsl-here .tsl-soon__place { display: flex; }
+.tsl-here .tsl-soon__address, .tsl-here .tsl-soon__route { display: none; }
+.tsl-here .tsl-soon__hours { padding-top: 12px; font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; border-top: 1px solid var(--s-line); }
+.tsl-here .tsl-soon__hours .tsl-soon__label { display: inline; margin-right: 8px; font-size: inherit; color: var(--s-accent); }
+.tsl-here .tsl-soon__foot .is-hours { display: none; }
+.tsl-here .tsl-soon__foot { padding-bottom: var(--w-bar); }
+.tsl-here .tsl-soon__foot > * { text-shadow: 0 1px 3px color-mix(in srgb, var(--s-bg) 90%, transparent); }
+@media (max-width: 700px) {
+	.tsl-here { --w-bar: 8px; }
+	.tsl-here .tsl-soon__deco i:nth-child(3), .tsl-here .tsl-soon__deco i:nth-child(4) { display: none; }
+	.tsl-here .tsl-soon__deco i:nth-child(2) { top: 64px; }
+	.tsl-here .tsl-soon__top { margin-top: calc(32px - var(--s-edge) - 6px); }
+}

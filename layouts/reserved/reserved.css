@@ -1,0 +1,17 @@
+/* Reserved: a folded card stands on a laid table, leaning back a little as a real table card does, with its shadow on
+   the cloth. Your picture, softened, is the room behind. For restaurants, events, bookings. */
+.tsl-here { perspective: 1200px; }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { filter: blur(5px) saturate(.9); transform: scale(1.06); }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 10%), transparent); }
+.tsl-here .tsl-soon__scene::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: linear-gradient(color-mix(in srgb, var(--s-bg) 30%, #fff), color-mix(in srgb, var(--s-bg) 20%, #e8e2d6)); box-shadow: 0 -1px 0 rgb(0 0 0 / .1); }
+.tsl-here .tsl-soon__top { display: none; }
+.tsl-here .tsl-soon__card { --s-ink: #24201b; --s-soft: #554e45; --s-line: rgb(36 32 27 / .2); color: #24201b; width: min(var(--s-width, 560px), 100%); padding: clamp(32px, 4.6vw, 54px); background: linear-gradient(rgb(0 0 0 / .05), transparent 30%), color-mix(in srgb, var(--s-bg) 6%, #fffdf9); border-radius: 3px; transform: rotateX(8deg); transform-origin: 50% 100%; box-shadow: 0 40px 30px -30px rgb(0 0 0 / .55), 0 1px 0 rgb(255 255 255 / .8) inset; }
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; left: 4%; right: 4%; bottom: -16px; height: 16px; background: linear-gradient(rgb(0 0 0 / .25), transparent); filter: blur(3px); }
+.tsl-here .tsl-soon__in > .tsl-soon__brand { display: flex; }
+.tsl-here .tsl-soon__kicker { color: color-mix(in srgb, var(--s-accent) 65%, #24201b); letter-spacing: .4em; }
+.tsl-here .tsl-soon__title { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 400; font-size: clamp(32px, 4.6vw, 58px); }
+.tsl-here .tsl-soon__in > .tsl-soon__title + * { padding-top: var(--s-gap); border-top: 1px solid var(--s-line); }
+.tsl-here .tsl-soon__foot > * { text-shadow: none; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__card { animation: tsl-soon-tent 1.2s var(--s-ease) both; }
+@keyframes tsl-soon-tent { from { opacity: 0; transform: rotateX(70deg); } }

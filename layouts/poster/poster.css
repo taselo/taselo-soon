@@ -1,0 +1,7 @@
+/* A poster: the picture fills the screen, a little darker, and the words stand on it in the middle. */
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics::after { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 55% at 50% 50%, color-mix(in srgb, var(--s-bg) 40%, transparent), transparent 100%), linear-gradient(to bottom, color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 10%), transparent), color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100%), transparent) 40%, color-mix(in srgb, var(--s-bg) calc(var(--s-dim) * 100% + 30%), transparent)); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__pic.is-on { animation: tsl-soon-poster 16s var(--s-ease) both; }
+@keyframes tsl-soon-poster { from { transform: scale(1.08); } to { transform: scale(1); } }
+.tsl-here[data-pics="0"] { background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--s-accent) 22%, var(--s-bg)), var(--s-bg) 70%); }
+.tsl-here .tsl-soon__title, .tsl-here .tsl-soon__text, .tsl-here .tsl-soon__foot { text-shadow: 0 1px 18px color-mix(in srgb, var(--s-bg) 55%, transparent); }

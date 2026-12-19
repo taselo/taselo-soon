@@ -1,0 +1,17 @@
+/* Typewriter: a sheet of paper stands in the roller of a typewriter; the heading is typed out across the line, the
+   cursor blinks three times and stops. Everything in a typewriter face. The paper is the page colour, lighter. */
+.tsl-here { --t-paper: color-mix(in srgb, var(--s-bg) 18%, #fffdf7); --t-body: color-mix(in srgb, var(--s-accent) 55%, #1b1b1b); font-family: "Courier New", Courier, ui-monospace, monospace;
+	background: radial-gradient(70% 60% at 50% 30%, color-mix(in srgb, var(--s-bg) 85%, #fff), var(--s-bg)); }
+.tsl-here .tsl-soon__card { --s-ink: #22201b; --s-soft: #4d4940; --s-line: rgb(34 32 27 / .2); color: #22201b; width: min(var(--s-width, 640px), 100%); margin-top: 26px; padding: clamp(36px, 5vw, 60px) clamp(30px, 5vw, 64px) clamp(30px, 4vw, 48px); background: repeating-linear-gradient(transparent 0 31px, rgb(34 32 27 / .05) 31px 32px), var(--t-paper); box-shadow: 0 2px 3px rgb(0 0 0 / .12), 0 26px 50px -24px rgb(0 0 0 / .45); }
+.tsl-here .tsl-soon__card::before { content: ""; position: absolute; left: -7%; right: -7%; top: -26px; height: 34px; border-radius: 17px; background: linear-gradient(rgb(255 255 255 / .25), transparent 40%, rgb(0 0 0 / .35)), var(--t-body); box-shadow: 0 6px 12px rgb(0 0 0 / .3); }
+.tsl-here .tsl-soon__card::after { content: ""; position: absolute; left: -9%; top: -20px; width: 4%; height: 22px; border-radius: 6px; background: color-mix(in srgb, var(--t-body) 60%, #888); }
+.tsl-here .tsl-soon__in { align-items: flex-start; text-align: start; }
+.tsl-here .tsl-soon__agree, .tsl-here .tsl-soon__ask { justify-content: flex-start; text-align: start; padding: 0; }
+.tsl-here .tsl-soon__title { position: relative; font-family: inherit; font-weight: 700; letter-spacing: -.01em; font-size: clamp(30px, 4.4vw, 56px); }
+.tsl-here .tsl-soon__title::after { content: ""; display: inline-block; width: .5em; height: .09em; margin-left: .08em; background: var(--s-accent); vertical-align: baseline; }
+.tsl-here .tsl-soon__kicker { color: color-mix(in srgb, var(--s-accent) 60%, var(--s-ink)); letter-spacing: .1em; }
+.tsl-here .tsl-soon__field input, .tsl-here .tsl-soon__btn, .tsl-here .tsl-soon__unit b { font-family: inherit; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__title { animation: tsl-soon-type 1.8s .4s steps(24) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__title::after { animation: tsl-soon-blink .5s 2.2s steps(1) 6; }
+@keyframes tsl-soon-type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 -1em 0 0); } }
+@keyframes tsl-soon-blink { 50% { opacity: 0; } }

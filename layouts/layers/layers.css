@@ -1,0 +1,26 @@
+/* Paper layers: hills cut from paper in five shades of your colour lie one behind the other, each with its own
+   shadow, and rise one after the other when the page opens. The sun is a paper circle. The words float above them. */
+.tsl-here { background: linear-gradient(color-mix(in srgb, var(--s-accent) 10%, var(--s-bg)), var(--s-bg) 70%); }
+.tsl-here .tsl-soon__scene { display: block; }
+.tsl-here .tsl-soon__pics { opacity: .18; filter: grayscale(1); }
+.tsl-here .tsl-soon__deco { display: block; position: absolute; inset: 0; }
+.tsl-here .tsl-soon__deco i { position: absolute; left: -5%; right: -5%; bottom: 0; filter: drop-shadow(0 -8px 10px rgb(0 0 0 / .22)); }
+.tsl-here .tsl-soon__deco i::before { content: ""; position: absolute; inset: 0; background: var(--c); -webkit-mask: radial-gradient(60% 100% at var(--x, 50%) 100%, #000 99%, transparent 100%) bottom / 100% 100% no-repeat; mask: radial-gradient(60% 100% at var(--x, 50%) 100%, #000 99%, transparent 100%) bottom / 100% 100% no-repeat; }
+.tsl-here .tsl-soon__deco i:nth-child(1) { height: 46%; --x: 22%; --c: color-mix(in srgb, var(--s-accent) 28%, var(--s-bg)); }
+.tsl-here .tsl-soon__deco i:nth-child(2) { height: 38%; --x: 78%; --c: color-mix(in srgb, var(--s-accent) 44%, var(--s-bg)); }
+.tsl-here .tsl-soon__deco i:nth-child(3) { height: 30%; --x: 40%; --c: color-mix(in srgb, var(--s-accent) 62%, var(--s-bg)); }
+.tsl-here .tsl-soon__deco i:nth-child(4) { height: 22%; --x: 85%; --c: color-mix(in srgb, var(--s-accent) 80%, var(--s-bg)); }
+.tsl-here .tsl-soon__deco i:nth-child(5) { height: 14%; --x: 15%; --c: var(--s-accent); }
+.tsl-here .tsl-soon__deco i:nth-child(6) { left: auto; right: 16%; bottom: auto; top: 12%; width: clamp(60px, 9vw, 120px); aspect-ratio: 1; border-radius: 50%; --c: color-mix(in srgb, var(--s-accent) 40%, #fff); }
+.tsl-here .tsl-soon__deco i:nth-child(6)::before { -webkit-mask: none; mask: none; border-radius: 50%; }
+.tsl-here .tsl-soon__card { align-self: start; margin-top: clamp(0px, 3vh, 30px); width: min(var(--s-width, 620px), 100%); padding: clamp(26px, 4vw, 44px); background: color-mix(in srgb, var(--s-bg) 90%, transparent); border-radius: calc(var(--s-radius) * 1.4 + 2px); box-shadow: 0 14px 30px -14px rgb(0 0 0 / .35); }
+.tsl-here .tsl-soon__foot { position: relative; --s-ink: var(--s-on); --s-soft: color-mix(in srgb, var(--s-on) 85%, transparent); color: var(--s-on); }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i { animation: tsl-soon-up 1.2s var(--s-ease) both; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(2) { animation-delay: .15s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(3) { animation-delay: .3s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(4) { animation-delay: .45s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(5) { animation-delay: .6s; }
+.tsl-here[data-motion]:not([data-still]) .tsl-soon__deco i:nth-child(6) { animation: tsl-soon-sun 2s .2s var(--s-ease) both; }
+@keyframes tsl-soon-up { from { transform: translateY(100%); } }
+@keyframes tsl-soon-sun { from { transform: translateY(80px); opacity: 0; } }
+@media (max-width: 600px) { .tsl-here .tsl-soon__deco i:nth-child(1) { height: 30%; } .tsl-here .tsl-soon__deco i:nth-child(2) { height: 24%; } .tsl-here .tsl-soon__deco i:nth-child(3) { height: 18%; } .tsl-here .tsl-soon__deco i:nth-child(4) { height: 13%; } .tsl-here .tsl-soon__deco i:nth-child(5) { height: 8%; } }
